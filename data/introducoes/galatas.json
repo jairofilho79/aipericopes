@@ -26,5 +26,2154 @@
       "subtitulo": "Mensagem Central",
       "texto": "A Epístola aos Gálatas afirma com autoridade imutável que Cristo nos libertou para que sejamos verdadeiramente livres: nenhuma obra humana pode justificar o pecador, cabendo-nos repousar com gratidão e intrepidez unicamente na graça que emana da cruz redentora."
     }
-  ]
+  ],
+  "audio": {
+    "arquivo": "galatas.m4a",
+    "duracao_segundos": 195.8,
+    "duracao_minutos": 4,
+    "voz": "Algenib",
+    "modelo": "gemini-3.8-flash-tts",
+    "unidades": [
+      {
+        "i": 0,
+        "id": "cabecalho",
+        "subtitulo": "Epístola do Apóstolo Paulo aos Gálatas",
+        "texto": "Epístola do Apóstolo Paulo aos Gálatas. Introdução à Epístola aos Gálatas.",
+        "inicio": 0,
+        "dur": 6.88,
+        "palavras": [
+          {
+            "t": "Epístola",
+            "i": 0.281,
+            "d": 0.622
+          },
+          {
+            "t": "do",
+            "i": 0.983,
+            "d": 0.06
+          },
+          {
+            "t": "Apóstolo",
+            "i": 1.123,
+            "d": 0.562
+          },
+          {
+            "t": "Paulo",
+            "i": 1.785,
+            "d": 0.341
+          },
+          {
+            "t": "aos",
+            "i": 2.307,
+            "d": 0.14
+          },
+          {
+            "t": "Gálatas.",
+            "i": 2.507,
+            "d": 0.502
+          },
+          {
+            "t": "Introdução",
+            "i": 3.931,
+            "d": 0.702
+          },
+          {
+            "t": "à",
+            "i": 4.995,
+            "d": 0.02
+          },
+          {
+            "t": "Epístola",
+            "i": 5.135,
+            "d": 0.521
+          },
+          {
+            "t": "aos",
+            "i": 5.777,
+            "d": 0.16
+          },
+          {
+            "t": "Gálatas.",
+            "i": 5.977,
+            "d": 0.502
+          }
+        ]
+      },
+      {
+        "i": 1,
+        "id": "etimologia",
+        "subtitulo": "A Carta Magna da Liberdade Cristã",
+        "texto": "A Carta Magna da Liberdade Cristã. Encabeçada nos manuscritos gregos como Pros Galatas — “Aos Gálatas” —, a epístola foi remetida às congregações de uma província romana da Ásia Menor cuja população incluía descendentes de povos celtas que haviam migrado séculos antes. Conhecida na história da Igreja como a Magna Carta da liberdade cristã, esta carta representa o brado apostólico definitivo contra o legalismo religioso, afirmando que nenhum ritual ou preceito humano tem poder de completar ou substituir a obra perfeita consumada pelo Redentor na cruz.",
+        "inicio": 7.48,
+        "dur": 41.48,
+        "palavras": [
+          {
+            "t": "A",
+            "i": 7.88,
+            "d": 0.02
+          },
+          {
+            "t": "Carta",
+            "i": 8.06,
+            "d": 0.32
+          },
+          {
+            "t": "Magna",
+            "i": 8.46,
+            "d": 0.421
+          },
+          {
+            "t": "da",
+            "i": 9.041,
+            "d": 0.06
+          },
+          {
+            "t": "Liberdade",
+            "i": 9.181,
+            "d": 0.62
+          },
+          {
+            "t": "Cristã.",
+            "i": 9.841,
+            "d": 0.32
+          },
+          {
+            "t": "Encabeçada",
+            "i": 11.982,
+            "d": 0.701
+          },
+          {
+            "t": "nos",
+            "i": 12.723,
+            "d": 0.14
+          },
+          {
+            "t": "manuscritos",
+            "i": 12.923,
+            "d": 0.56
+          },
+          {
+            "t": "gregos",
+            "i": 13.543,
+            "d": 0.4
+          },
+          {
+            "t": "como",
+            "i": 14.043,
+            "d": 0.24
+          },
+          {
+            "t": "Pros",
+            "i": 14.523,
+            "d": 0.261
+          },
+          {
+            "t": "Galatas",
+            "i": 14.884,
+            "d": 0.52
+          },
+          {
+            "t": "—",
+            "i": 15.404,
+            "d": 0.0
+          },
+          {
+            "t": "“Aos",
+            "i": 15.724,
+            "d": 0.2
+          },
+          {
+            "t": "Gálatas”",
+            "i": 15.984,
+            "d": 0.46
+          },
+          {
+            "t": "—,",
+            "i": 16.444,
+            "d": 0.0
+          },
+          {
+            "t": "a",
+            "i": 17.065,
+            "d": 0.02
+          },
+          {
+            "t": "epístola",
+            "i": 17.145,
+            "d": 0.48
+          },
+          {
+            "t": "foi",
+            "i": 17.685,
+            "d": 0.14
+          },
+          {
+            "t": "remetida",
+            "i": 17.885,
+            "d": 0.56
+          },
+          {
+            "t": "às",
+            "i": 18.505,
+            "d": 0.08
+          },
+          {
+            "t": "congregações",
+            "i": 18.625,
+            "d": 0.701
+          },
+          {
+            "t": "de",
+            "i": 19.346,
+            "d": 0.06
+          },
+          {
+            "t": "uma",
+            "i": 19.426,
+            "d": 0.1
+          },
+          {
+            "t": "província",
+            "i": 19.586,
+            "d": 0.42
+          },
+          {
+            "t": "romana",
+            "i": 20.046,
+            "d": 0.44
+          },
+          {
+            "t": "da",
+            "i": 20.546,
+            "d": 0.08
+          },
+          {
+            "t": "Ásia",
+            "i": 20.726,
+            "d": 0.22
+          },
+          {
+            "t": "Menor",
+            "i": 20.967,
+            "d": 0.32
+          },
+          {
+            "t": "cuja",
+            "i": 21.647,
+            "d": 0.18
+          },
+          {
+            "t": "população",
+            "i": 21.867,
+            "d": 0.6
+          },
+          {
+            "t": "incluía",
+            "i": 22.527,
+            "d": 0.48
+          },
+          {
+            "t": "descendentes",
+            "i": 23.088,
+            "d": 0.7
+          },
+          {
+            "t": "de",
+            "i": 23.828,
+            "d": 0.08
+          },
+          {
+            "t": "povos",
+            "i": 23.988,
+            "d": 0.3
+          },
+          {
+            "t": "celtas",
+            "i": 24.368,
+            "d": 0.44
+          },
+          {
+            "t": "que",
+            "i": 24.948,
+            "d": 0.08
+          },
+          {
+            "t": "haviam",
+            "i": 25.068,
+            "d": 0.361
+          },
+          {
+            "t": "migrado",
+            "i": 25.489,
+            "d": 0.44
+          },
+          {
+            "t": "séculos",
+            "i": 26.109,
+            "d": 0.42
+          },
+          {
+            "t": "antes.",
+            "i": 26.589,
+            "d": 0.28
+          },
+          {
+            "t": "Conhecida",
+            "i": 28.17,
+            "d": 0.52
+          },
+          {
+            "t": "na",
+            "i": 28.73,
+            "d": 0.06
+          },
+          {
+            "t": "história",
+            "i": 28.83,
+            "d": 0.36
+          },
+          {
+            "t": "da",
+            "i": 29.21,
+            "d": 0.061
+          },
+          {
+            "t": "Igreja",
+            "i": 29.311,
+            "d": 0.4
+          },
+          {
+            "t": "como",
+            "i": 29.871,
+            "d": 0.24
+          },
+          {
+            "t": "a",
+            "i": 30.271,
+            "d": 0.02
+          },
+          {
+            "t": "Magna",
+            "i": 30.431,
+            "d": 0.38
+          },
+          {
+            "t": "Carta",
+            "i": 30.951,
+            "d": 0.381
+          },
+          {
+            "t": "da",
+            "i": 31.412,
+            "d": 0.06
+          },
+          {
+            "t": "liberdade",
+            "i": 31.532,
+            "d": 0.56
+          },
+          {
+            "t": "cristã,",
+            "i": 32.112,
+            "d": 0.34
+          },
+          {
+            "t": "esta",
+            "i": 33.212,
+            "d": 0.16
+          },
+          {
+            "t": "carta",
+            "i": 33.433,
+            "d": 0.26
+          },
+          {
+            "t": "representa",
+            "i": 33.733,
+            "d": 0.64
+          },
+          {
+            "t": "o",
+            "i": 34.533,
+            "d": 0.02
+          },
+          {
+            "t": "brado",
+            "i": 34.713,
+            "d": 0.36
+          },
+          {
+            "t": "apostólico",
+            "i": 35.133,
+            "d": 0.641
+          },
+          {
+            "t": "definitivo",
+            "i": 35.834,
+            "d": 0.86
+          },
+          {
+            "t": "contra",
+            "i": 36.954,
+            "d": 0.3
+          },
+          {
+            "t": "o",
+            "i": 37.294,
+            "d": 0.02
+          },
+          {
+            "t": "legalismo",
+            "i": 37.374,
+            "d": 0.561
+          },
+          {
+            "t": "religioso,",
+            "i": 37.975,
+            "d": 0.6
+          },
+          {
+            "t": "afirmando",
+            "i": 39.255,
+            "d": 0.481
+          },
+          {
+            "t": "que",
+            "i": 39.816,
+            "d": 0.1
+          },
+          {
+            "t": "nenhum",
+            "i": 40.076,
+            "d": 0.44
+          },
+          {
+            "t": "ritual",
+            "i": 40.596,
+            "d": 0.42
+          },
+          {
+            "t": "ou",
+            "i": 41.096,
+            "d": 0.08
+          },
+          {
+            "t": "preceito",
+            "i": 41.216,
+            "d": 0.48
+          },
+          {
+            "t": "humano",
+            "i": 41.717,
+            "d": 0.36
+          },
+          {
+            "t": "tem",
+            "i": 42.297,
+            "d": 0.12
+          },
+          {
+            "t": "poder",
+            "i": 42.497,
+            "d": 0.32
+          },
+          {
+            "t": "de",
+            "i": 42.877,
+            "d": 0.08
+          },
+          {
+            "t": "completar",
+            "i": 42.997,
+            "d": 0.56
+          },
+          {
+            "t": "ou",
+            "i": 43.978,
+            "d": 0.06
+          },
+          {
+            "t": "substituir",
+            "i": 44.198,
+            "d": 0.74
+          },
+          {
+            "t": "a",
+            "i": 44.998,
+            "d": 0.02
+          },
+          {
+            "t": "obra",
+            "i": 45.138,
+            "d": 0.2
+          },
+          {
+            "t": "perfeita",
+            "i": 45.438,
+            "d": 0.601
+          },
+          {
+            "t": "consumada",
+            "i": 46.279,
+            "d": 0.72
+          },
+          {
+            "t": "pelo",
+            "i": 47.059,
+            "d": 0.22
+          },
+          {
+            "t": "Redentor",
+            "i": 47.379,
+            "d": 0.621
+          },
+          {
+            "t": "na",
+            "i": 48.08,
+            "d": 0.1
+          },
+          {
+            "t": "cruz.",
+            "i": 48.24,
+            "d": 0.3
+          }
+        ]
+      },
+      {
+        "i": 2,
+        "id": "contexto",
+        "subtitulo": "Autoria, o Perigo Judaizante e a Graça Inegociável",
+        "texto": "Autoria, o Perigo Judaizante e a Graça Inegociável. Escrita por volta dos anos 48 ou 49 d.C. — logo após a primeira viagem missionária de Paulo e antes ou por ocasião do Concílio de Jerusalém —, a epístola nasceu em um momento de extrema urgência teológica. Mestres judaizantes haviam invadido as congregações da Galácia, ensinando que a fé em Jesus não bastava: para serem plenamente aceitos por Deus, os crentes gentios precisavam ser circuncidados e submeter-se ao jugo da Lei mosaica. Diante dessa ameaça direta à essência da salvação, Paulo reage com santa veemência, omitindo as habituais ações de graças para declarar que qualquer acréscimo de obras meritórias anula a cruz e transforma o Evangelho em um falso evangelho digno de anátema.",
+        "inicio": 49.56,
+        "dur": 51.16,
+        "palavras": [
+          {
+            "t": "Autoria,",
+            "i": 49.82,
+            "d": 0.5
+          },
+          {
+            "t": "o",
+            "i": 50.74,
+            "d": 0.02
+          },
+          {
+            "t": "Perigo",
+            "i": 50.841,
+            "d": 0.38
+          },
+          {
+            "t": "Judaizante",
+            "i": 51.321,
+            "d": 0.7
+          },
+          {
+            "t": "e",
+            "i": 52.241,
+            "d": 0.02
+          },
+          {
+            "t": "a",
+            "i": 52.341,
+            "d": 0.02
+          },
+          {
+            "t": "Graça",
+            "i": 52.481,
+            "d": 0.4
+          },
+          {
+            "t": "Inegociável.",
+            "i": 52.961,
+            "d": 0.801
+          },
+          {
+            "t": "Escrita",
+            "i": 54.802,
+            "d": 0.4
+          },
+          {
+            "t": "por",
+            "i": 55.242,
+            "d": 0.12
+          },
+          {
+            "t": "volta",
+            "i": 55.422,
+            "d": 0.3
+          },
+          {
+            "t": "dos",
+            "i": 55.762,
+            "d": 0.14
+          },
+          {
+            "t": "anos",
+            "i": 55.963,
+            "d": 0.18
+          },
+          {
+            "t": "48",
+            "i": 56.203,
+            "d": 0.72
+          },
+          {
+            "t": "ou",
+            "i": 57.003,
+            "d": 0.08
+          },
+          {
+            "t": "49",
+            "i": 57.123,
+            "d": 1.02
+          },
+          {
+            "t": "d.C.",
+            "i": 58.143,
+            "d": 0.06
+          },
+          {
+            "t": "—",
+            "i": 58.203,
+            "d": 0.0
+          },
+          {
+            "t": "logo",
+            "i": 58.944,
+            "d": 0.16
+          },
+          {
+            "t": "após",
+            "i": 59.144,
+            "d": 0.22
+          },
+          {
+            "t": "a",
+            "i": 59.424,
+            "d": 0.02
+          },
+          {
+            "t": "primeira",
+            "i": 59.464,
+            "d": 0.38
+          },
+          {
+            "t": "viagem",
+            "i": 59.884,
+            "d": 0.34
+          },
+          {
+            "t": "missionária",
+            "i": 60.244,
+            "d": 0.5
+          },
+          {
+            "t": "de",
+            "i": 60.764,
+            "d": 0.08
+          },
+          {
+            "t": "Paulo",
+            "i": 60.904,
+            "d": 0.281
+          },
+          {
+            "t": "e",
+            "i": 61.625,
+            "d": 0.02
+          },
+          {
+            "t": "antes",
+            "i": 61.925,
+            "d": 0.36
+          },
+          {
+            "t": "ou",
+            "i": 62.485,
+            "d": 0.12
+          },
+          {
+            "t": "por",
+            "i": 62.685,
+            "d": 0.14
+          },
+          {
+            "t": "ocasião",
+            "i": 62.845,
+            "d": 0.44
+          },
+          {
+            "t": "do",
+            "i": 63.345,
+            "d": 0.06
+          },
+          {
+            "t": "Concílio",
+            "i": 63.445,
+            "d": 0.481
+          },
+          {
+            "t": "de",
+            "i": 63.966,
+            "d": 0.06
+          },
+          {
+            "t": "Jerusalém",
+            "i": 64.086,
+            "d": 0.48
+          },
+          {
+            "t": "—,",
+            "i": 64.566,
+            "d": 0.0
+          },
+          {
+            "t": "a",
+            "i": 64.966,
+            "d": 0.02
+          },
+          {
+            "t": "epístola",
+            "i": 65.066,
+            "d": 0.46
+          },
+          {
+            "t": "nasceu",
+            "i": 65.586,
+            "d": 0.38
+          },
+          {
+            "t": "em",
+            "i": 66.026,
+            "d": 0.06
+          },
+          {
+            "t": "um",
+            "i": 66.126,
+            "d": 0.04
+          },
+          {
+            "t": "momento",
+            "i": 66.207,
+            "d": 0.4
+          },
+          {
+            "t": "de",
+            "i": 66.667,
+            "d": 0.06
+          },
+          {
+            "t": "extrema",
+            "i": 66.787,
+            "d": 0.58
+          },
+          {
+            "t": "urgência",
+            "i": 67.427,
+            "d": 0.44
+          },
+          {
+            "t": "teológica.",
+            "i": 67.927,
+            "d": 0.54
+          },
+          {
+            "t": "Mestres",
+            "i": 69.048,
+            "d": 0.46
+          },
+          {
+            "t": "judaizantes",
+            "i": 69.548,
+            "d": 0.72
+          },
+          {
+            "t": "haviam",
+            "i": 70.288,
+            "d": 0.28
+          },
+          {
+            "t": "invadido",
+            "i": 70.608,
+            "d": 0.54
+          },
+          {
+            "t": "as",
+            "i": 71.168,
+            "d": 0.08
+          },
+          {
+            "t": "congregações",
+            "i": 71.288,
+            "d": 0.641
+          },
+          {
+            "t": "da",
+            "i": 71.949,
+            "d": 0.06
+          },
+          {
+            "t": "Galácia,",
+            "i": 72.049,
+            "d": 0.46
+          },
+          {
+            "t": "ensinando",
+            "i": 72.869,
+            "d": 0.44
+          },
+          {
+            "t": "que",
+            "i": 73.349,
+            "d": 0.08
+          },
+          {
+            "t": "a",
+            "i": 73.449,
+            "d": 0.04
+          },
+          {
+            "t": "fé",
+            "i": 73.589,
+            "d": 0.1
+          },
+          {
+            "t": "em",
+            "i": 73.729,
+            "d": 0.04
+          },
+          {
+            "t": "Jesus",
+            "i": 73.849,
+            "d": 0.361
+          },
+          {
+            "t": "não",
+            "i": 74.43,
+            "d": 0.14
+          },
+          {
+            "t": "bastava:",
+            "i": 74.61,
+            "d": 0.42
+          },
+          {
+            "t": "para",
+            "i": 75.47,
+            "d": 0.14
+          },
+          {
+            "t": "serem",
+            "i": 75.67,
+            "d": 0.22
+          },
+          {
+            "t": "plenamente",
+            "i": 75.95,
+            "d": 0.46
+          },
+          {
+            "t": "aceitos",
+            "i": 76.451,
+            "d": 0.38
+          },
+          {
+            "t": "por",
+            "i": 76.871,
+            "d": 0.12
+          },
+          {
+            "t": "Deus,",
+            "i": 77.031,
+            "d": 0.24
+          },
+          {
+            "t": "os",
+            "i": 77.631,
+            "d": 0.08
+          },
+          {
+            "t": "crentes",
+            "i": 77.771,
+            "d": 0.36
+          },
+          {
+            "t": "gentios",
+            "i": 78.211,
+            "d": 0.52
+          },
+          {
+            "t": "precisavam",
+            "i": 78.831,
+            "d": 0.541
+          },
+          {
+            "t": "ser",
+            "i": 79.432,
+            "d": 0.12
+          },
+          {
+            "t": "circuncidados",
+            "i": 79.652,
+            "d": 0.88
+          },
+          {
+            "t": "e",
+            "i": 80.832,
+            "d": 0.02
+          },
+          {
+            "t": "submeter-se",
+            "i": 81.012,
+            "d": 0.721
+          },
+          {
+            "t": "ao",
+            "i": 81.793,
+            "d": 0.08
+          },
+          {
+            "t": "jugo",
+            "i": 81.973,
+            "d": 0.34
+          },
+          {
+            "t": "da",
+            "i": 82.353,
+            "d": 0.1
+          },
+          {
+            "t": "Lei",
+            "i": 82.513,
+            "d": 0.12
+          },
+          {
+            "t": "mosaica.",
+            "i": 82.693,
+            "d": 0.44
+          },
+          {
+            "t": "Diante",
+            "i": 83.973,
+            "d": 0.301
+          },
+          {
+            "t": "dessa",
+            "i": 84.314,
+            "d": 0.22
+          },
+          {
+            "t": "ameaça",
+            "i": 84.574,
+            "d": 0.38
+          },
+          {
+            "t": "direta",
+            "i": 85.034,
+            "d": 0.44
+          },
+          {
+            "t": "à",
+            "i": 85.514,
+            "d": 0.02
+          },
+          {
+            "t": "essência",
+            "i": 85.594,
+            "d": 0.44
+          },
+          {
+            "t": "da",
+            "i": 86.074,
+            "d": 0.06
+          },
+          {
+            "t": "salvação,",
+            "i": 86.194,
+            "d": 0.481
+          },
+          {
+            "t": "Paulo",
+            "i": 87.115,
+            "d": 0.24
+          },
+          {
+            "t": "reage",
+            "i": 87.415,
+            "d": 0.38
+          },
+          {
+            "t": "com",
+            "i": 87.875,
+            "d": 0.14
+          },
+          {
+            "t": "santa",
+            "i": 88.235,
+            "d": 0.32
+          },
+          {
+            "t": "veemência,",
+            "i": 88.615,
+            "d": 0.5
+          },
+          {
+            "t": "omitindo",
+            "i": 89.596,
+            "d": 0.4
+          },
+          {
+            "t": "as",
+            "i": 90.036,
+            "d": 0.06
+          },
+          {
+            "t": "habituais",
+            "i": 90.136,
+            "d": 0.5
+          },
+          {
+            "t": "ações",
+            "i": 90.676,
+            "d": 0.32
+          },
+          {
+            "t": "de",
+            "i": 91.036,
+            "d": 0.06
+          },
+          {
+            "t": "graças",
+            "i": 91.156,
+            "d": 0.44
+          },
+          {
+            "t": "para",
+            "i": 91.897,
+            "d": 0.14
+          },
+          {
+            "t": "declarar",
+            "i": 92.077,
+            "d": 0.42
+          },
+          {
+            "t": "que",
+            "i": 92.557,
+            "d": 0.1
+          },
+          {
+            "t": "qualquer",
+            "i": 92.737,
+            "d": 0.5
+          },
+          {
+            "t": "acréscimo",
+            "i": 93.277,
+            "d": 0.54
+          },
+          {
+            "t": "de",
+            "i": 93.877,
+            "d": 0.08
+          },
+          {
+            "t": "obras",
+            "i": 94.057,
+            "d": 0.22
+          },
+          {
+            "t": "meritórias",
+            "i": 94.317,
+            "d": 0.521
+          },
+          {
+            "t": "anula",
+            "i": 95.218,
+            "d": 0.42
+          },
+          {
+            "t": "a",
+            "i": 95.678,
+            "d": 0.02
+          },
+          {
+            "t": "cruz",
+            "i": 95.758,
+            "d": 0.24
+          },
+          {
+            "t": "e",
+            "i": 96.318,
+            "d": 0.02
+          },
+          {
+            "t": "transforma",
+            "i": 96.418,
+            "d": 0.561
+          },
+          {
+            "t": "o",
+            "i": 97.039,
+            "d": 0.02
+          },
+          {
+            "t": "Evangelho",
+            "i": 97.139,
+            "d": 0.48
+          },
+          {
+            "t": "em",
+            "i": 97.819,
+            "d": 0.06
+          },
+          {
+            "t": "um",
+            "i": 97.919,
+            "d": 0.06
+          },
+          {
+            "t": "falso",
+            "i": 98.099,
+            "d": 0.3
+          },
+          {
+            "t": "evangelho",
+            "i": 98.459,
+            "d": 0.48
+          },
+          {
+            "t": "digno",
+            "i": 99.359,
+            "d": 0.361
+          },
+          {
+            "t": "de",
+            "i": 99.78,
+            "d": 0.06
+          },
+          {
+            "t": "anátema.",
+            "i": 99.88,
+            "d": 0.44
+          }
+        ]
+      },
+      {
+        "i": 3,
+        "id": "estrutura",
+        "subtitulo": "Estrutura Teológica e Tríplice Movimento",
+        "texto": "Estrutura Teológica e Tríplice Movimento. O argumento paulino articula-se com rigor magistral em três blocos de dois capítulos. O primeiro bloco, nos capítulos 1 e 2, é de natureza histórico-autobiográfica: Paulo defende a origem divina de seu apostolado, recebido diretamente pela revelação de Jesus Cristo e validado fraternalmente pelos líderes da igreja em Jerusalém, relatando inclusive sua firme repreensão a Pedro em Antioquia pela integridade da fé. O segundo bloco, nos capítulos 3 e 4, constitui o cerne teológico da carta: mediante profusa argumentação bíblica, demonstra que a justificação ocorre unicamente pela fé, tornando os crentes verdadeiros herdeiros da promessa feita a Abraão e libertando-os da custódia transitória da Lei. O terceiro bloco, nos capítulos 5 e 6, desdobra a ética sublime da liberdade: liberto da servidão legalista, o crente é advertido contra a libertinagem carnal e convidado a andar no Espírito, gerando seu fruto bendito de amor, alegria e paz, enquanto carrega no corpo as marcas de Jesus.",
+        "inicio": 101.32,
+        "dur": 73.16,
+        "palavras": [
+          {
+            "t": "Estrutura",
+            "i": 101.62,
+            "d": 0.6
+          },
+          {
+            "t": "Teológica",
+            "i": 102.3,
+            "d": 0.7
+          },
+          {
+            "t": "e",
+            "i": 103.261,
+            "d": 0.02
+          },
+          {
+            "t": "Tríplice",
+            "i": 103.441,
+            "d": 0.5
+          },
+          {
+            "t": "Movimento.",
+            "i": 103.981,
+            "d": 0.5
+          },
+          {
+            "t": "O",
+            "i": 105.381,
+            "d": 0.02
+          },
+          {
+            "t": "argumento",
+            "i": 105.481,
+            "d": 0.4
+          },
+          {
+            "t": "paulino",
+            "i": 105.921,
+            "d": 0.48
+          },
+          {
+            "t": "articula-se",
+            "i": 106.461,
+            "d": 0.741
+          },
+          {
+            "t": "com",
+            "i": 107.282,
+            "d": 0.14
+          },
+          {
+            "t": "rigor",
+            "i": 107.502,
+            "d": 0.34
+          },
+          {
+            "t": "magistral",
+            "i": 107.942,
+            "d": 0.7
+          },
+          {
+            "t": "em",
+            "i": 108.862,
+            "d": 0.08
+          },
+          {
+            "t": "três",
+            "i": 109.102,
+            "d": 0.24
+          },
+          {
+            "t": "blocos",
+            "i": 109.422,
+            "d": 0.42
+          },
+          {
+            "t": "de",
+            "i": 110.002,
+            "d": 0.08
+          },
+          {
+            "t": "dois",
+            "i": 110.202,
+            "d": 0.18
+          },
+          {
+            "t": "capítulos.",
+            "i": 110.422,
+            "d": 0.521
+          },
+          {
+            "t": "O",
+            "i": 111.603,
+            "d": 0.02
+          },
+          {
+            "t": "primeiro",
+            "i": 111.683,
+            "d": 0.28
+          },
+          {
+            "t": "bloco,",
+            "i": 112.003,
+            "d": 0.3
+          },
+          {
+            "t": "nos",
+            "i": 112.503,
+            "d": 0.1
+          },
+          {
+            "t": "capítulos",
+            "i": 112.643,
+            "d": 0.5
+          },
+          {
+            "t": "1",
+            "i": 113.303,
+            "d": 0.06
+          },
+          {
+            "t": "e",
+            "i": 113.443,
+            "d": 0.02
+          },
+          {
+            "t": "2,",
+            "i": 113.523,
+            "d": 0.24
+          },
+          {
+            "t": "é",
+            "i": 114.184,
+            "d": 0.02
+          },
+          {
+            "t": "de",
+            "i": 114.264,
+            "d": 0.06
+          },
+          {
+            "t": "natureza",
+            "i": 114.364,
+            "d": 0.48
+          },
+          {
+            "t": "histórico-autobiográfica:",
+            "i": 114.904,
+            "d": 1.56
+          },
+          {
+            "t": "Paulo",
+            "i": 117.184,
+            "d": 0.28
+          },
+          {
+            "t": "defende",
+            "i": 117.504,
+            "d": 0.401
+          },
+          {
+            "t": "a",
+            "i": 117.925,
+            "d": 0.04
+          },
+          {
+            "t": "origem",
+            "i": 118.005,
+            "d": 0.36
+          },
+          {
+            "t": "divina",
+            "i": 118.445,
+            "d": 0.48
+          },
+          {
+            "t": "de",
+            "i": 118.965,
+            "d": 0.08
+          },
+          {
+            "t": "seu",
+            "i": 119.105,
+            "d": 0.1
+          },
+          {
+            "t": "apostolado,",
+            "i": 119.245,
+            "d": 0.66
+          },
+          {
+            "t": "recebido",
+            "i": 120.225,
+            "d": 0.52
+          },
+          {
+            "t": "diretamente",
+            "i": 120.885,
+            "d": 0.801
+          },
+          {
+            "t": "pela",
+            "i": 121.726,
+            "d": 0.2
+          },
+          {
+            "t": "revelação",
+            "i": 121.966,
+            "d": 0.56
+          },
+          {
+            "t": "de",
+            "i": 122.566,
+            "d": 0.06
+          },
+          {
+            "t": "Jesus",
+            "i": 122.686,
+            "d": 0.26
+          },
+          {
+            "t": "Cristo",
+            "i": 123.006,
+            "d": 0.34
+          },
+          {
+            "t": "e",
+            "i": 123.666,
+            "d": 0.02
+          },
+          {
+            "t": "validado",
+            "i": 123.746,
+            "d": 0.58
+          },
+          {
+            "t": "fraternalmente",
+            "i": 124.426,
+            "d": 0.901
+          },
+          {
+            "t": "pelos",
+            "i": 125.387,
+            "d": 0.26
+          },
+          {
+            "t": "líderes",
+            "i": 125.767,
+            "d": 0.34
+          },
+          {
+            "t": "da",
+            "i": 126.127,
+            "d": 0.06
+          },
+          {
+            "t": "igreja",
+            "i": 126.247,
+            "d": 0.32
+          },
+          {
+            "t": "em",
+            "i": 126.607,
+            "d": 0.04
+          },
+          {
+            "t": "Jerusalém,",
+            "i": 126.667,
+            "d": 0.5
+          },
+          {
+            "t": "relatando",
+            "i": 127.507,
+            "d": 0.48
+          },
+          {
+            "t": "inclusive",
+            "i": 128.107,
+            "d": 0.56
+          },
+          {
+            "t": "sua",
+            "i": 128.948,
+            "d": 0.18
+          },
+          {
+            "t": "firme",
+            "i": 129.268,
+            "d": 0.3
+          },
+          {
+            "t": "repreensão",
+            "i": 129.628,
+            "d": 0.54
+          },
+          {
+            "t": "a",
+            "i": 130.208,
+            "d": 0.02
+          },
+          {
+            "t": "Pedro",
+            "i": 130.348,
+            "d": 0.32
+          },
+          {
+            "t": "em",
+            "i": 130.748,
+            "d": 0.06
+          },
+          {
+            "t": "Antioquia",
+            "i": 130.868,
+            "d": 0.56
+          },
+          {
+            "t": "pela",
+            "i": 131.668,
+            "d": 0.22
+          },
+          {
+            "t": "integridade",
+            "i": 131.948,
+            "d": 0.621
+          },
+          {
+            "t": "da",
+            "i": 132.609,
+            "d": 0.06
+          },
+          {
+            "t": "fé.",
+            "i": 132.729,
+            "d": 0.1
+          },
+          {
+            "t": "O",
+            "i": 133.829,
+            "d": 0.02
+          },
+          {
+            "t": "segundo",
+            "i": 133.909,
+            "d": 0.28
+          },
+          {
+            "t": "bloco,",
+            "i": 134.209,
+            "d": 0.32
+          },
+          {
+            "t": "nos",
+            "i": 134.809,
+            "d": 0.14
+          },
+          {
+            "t": "capítulos",
+            "i": 134.989,
+            "d": 0.48
+          },
+          {
+            "t": "3",
+            "i": 135.529,
+            "d": 0.2
+          },
+          {
+            "t": "e",
+            "i": 135.769,
+            "d": 0.02
+          },
+          {
+            "t": "4,",
+            "i": 135.849,
+            "d": 0.321
+          },
+          {
+            "t": "constitui",
+            "i": 136.49,
+            "d": 0.52
+          },
+          {
+            "t": "o",
+            "i": 137.07,
+            "d": 0.02
+          },
+          {
+            "t": "cerne",
+            "i": 137.29,
+            "d": 0.38
+          },
+          {
+            "t": "teológico",
+            "i": 137.77,
+            "d": 0.62
+          },
+          {
+            "t": "da",
+            "i": 138.43,
+            "d": 0.08
+          },
+          {
+            "t": "carta:",
+            "i": 138.57,
+            "d": 0.32
+          },
+          {
+            "t": "mediante",
+            "i": 139.61,
+            "d": 0.481
+          },
+          {
+            "t": "profusa",
+            "i": 140.131,
+            "d": 0.52
+          },
+          {
+            "t": "argumentação",
+            "i": 140.711,
+            "d": 0.56
+          },
+          {
+            "t": "bíblica,",
+            "i": 141.331,
+            "d": 0.38
+          },
+          {
+            "t": "demonstra",
+            "i": 142.051,
+            "d": 0.5
+          },
+          {
+            "t": "que",
+            "i": 142.611,
+            "d": 0.1
+          },
+          {
+            "t": "a",
+            "i": 142.751,
+            "d": 0.02
+          },
+          {
+            "t": "justificação",
+            "i": 142.831,
+            "d": 0.721
+          },
+          {
+            "t": "ocorre",
+            "i": 143.612,
+            "d": 0.38
+          },
+          {
+            "t": "unicamente",
+            "i": 144.312,
+            "d": 0.76
+          },
+          {
+            "t": "pela",
+            "i": 145.132,
+            "d": 0.2
+          },
+          {
+            "t": "fé,",
+            "i": 145.472,
+            "d": 0.12
+          },
+          {
+            "t": "tornando",
+            "i": 146.112,
+            "d": 0.38
+          },
+          {
+            "t": "os",
+            "i": 146.532,
+            "d": 0.08
+          },
+          {
+            "t": "crentes",
+            "i": 146.672,
+            "d": 0.381
+          },
+          {
+            "t": "verdadeiros",
+            "i": 147.233,
+            "d": 0.72
+          },
+          {
+            "t": "herdeiros",
+            "i": 147.993,
+            "d": 0.46
+          },
+          {
+            "t": "da",
+            "i": 148.473,
+            "d": 0.06
+          },
+          {
+            "t": "promessa",
+            "i": 148.573,
+            "d": 0.48
+          },
+          {
+            "t": "feita",
+            "i": 149.173,
+            "d": 0.28
+          },
+          {
+            "t": "a",
+            "i": 149.513,
+            "d": 0.04
+          },
+          {
+            "t": "Abraão",
+            "i": 149.613,
+            "d": 0.38
+          },
+          {
+            "t": "e",
+            "i": 150.333,
+            "d": 0.02
+          },
+          {
+            "t": "libertando-os",
+            "i": 150.413,
+            "d": 0.741
+          },
+          {
+            "t": "da",
+            "i": 151.194,
+            "d": 0.08
+          },
+          {
+            "t": "custódia",
+            "i": 151.334,
+            "d": 0.48
+          },
+          {
+            "t": "transitória",
+            "i": 151.894,
+            "d": 0.68
+          },
+          {
+            "t": "da",
+            "i": 152.614,
+            "d": 0.06
+          },
+          {
+            "t": "Lei.",
+            "i": 152.734,
+            "d": 0.16
+          },
+          {
+            "t": "O",
+            "i": 153.814,
+            "d": 0.02
+          },
+          {
+            "t": "terceiro",
+            "i": 153.894,
+            "d": 0.38
+          },
+          {
+            "t": "bloco,",
+            "i": 154.314,
+            "d": 0.301
+          },
+          {
+            "t": "nos",
+            "i": 154.875,
+            "d": 0.14
+          },
+          {
+            "t": "capítulos",
+            "i": 155.055,
+            "d": 0.46
+          },
+          {
+            "t": "5",
+            "i": 155.575,
+            "d": 0.18
+          },
+          {
+            "t": "e",
+            "i": 155.795,
+            "d": 0.02
+          },
+          {
+            "t": "6,",
+            "i": 155.895,
+            "d": 0.22
+          },
+          {
+            "t": "desdobra",
+            "i": 156.495,
+            "d": 0.5
+          },
+          {
+            "t": "a",
+            "i": 157.035,
+            "d": 0.02
+          },
+          {
+            "t": "ética",
+            "i": 157.155,
+            "d": 0.34
+          },
+          {
+            "t": "sublime",
+            "i": 157.635,
+            "d": 0.561
+          },
+          {
+            "t": "da",
+            "i": 158.236,
+            "d": 0.06
+          },
+          {
+            "t": "liberdade:",
+            "i": 158.356,
+            "d": 0.54
+          },
+          {
+            "t": "liberto",
+            "i": 159.556,
+            "d": 0.48
+          },
+          {
+            "t": "da",
+            "i": 160.076,
+            "d": 0.08
+          },
+          {
+            "t": "servidão",
+            "i": 160.256,
+            "d": 0.4
+          },
+          {
+            "t": "legalista,",
+            "i": 160.696,
+            "d": 0.54
+          },
+          {
+            "t": "o",
+            "i": 161.576,
+            "d": 0.02
+          },
+          {
+            "t": "crente",
+            "i": 161.697,
+            "d": 0.38
+          },
+          {
+            "t": "é",
+            "i": 162.137,
+            "d": 0.02
+          },
+          {
+            "t": "advertido",
+            "i": 162.177,
+            "d": 0.72
+          },
+          {
+            "t": "contra",
+            "i": 162.957,
+            "d": 0.28
+          },
+          {
+            "t": "a",
+            "i": 163.357,
+            "d": 0.02
+          },
+          {
+            "t": "libertinagem",
+            "i": 163.417,
+            "d": 0.66
+          },
+          {
+            "t": "carnal",
+            "i": 164.137,
+            "d": 0.42
+          },
+          {
+            "t": "e",
+            "i": 164.837,
+            "d": 0.02
+          },
+          {
+            "t": "convidado",
+            "i": 164.917,
+            "d": 0.541
+          },
+          {
+            "t": "a",
+            "i": 165.478,
+            "d": 0.02
+          },
+          {
+            "t": "andar",
+            "i": 165.538,
+            "d": 0.28
+          },
+          {
+            "t": "no",
+            "i": 165.878,
+            "d": 0.06
+          },
+          {
+            "t": "Espírito,",
+            "i": 165.998,
+            "d": 0.58
+          },
+          {
+            "t": "gerando",
+            "i": 166.998,
+            "d": 0.42
+          },
+          {
+            "t": "seu",
+            "i": 167.538,
+            "d": 0.14
+          },
+          {
+            "t": "fruto",
+            "i": 167.738,
+            "d": 0.28
+          },
+          {
+            "t": "bendito",
+            "i": 168.058,
+            "d": 0.52
+          },
+          {
+            "t": "de",
+            "i": 168.678,
+            "d": 0.12
+          },
+          {
+            "t": "amor,",
+            "i": 168.978,
+            "d": 0.341
+          },
+          {
+            "t": "alegria",
+            "i": 169.719,
+            "d": 0.52
+          },
+          {
+            "t": "e",
+            "i": 170.579,
+            "d": 0.02
+          },
+          {
+            "t": "paz,",
+            "i": 170.719,
+            "d": 0.28
+          },
+          {
+            "t": "enquanto",
+            "i": 171.499,
+            "d": 0.32
+          },
+          {
+            "t": "carrega",
+            "i": 171.879,
+            "d": 0.42
+          },
+          {
+            "t": "no",
+            "i": 172.339,
+            "d": 0.06
+          },
+          {
+            "t": "corpo",
+            "i": 172.459,
+            "d": 0.381
+          },
+          {
+            "t": "as",
+            "i": 173.06,
+            "d": 0.1
+          },
+          {
+            "t": "marcas",
+            "i": 173.26,
+            "d": 0.36
+          },
+          {
+            "t": "de",
+            "i": 173.68,
+            "d": 0.06
+          },
+          {
+            "t": "Jesus.",
+            "i": 173.8,
+            "d": 0.38
+          }
+        ]
+      },
+      {
+        "i": 4,
+        "id": "mensagem",
+        "subtitulo": "Mensagem Central",
+        "texto": "Mensagem Central. A Epístola aos Gálatas afirma com autoridade imutável que Cristo nos libertou para que sejamos verdadeiramente livres: nenhuma obra humana pode justificar o pecador, cabendo-nos repousar com gratidão e intrepidez unicamente na graça que emana da cruz redentora.",
+        "inicio": 175.08,
+        "dur": 20.72,
+        "palavras": [
+          {
+            "t": "Mensagem",
+            "i": 175.48,
+            "d": 0.721
+          },
+          {
+            "t": "Central.",
+            "i": 176.281,
+            "d": 0.441
+          },
+          {
+            "t": "A",
+            "i": 177.803,
+            "d": 0.02
+          },
+          {
+            "t": "Epístola",
+            "i": 177.903,
+            "d": 0.56
+          },
+          {
+            "t": "aos",
+            "i": 178.483,
+            "d": 0.12
+          },
+          {
+            "t": "Gálatas",
+            "i": 178.643,
+            "d": 0.501
+          },
+          {
+            "t": "afirma",
+            "i": 179.284,
+            "d": 0.32
+          },
+          {
+            "t": "com",
+            "i": 179.664,
+            "d": 0.101
+          },
+          {
+            "t": "autoridade",
+            "i": 179.845,
+            "d": 0.74
+          },
+          {
+            "t": "imutável",
+            "i": 180.765,
+            "d": 0.601
+          },
+          {
+            "t": "que",
+            "i": 181.666,
+            "d": 0.08
+          },
+          {
+            "t": "Cristo",
+            "i": 181.867,
+            "d": 0.4
+          },
+          {
+            "t": "nos",
+            "i": 182.307,
+            "d": 0.14
+          },
+          {
+            "t": "libertou",
+            "i": 182.487,
+            "d": 0.461
+          },
+          {
+            "t": "para",
+            "i": 183.208,
+            "d": 0.14
+          },
+          {
+            "t": "que",
+            "i": 183.388,
+            "d": 0.08
+          },
+          {
+            "t": "sejamos",
+            "i": 183.528,
+            "d": 0.441
+          },
+          {
+            "t": "verdadeiramente",
+            "i": 184.069,
+            "d": 0.901
+          },
+          {
+            "t": "livres:",
+            "i": 185.03,
+            "d": 0.38
+          },
+          {
+            "t": "nenhuma",
+            "i": 186.091,
+            "d": 0.44
+          },
+          {
+            "t": "obra",
+            "i": 186.631,
+            "d": 0.18
+          },
+          {
+            "t": "humana",
+            "i": 186.831,
+            "d": 0.361
+          },
+          {
+            "t": "pode",
+            "i": 187.292,
+            "d": 0.22
+          },
+          {
+            "t": "justificar",
+            "i": 187.552,
+            "d": 0.661
+          },
+          {
+            "t": "o",
+            "i": 188.273,
+            "d": 0.02
+          },
+          {
+            "t": "pecador,",
+            "i": 188.333,
+            "d": 0.42
+          },
+          {
+            "t": "cabendo-nos",
+            "i": 189.154,
+            "d": 0.56
+          },
+          {
+            "t": "repousar",
+            "i": 189.754,
+            "d": 0.561
+          },
+          {
+            "t": "com",
+            "i": 190.395,
+            "d": 0.12
+          },
+          {
+            "t": "gratidão",
+            "i": 190.575,
+            "d": 0.56
+          },
+          {
+            "t": "e",
+            "i": 191.256,
+            "d": 0.02
+          },
+          {
+            "t": "intrepidez",
+            "i": 191.356,
+            "d": 0.58
+          },
+          {
+            "t": "unicamente",
+            "i": 192.457,
+            "d": 0.781
+          },
+          {
+            "t": "na",
+            "i": 193.278,
+            "d": 0.08
+          },
+          {
+            "t": "graça",
+            "i": 193.478,
+            "d": 0.4
+          },
+          {
+            "t": "que",
+            "i": 193.938,
+            "d": 0.08
+          },
+          {
+            "t": "emana",
+            "i": 194.078,
+            "d": 0.341
+          },
+          {
+            "t": "da",
+            "i": 194.459,
+            "d": 0.08
+          },
+          {
+            "t": "cruz",
+            "i": 194.599,
+            "d": 0.24
+          },
+          {
+            "t": "redentora.",
+            "i": 194.919,
+            "d": 0.561
+          }
+        ]
+      }
+    ]
+  }
 }

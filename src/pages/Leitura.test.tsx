@@ -104,6 +104,7 @@ vi.mock('../lib/content', () => ({
     ordem === 1607 ? PERICOPE_MATEUS_3 : ordem === 3146 ? PERICOPE_102 : undefined,
   anteriorNoTestamento: () => null,
   proximaNoTestamento: () => null,
+  proximoPassoDeLeitura: () => null,
   refLabel: () => 'Salmos 102:1–2',
   testamentOf: () => 'AT',
   testamentLabel: () => 'Antigo Testamento',

@@ -26,5 +26,2009 @@
       "subtitulo": "Mensagem Central",
       "texto": "Segunda aos Tessalonicenses conclama a Igreja a manter os olhos fitos na vitória definitiva do Cordeiro, sem jamais abandonar a sobriedade espiritual, a disciplina moral e o labor diário no serviço do Reino."
     }
-  ]
+  ],
+  "audio": {
+    "arquivo": "2-tessalonicenses.m4a",
+    "duracao_segundos": 182.68,
+    "duracao_minutos": 4,
+    "voz": "Algenib",
+    "modelo": "gemini-3.8-flash-tts",
+    "unidades": [
+      {
+        "i": 0,
+        "id": "cabecalho",
+        "subtitulo": "Segunda Epístola do Apóstolo Paulo aos Tessalonicenses",
+        "texto": "Segunda Epístola do Apóstolo Paulo aos Tessalonicenses. Introdução à Segunda Epístola aos Tessalonicenses.",
+        "inicio": 0,
+        "dur": 8.68,
+        "palavras": [
+          {
+            "t": "Segunda",
+            "i": 0.321,
+            "d": 0.541
+          },
+          {
+            "t": "Epístola",
+            "i": 0.922,
+            "d": 0.642
+          },
+          {
+            "t": "do",
+            "i": 1.664,
+            "d": 0.08
+          },
+          {
+            "t": "Apóstolo",
+            "i": 1.804,
+            "d": 0.602
+          },
+          {
+            "t": "Paulo",
+            "i": 2.506,
+            "d": 0.341
+          },
+          {
+            "t": "aos",
+            "i": 3.107,
+            "d": 0.161
+          },
+          {
+            "t": "Tessalonicenses.",
+            "i": 3.368,
+            "d": 1.002
+          },
+          {
+            "t": "Introdução",
+            "i": 4.971,
+            "d": 0.662
+          },
+          {
+            "t": "à",
+            "i": 5.914,
+            "d": 0.02
+          },
+          {
+            "t": "Segunda",
+            "i": 6.114,
+            "d": 0.361
+          },
+          {
+            "t": "Epístola",
+            "i": 6.515,
+            "d": 0.561
+          },
+          {
+            "t": "aos",
+            "i": 7.257,
+            "d": 0.16
+          },
+          {
+            "t": "Tessalonicenses.",
+            "i": 7.477,
+            "d": 0.902
+          }
+        ]
+      },
+      {
+        "i": 1,
+        "id": "etimologia",
+        "subtitulo": "A Continuidade Epistolar e a Sobriedade Profética",
+        "texto": "A Continuidade Epistolar e a Sobriedade Profética. Conhecida nos manuscritos gregos como Pros Thessalonikeis B — “Segunda aos Tessalonicenses” —, esta missiva representa a pronta continuidade pastoral de Paulo para com os crentes da capital macedônia. Enviada poucos meses após a primeira epístola, a carta reafirma a autoridade apostólica e serve como corretivo profético indispensável para salvaguardar a estabilidade emocional, teológica e prática da congregação.",
+        "inicio": 9.28,
+        "dur": 32.44,
+        "palavras": [
+          {
+            "t": "A",
+            "i": 9.58,
+            "d": 0.02
+          },
+          {
+            "t": "Continuidade",
+            "i": 9.7,
+            "d": 0.861
+          },
+          {
+            "t": "Epistolar",
+            "i": 10.601,
+            "d": 0.56
+          },
+          {
+            "t": "e",
+            "i": 11.421,
+            "d": 0.02
+          },
+          {
+            "t": "a",
+            "i": 11.521,
+            "d": 0.02
+          },
+          {
+            "t": "Sobriedade",
+            "i": 11.681,
+            "d": 0.681
+          },
+          {
+            "t": "Profética.",
+            "i": 12.402,
+            "d": 0.58
+          },
+          {
+            "t": "Conhecida",
+            "i": 13.943,
+            "d": 0.58
+          },
+          {
+            "t": "nos",
+            "i": 14.563,
+            "d": 0.14
+          },
+          {
+            "t": "manuscritos",
+            "i": 14.763,
+            "d": 0.601
+          },
+          {
+            "t": "gregos",
+            "i": 15.404,
+            "d": 0.4
+          },
+          {
+            "t": "como",
+            "i": 15.904,
+            "d": 0.24
+          },
+          {
+            "t": "Pros",
+            "i": 16.424,
+            "d": 0.341
+          },
+          {
+            "t": "Thessalonikeis",
+            "i": 16.825,
+            "d": 0.86
+          },
+          {
+            "t": "B",
+            "i": 17.765,
+            "d": 0.02
+          },
+          {
+            "t": "—",
+            "i": 17.785,
+            "d": 0.0
+          },
+          {
+            "t": "“Segunda",
+            "i": 18.366,
+            "d": 0.54
+          },
+          {
+            "t": "aos",
+            "i": 18.946,
+            "d": 0.1
+          },
+          {
+            "t": "Tessalonicenses”",
+            "i": 19.086,
+            "d": 0.881
+          },
+          {
+            "t": "—,",
+            "i": 19.967,
+            "d": 0.0
+          },
+          {
+            "t": "esta",
+            "i": 20.487,
+            "d": 0.18
+          },
+          {
+            "t": "missiva",
+            "i": 20.707,
+            "d": 0.5
+          },
+          {
+            "t": "representa",
+            "i": 21.287,
+            "d": 0.581
+          },
+          {
+            "t": "a",
+            "i": 21.968,
+            "d": 0.02
+          },
+          {
+            "t": "pronta",
+            "i": 22.188,
+            "d": 0.38
+          },
+          {
+            "t": "continuidade",
+            "i": 22.628,
+            "d": 0.721
+          },
+          {
+            "t": "pastoral",
+            "i": 23.389,
+            "d": 0.42
+          },
+          {
+            "t": "de",
+            "i": 23.849,
+            "d": 0.08
+          },
+          {
+            "t": "Paulo",
+            "i": 24.029,
+            "d": 0.34
+          },
+          {
+            "t": "para",
+            "i": 24.489,
+            "d": 0.18
+          },
+          {
+            "t": "com",
+            "i": 24.73,
+            "d": 0.12
+          },
+          {
+            "t": "os",
+            "i": 24.89,
+            "d": 0.08
+          },
+          {
+            "t": "crentes",
+            "i": 25.05,
+            "d": 0.38
+          },
+          {
+            "t": "da",
+            "i": 25.45,
+            "d": 0.06
+          },
+          {
+            "t": "capital",
+            "i": 25.57,
+            "d": 0.32
+          },
+          {
+            "t": "macedônia.",
+            "i": 25.93,
+            "d": 0.501
+          },
+          {
+            "t": "Enviada",
+            "i": 27.251,
+            "d": 0.42
+          },
+          {
+            "t": "poucos",
+            "i": 27.771,
+            "d": 0.361
+          },
+          {
+            "t": "meses",
+            "i": 28.212,
+            "d": 0.34
+          },
+          {
+            "t": "após",
+            "i": 28.632,
+            "d": 0.32
+          },
+          {
+            "t": "a",
+            "i": 29.012,
+            "d": 0.02
+          },
+          {
+            "t": "primeira",
+            "i": 29.092,
+            "d": 0.4
+          },
+          {
+            "t": "epístola,",
+            "i": 29.532,
+            "d": 0.461
+          },
+          {
+            "t": "a",
+            "i": 30.453,
+            "d": 0.02
+          },
+          {
+            "t": "carta",
+            "i": 30.593,
+            "d": 0.38
+          },
+          {
+            "t": "reafirma",
+            "i": 31.033,
+            "d": 0.621
+          },
+          {
+            "t": "a",
+            "i": 31.694,
+            "d": 0.02
+          },
+          {
+            "t": "autoridade",
+            "i": 31.754,
+            "d": 0.52
+          },
+          {
+            "t": "apostólica",
+            "i": 32.314,
+            "d": 0.641
+          },
+          {
+            "t": "e",
+            "i": 33.195,
+            "d": 0.02
+          },
+          {
+            "t": "serve",
+            "i": 33.295,
+            "d": 0.26
+          },
+          {
+            "t": "como",
+            "i": 33.635,
+            "d": 0.2
+          },
+          {
+            "t": "corretivo",
+            "i": 33.995,
+            "d": 0.561
+          },
+          {
+            "t": "profético",
+            "i": 34.636,
+            "d": 0.72
+          },
+          {
+            "t": "indispensável",
+            "i": 35.556,
+            "d": 1.001
+          },
+          {
+            "t": "para",
+            "i": 36.617,
+            "d": 0.16
+          },
+          {
+            "t": "salvaguardar",
+            "i": 36.897,
+            "d": 0.68
+          },
+          {
+            "t": "a",
+            "i": 37.617,
+            "d": 0.02
+          },
+          {
+            "t": "estabilidade",
+            "i": 37.678,
+            "d": 0.68
+          },
+          {
+            "t": "emocional,",
+            "i": 38.418,
+            "d": 0.48
+          },
+          {
+            "t": "teológica",
+            "i": 39.238,
+            "d": 0.581
+          },
+          {
+            "t": "e",
+            "i": 40.179,
+            "d": 0.02
+          },
+          {
+            "t": "prática",
+            "i": 40.319,
+            "d": 0.4
+          },
+          {
+            "t": "da",
+            "i": 40.759,
+            "d": 0.06
+          },
+          {
+            "t": "congregação.",
+            "i": 40.859,
+            "d": 0.581
+          }
+        ]
+      },
+      {
+        "i": 2,
+        "id": "contexto",
+        "subtitulo": "Autoria, o Falso Alarme e o Dia do Senhor",
+        "texto": "Autoria, o Falso Alarme e o Dia do Senhor. Composta por volta dos anos 51 ou 52 d.C., também durante a permanência de Paulo em Corinto, a carta foi motivada por um estado de comoção e tumulto teológico na igreja de Tessalônica. Relatos orais distorcidos e cartas falsamente atribuídas ao apóstolo haviam disseminado o pânico de que o “Dia do Senhor” já havia chegado. Essa confusão gerou apatia e indisciplina: alguns membros abandonaram o sustento diário pelo trabalho e passaram a viver como desordeiros curiosos, alegando uma iminência espiritual equivocada. Paulo intervém com autoridade para assegurar que a justiça divina vindicará os santos e para instruir que a consumação final será precedida por eventos proféticos bem delineados, requerendo perseverança e labor disciplinado.",
+        "inicio": 42.32,
+        "dur": 55.88,
+        "palavras": [
+          {
+            "t": "Autoria,",
+            "i": 42.62,
+            "d": 0.5
+          },
+          {
+            "t": "o",
+            "i": 43.66,
+            "d": 0.02
+          },
+          {
+            "t": "Falso",
+            "i": 43.861,
+            "d": 0.36
+          },
+          {
+            "t": "Alarme",
+            "i": 44.261,
+            "d": 0.4
+          },
+          {
+            "t": "e",
+            "i": 44.941,
+            "d": 0.02
+          },
+          {
+            "t": "o",
+            "i": 45.041,
+            "d": 0.02
+          },
+          {
+            "t": "Dia",
+            "i": 45.141,
+            "d": 0.22
+          },
+          {
+            "t": "do",
+            "i": 45.421,
+            "d": 0.04
+          },
+          {
+            "t": "Senhor.",
+            "i": 45.541,
+            "d": 0.3
+          },
+          {
+            "t": "Composta",
+            "i": 46.862,
+            "d": 0.58
+          },
+          {
+            "t": "por",
+            "i": 47.522,
+            "d": 0.1
+          },
+          {
+            "t": "volta",
+            "i": 47.682,
+            "d": 0.22
+          },
+          {
+            "t": "dos",
+            "i": 47.942,
+            "d": 0.1
+          },
+          {
+            "t": "anos",
+            "i": 48.062,
+            "d": 0.18
+          },
+          {
+            "t": "51",
+            "i": 48.262,
+            "d": 0.74
+          },
+          {
+            "t": "ou",
+            "i": 49.202,
+            "d": 0.06
+          },
+          {
+            "t": "52",
+            "i": 49.363,
+            "d": 0.98
+          },
+          {
+            "t": "d.C.,",
+            "i": 50.383,
+            "d": 0.12
+          },
+          {
+            "t": "também",
+            "i": 51.203,
+            "d": 0.42
+          },
+          {
+            "t": "durante",
+            "i": 51.683,
+            "d": 0.3
+          },
+          {
+            "t": "a",
+            "i": 52.023,
+            "d": 0.02
+          },
+          {
+            "t": "permanência",
+            "i": 52.063,
+            "d": 0.501
+          },
+          {
+            "t": "de",
+            "i": 52.604,
+            "d": 0.08
+          },
+          {
+            "t": "Paulo",
+            "i": 52.764,
+            "d": 0.3
+          },
+          {
+            "t": "em",
+            "i": 53.124,
+            "d": 0.04
+          },
+          {
+            "t": "Corinto,",
+            "i": 53.204,
+            "d": 0.36
+          },
+          {
+            "t": "a",
+            "i": 53.984,
+            "d": 0.02
+          },
+          {
+            "t": "carta",
+            "i": 54.084,
+            "d": 0.26
+          },
+          {
+            "t": "foi",
+            "i": 54.384,
+            "d": 0.12
+          },
+          {
+            "t": "motivada",
+            "i": 54.564,
+            "d": 0.541
+          },
+          {
+            "t": "por",
+            "i": 55.165,
+            "d": 0.12
+          },
+          {
+            "t": "um",
+            "i": 55.305,
+            "d": 0.06
+          },
+          {
+            "t": "estado",
+            "i": 55.405,
+            "d": 0.32
+          },
+          {
+            "t": "de",
+            "i": 55.765,
+            "d": 0.08
+          },
+          {
+            "t": "comoção",
+            "i": 55.925,
+            "d": 0.62
+          },
+          {
+            "t": "e",
+            "i": 56.625,
+            "d": 0.02
+          },
+          {
+            "t": "tumulto",
+            "i": 56.745,
+            "d": 0.5
+          },
+          {
+            "t": "teológico",
+            "i": 57.305,
+            "d": 0.621
+          },
+          {
+            "t": "na",
+            "i": 57.966,
+            "d": 0.08
+          },
+          {
+            "t": "igreja",
+            "i": 58.086,
+            "d": 0.38
+          },
+          {
+            "t": "de",
+            "i": 58.526,
+            "d": 0.08
+          },
+          {
+            "t": "Tessalônica.",
+            "i": 58.666,
+            "d": 0.6
+          },
+          {
+            "t": "Relatos",
+            "i": 60.046,
+            "d": 0.441
+          },
+          {
+            "t": "orais",
+            "i": 60.547,
+            "d": 0.32
+          },
+          {
+            "t": "distorcidos",
+            "i": 60.927,
+            "d": 0.76
+          },
+          {
+            "t": "e",
+            "i": 62.007,
+            "d": 0.02
+          },
+          {
+            "t": "cartas",
+            "i": 62.107,
+            "d": 0.42
+          },
+          {
+            "t": "falsamente",
+            "i": 62.627,
+            "d": 0.701
+          },
+          {
+            "t": "atribuídas",
+            "i": 63.348,
+            "d": 0.58
+          },
+          {
+            "t": "ao",
+            "i": 63.968,
+            "d": 0.08
+          },
+          {
+            "t": "apóstolo",
+            "i": 64.088,
+            "d": 0.5
+          },
+          {
+            "t": "haviam",
+            "i": 64.888,
+            "d": 0.34
+          },
+          {
+            "t": "disseminado",
+            "i": 65.288,
+            "d": 0.66
+          },
+          {
+            "t": "o",
+            "i": 66.089,
+            "d": 0.02
+          },
+          {
+            "t": "pânico",
+            "i": 66.309,
+            "d": 0.42
+          },
+          {
+            "t": "de",
+            "i": 66.789,
+            "d": 0.08
+          },
+          {
+            "t": "que",
+            "i": 66.909,
+            "d": 0.1
+          },
+          {
+            "t": "o",
+            "i": 67.089,
+            "d": 0.02
+          },
+          {
+            "t": "“Dia",
+            "i": 67.249,
+            "d": 0.2
+          },
+          {
+            "t": "do",
+            "i": 67.529,
+            "d": 0.06
+          },
+          {
+            "t": "Senhor”",
+            "i": 67.689,
+            "d": 0.36
+          },
+          {
+            "t": "já",
+            "i": 68.369,
+            "d": 0.12
+          },
+          {
+            "t": "havia",
+            "i": 68.549,
+            "d": 0.24
+          },
+          {
+            "t": "chegado.",
+            "i": 68.87,
+            "d": 0.38
+          },
+          {
+            "t": "Essa",
+            "i": 70.07,
+            "d": 0.16
+          },
+          {
+            "t": "confusão",
+            "i": 70.27,
+            "d": 0.52
+          },
+          {
+            "t": "gerou",
+            "i": 70.85,
+            "d": 0.24
+          },
+          {
+            "t": "apatia",
+            "i": 71.15,
+            "d": 0.581
+          },
+          {
+            "t": "e",
+            "i": 71.891,
+            "d": 0.02
+          },
+          {
+            "t": "indisciplina:",
+            "i": 71.991,
+            "d": 0.66
+          },
+          {
+            "t": "alguns",
+            "i": 73.211,
+            "d": 0.32
+          },
+          {
+            "t": "membros",
+            "i": 73.611,
+            "d": 0.34
+          },
+          {
+            "t": "abandonaram",
+            "i": 74.011,
+            "d": 0.641
+          },
+          {
+            "t": "o",
+            "i": 74.712,
+            "d": 0.02
+          },
+          {
+            "t": "sustento",
+            "i": 74.772,
+            "d": 0.4
+          },
+          {
+            "t": "diário",
+            "i": 75.212,
+            "d": 0.38
+          },
+          {
+            "t": "pelo",
+            "i": 75.632,
+            "d": 0.16
+          },
+          {
+            "t": "trabalho",
+            "i": 75.832,
+            "d": 0.42
+          },
+          {
+            "t": "e",
+            "i": 76.572,
+            "d": 0.02
+          },
+          {
+            "t": "passaram",
+            "i": 76.672,
+            "d": 0.34
+          },
+          {
+            "t": "a",
+            "i": 77.052,
+            "d": 0.02
+          },
+          {
+            "t": "viver",
+            "i": 77.112,
+            "d": 0.301
+          },
+          {
+            "t": "como",
+            "i": 77.473,
+            "d": 0.2
+          },
+          {
+            "t": "desordeiros",
+            "i": 77.753,
+            "d": 0.7
+          },
+          {
+            "t": "curiosos,",
+            "i": 78.533,
+            "d": 0.6
+          },
+          {
+            "t": "alegando",
+            "i": 79.473,
+            "d": 0.44
+          },
+          {
+            "t": "uma",
+            "i": 80.074,
+            "d": 0.14
+          },
+          {
+            "t": "iminência",
+            "i": 80.274,
+            "d": 0.52
+          },
+          {
+            "t": "espiritual",
+            "i": 80.834,
+            "d": 0.58
+          },
+          {
+            "t": "equivocada.",
+            "i": 81.474,
+            "d": 0.58
+          },
+          {
+            "t": "Paulo",
+            "i": 82.794,
+            "d": 0.321
+          },
+          {
+            "t": "intervém",
+            "i": 83.195,
+            "d": 0.46
+          },
+          {
+            "t": "com",
+            "i": 83.695,
+            "d": 0.12
+          },
+          {
+            "t": "autoridade",
+            "i": 83.895,
+            "d": 0.76
+          },
+          {
+            "t": "para",
+            "i": 84.915,
+            "d": 0.14
+          },
+          {
+            "t": "assegurar",
+            "i": 85.115,
+            "d": 0.521
+          },
+          {
+            "t": "que",
+            "i": 85.676,
+            "d": 0.08
+          },
+          {
+            "t": "a",
+            "i": 85.796,
+            "d": 0.02
+          },
+          {
+            "t": "justiça",
+            "i": 85.876,
+            "d": 0.56
+          },
+          {
+            "t": "divina",
+            "i": 86.476,
+            "d": 0.4
+          },
+          {
+            "t": "vindicará",
+            "i": 87.036,
+            "d": 0.68
+          },
+          {
+            "t": "os",
+            "i": 87.776,
+            "d": 0.08
+          },
+          {
+            "t": "santos",
+            "i": 87.956,
+            "d": 0.38
+          },
+          {
+            "t": "e",
+            "i": 88.717,
+            "d": 0.02
+          },
+          {
+            "t": "para",
+            "i": 88.897,
+            "d": 0.18
+          },
+          {
+            "t": "instruir",
+            "i": 89.137,
+            "d": 0.52
+          },
+          {
+            "t": "que",
+            "i": 89.757,
+            "d": 0.08
+          },
+          {
+            "t": "a",
+            "i": 89.897,
+            "d": 0.02
+          },
+          {
+            "t": "consumação",
+            "i": 90.037,
+            "d": 0.62
+          },
+          {
+            "t": "final",
+            "i": 90.697,
+            "d": 0.3
+          },
+          {
+            "t": "será",
+            "i": 91.298,
+            "d": 0.18
+          },
+          {
+            "t": "precedida",
+            "i": 91.578,
+            "d": 0.54
+          },
+          {
+            "t": "por",
+            "i": 92.178,
+            "d": 0.12
+          },
+          {
+            "t": "eventos",
+            "i": 92.358,
+            "d": 0.36
+          },
+          {
+            "t": "proféticos",
+            "i": 92.778,
+            "d": 0.66
+          },
+          {
+            "t": "bem",
+            "i": 93.698,
+            "d": 0.16
+          },
+          {
+            "t": "delineados,",
+            "i": 93.938,
+            "d": 0.641
+          },
+          {
+            "t": "requerendo",
+            "i": 94.959,
+            "d": 0.44
+          },
+          {
+            "t": "perseverança",
+            "i": 95.579,
+            "d": 0.76
+          },
+          {
+            "t": "e",
+            "i": 96.639,
+            "d": 0.02
+          },
+          {
+            "t": "labor",
+            "i": 96.719,
+            "d": 0.361
+          },
+          {
+            "t": "disciplinado.",
+            "i": 97.18,
+            "d": 0.72
+          }
+        ]
+      },
+      {
+        "i": 3,
+        "id": "estrutura",
+        "subtitulo": "Consolo, Revelação e Disciplina Prática",
+        "texto": "Consolo, Revelação e Disciplina Prática. A carta divide-se em três capítulos breves, densos e complementares. No capítulo 1, Paulo enaltece o progresso admirável da fé e do amor comunitário sob intensa perseguição, consolando os corações aflitos com a certeza do justo juízo divino, que trará alívio aos fiéis e retribuição aos que rejeitam a Deus na manifestação gloriosa de Jesus com seus anjos em labaredas de fogo. No capítulo 2, desfaz o engano escatológico demonstrando que aquele Dia não virá sem que antes ocorra a apostasia e se manifeste o homem da iniquidade, o filho da perdição, a quem o Senhor Jesus destruirá pelo sopro de sua boca, instando os crentes a se apegarem às tradições ensinadas. No capítulo 3, conclama à oração pelo avanço do Evangelho e ordena rigorosa disciplina eclesial contra a indolência, reiterando a máxima prática: “se alguém não quer trabalhar, também não coma”, encerrando com a bênção da paz divina.",
+        "inicio": 98.8,
+        "dur": 67.28,
+        "palavras": [
+          {
+            "t": "Consolo,",
+            "i": 99.06,
+            "d": 0.66
+          },
+          {
+            "t": "Revelação",
+            "i": 99.98,
+            "d": 0.681
+          },
+          {
+            "t": "e",
+            "i": 100.961,
+            "d": 0.02
+          },
+          {
+            "t": "Disciplina",
+            "i": 101.101,
+            "d": 0.62
+          },
+          {
+            "t": "Prática.",
+            "i": 101.761,
+            "d": 0.4
+          },
+          {
+            "t": "A",
+            "i": 102.881,
+            "d": 0.02
+          },
+          {
+            "t": "carta",
+            "i": 103.021,
+            "d": 0.34
+          },
+          {
+            "t": "divide-se",
+            "i": 103.401,
+            "d": 0.44
+          },
+          {
+            "t": "em",
+            "i": 103.862,
+            "d": 0.04
+          },
+          {
+            "t": "três",
+            "i": 104.042,
+            "d": 0.26
+          },
+          {
+            "t": "capítulos",
+            "i": 104.342,
+            "d": 0.52
+          },
+          {
+            "t": "breves,",
+            "i": 104.922,
+            "d": 0.44
+          },
+          {
+            "t": "densos",
+            "i": 105.682,
+            "d": 0.48
+          },
+          {
+            "t": "e",
+            "i": 106.302,
+            "d": 0.02
+          },
+          {
+            "t": "complementares.",
+            "i": 106.462,
+            "d": 0.901
+          },
+          {
+            "t": "No",
+            "i": 107.903,
+            "d": 0.06
+          },
+          {
+            "t": "capítulo",
+            "i": 108.003,
+            "d": 0.42
+          },
+          {
+            "t": "1,",
+            "i": 108.503,
+            "d": 0.06
+          },
+          {
+            "t": "Paulo",
+            "i": 108.943,
+            "d": 0.22
+          },
+          {
+            "t": "enaltece",
+            "i": 109.203,
+            "d": 0.66
+          },
+          {
+            "t": "o",
+            "i": 109.903,
+            "d": 0.02
+          },
+          {
+            "t": "progresso",
+            "i": 109.963,
+            "d": 0.42
+          },
+          {
+            "t": "admirável",
+            "i": 110.423,
+            "d": 0.641
+          },
+          {
+            "t": "da",
+            "i": 111.084,
+            "d": 0.08
+          },
+          {
+            "t": "fé",
+            "i": 111.284,
+            "d": 0.12
+          },
+          {
+            "t": "e",
+            "i": 111.704,
+            "d": 0.02
+          },
+          {
+            "t": "do",
+            "i": 111.764,
+            "d": 0.08
+          },
+          {
+            "t": "amor",
+            "i": 111.904,
+            "d": 0.3
+          },
+          {
+            "t": "comunitário",
+            "i": 112.264,
+            "d": 0.64
+          },
+          {
+            "t": "sob",
+            "i": 113.104,
+            "d": 0.16
+          },
+          {
+            "t": "intensa",
+            "i": 113.304,
+            "d": 0.56
+          },
+          {
+            "t": "perseguição,",
+            "i": 113.904,
+            "d": 0.601
+          },
+          {
+            "t": "consolando",
+            "i": 114.905,
+            "d": 0.56
+          },
+          {
+            "t": "os",
+            "i": 115.505,
+            "d": 0.06
+          },
+          {
+            "t": "corações",
+            "i": 115.585,
+            "d": 0.42
+          },
+          {
+            "t": "aflitos",
+            "i": 116.065,
+            "d": 0.5
+          },
+          {
+            "t": "com",
+            "i": 116.625,
+            "d": 0.12
+          },
+          {
+            "t": "a",
+            "i": 116.805,
+            "d": 0.02
+          },
+          {
+            "t": "certeza",
+            "i": 116.925,
+            "d": 0.601
+          },
+          {
+            "t": "do",
+            "i": 117.586,
+            "d": 0.1
+          },
+          {
+            "t": "justo",
+            "i": 117.826,
+            "d": 0.36
+          },
+          {
+            "t": "juízo",
+            "i": 118.266,
+            "d": 0.32
+          },
+          {
+            "t": "divino,",
+            "i": 118.626,
+            "d": 0.34
+          },
+          {
+            "t": "que",
+            "i": 119.386,
+            "d": 0.08
+          },
+          {
+            "t": "trará",
+            "i": 119.506,
+            "d": 0.26
+          },
+          {
+            "t": "alívio",
+            "i": 119.826,
+            "d": 0.46
+          },
+          {
+            "t": "aos",
+            "i": 120.326,
+            "d": 0.14
+          },
+          {
+            "t": "fiéis",
+            "i": 120.526,
+            "d": 0.461
+          },
+          {
+            "t": "e",
+            "i": 121.267,
+            "d": 0.02
+          },
+          {
+            "t": "retribuição",
+            "i": 121.347,
+            "d": 0.72
+          },
+          {
+            "t": "aos",
+            "i": 122.287,
+            "d": 0.14
+          },
+          {
+            "t": "que",
+            "i": 122.467,
+            "d": 0.1
+          },
+          {
+            "t": "rejeitam",
+            "i": 122.627,
+            "d": 0.56
+          },
+          {
+            "t": "a",
+            "i": 123.247,
+            "d": 0.02
+          },
+          {
+            "t": "Deus",
+            "i": 123.347,
+            "d": 0.3
+          },
+          {
+            "t": "na",
+            "i": 123.727,
+            "d": 0.08
+          },
+          {
+            "t": "manifestação",
+            "i": 123.907,
+            "d": 0.681
+          },
+          {
+            "t": "gloriosa",
+            "i": 124.708,
+            "d": 0.68
+          },
+          {
+            "t": "de",
+            "i": 125.428,
+            "d": 0.06
+          },
+          {
+            "t": "Jesus",
+            "i": 125.548,
+            "d": 0.4
+          },
+          {
+            "t": "com",
+            "i": 126.188,
+            "d": 0.12
+          },
+          {
+            "t": "seus",
+            "i": 126.368,
+            "d": 0.22
+          },
+          {
+            "t": "anjos",
+            "i": 126.708,
+            "d": 0.3
+          },
+          {
+            "t": "em",
+            "i": 127.188,
+            "d": 0.06
+          },
+          {
+            "t": "labaredas",
+            "i": 127.328,
+            "d": 0.581
+          },
+          {
+            "t": "de",
+            "i": 127.949,
+            "d": 0.06
+          },
+          {
+            "t": "fogo.",
+            "i": 128.089,
+            "d": 0.28
+          },
+          {
+            "t": "No",
+            "i": 129.189,
+            "d": 0.08
+          },
+          {
+            "t": "capítulo",
+            "i": 129.309,
+            "d": 0.44
+          },
+          {
+            "t": "2,",
+            "i": 129.809,
+            "d": 0.28
+          },
+          {
+            "t": "desfaz",
+            "i": 130.449,
+            "d": 0.461
+          },
+          {
+            "t": "o",
+            "i": 130.97,
+            "d": 0.02
+          },
+          {
+            "t": "engano",
+            "i": 131.05,
+            "d": 0.4
+          },
+          {
+            "t": "escatológico",
+            "i": 131.47,
+            "d": 0.78
+          },
+          {
+            "t": "demonstrando",
+            "i": 132.57,
+            "d": 0.56
+          },
+          {
+            "t": "que",
+            "i": 133.17,
+            "d": 0.12
+          },
+          {
+            "t": "aquele",
+            "i": 133.51,
+            "d": 0.34
+          },
+          {
+            "t": "Dia",
+            "i": 133.93,
+            "d": 0.321
+          },
+          {
+            "t": "não",
+            "i": 134.691,
+            "d": 0.18
+          },
+          {
+            "t": "virá",
+            "i": 134.971,
+            "d": 0.24
+          },
+          {
+            "t": "sem",
+            "i": 135.531,
+            "d": 0.14
+          },
+          {
+            "t": "que",
+            "i": 135.711,
+            "d": 0.12
+          },
+          {
+            "t": "antes",
+            "i": 135.931,
+            "d": 0.24
+          },
+          {
+            "t": "ocorra",
+            "i": 136.211,
+            "d": 0.4
+          },
+          {
+            "t": "a",
+            "i": 136.751,
+            "d": 0.02
+          },
+          {
+            "t": "apostasia",
+            "i": 136.851,
+            "d": 0.641
+          },
+          {
+            "t": "e",
+            "i": 137.852,
+            "d": 0.02
+          },
+          {
+            "t": "se",
+            "i": 137.932,
+            "d": 0.08
+          },
+          {
+            "t": "manifeste",
+            "i": 138.052,
+            "d": 0.58
+          },
+          {
+            "t": "o",
+            "i": 138.772,
+            "d": 0.02
+          },
+          {
+            "t": "homem",
+            "i": 138.892,
+            "d": 0.3
+          },
+          {
+            "t": "da",
+            "i": 139.252,
+            "d": 0.06
+          },
+          {
+            "t": "iniquidade,",
+            "i": 139.372,
+            "d": 0.64
+          },
+          {
+            "t": "o",
+            "i": 140.372,
+            "d": 0.02
+          },
+          {
+            "t": "filho",
+            "i": 140.552,
+            "d": 0.341
+          },
+          {
+            "t": "da",
+            "i": 140.933,
+            "d": 0.08
+          },
+          {
+            "t": "perdição,",
+            "i": 141.073,
+            "d": 0.54
+          },
+          {
+            "t": "a",
+            "i": 142.233,
+            "d": 0.02
+          },
+          {
+            "t": "quem",
+            "i": 142.353,
+            "d": 0.2
+          },
+          {
+            "t": "o",
+            "i": 142.613,
+            "d": 0.02
+          },
+          {
+            "t": "Senhor",
+            "i": 142.693,
+            "d": 0.3
+          },
+          {
+            "t": "Jesus",
+            "i": 143.033,
+            "d": 0.36
+          },
+          {
+            "t": "destruirá",
+            "i": 143.493,
+            "d": 0.58
+          },
+          {
+            "t": "pelo",
+            "i": 144.213,
+            "d": 0.221
+          },
+          {
+            "t": "sopro",
+            "i": 144.654,
+            "d": 0.34
+          },
+          {
+            "t": "de",
+            "i": 145.034,
+            "d": 0.08
+          },
+          {
+            "t": "sua",
+            "i": 145.194,
+            "d": 0.14
+          },
+          {
+            "t": "boca,",
+            "i": 145.394,
+            "d": 0.28
+          },
+          {
+            "t": "instando",
+            "i": 146.074,
+            "d": 0.46
+          },
+          {
+            "t": "os",
+            "i": 146.574,
+            "d": 0.08
+          },
+          {
+            "t": "crentes",
+            "i": 146.714,
+            "d": 0.38
+          },
+          {
+            "t": "a",
+            "i": 147.294,
+            "d": 0.02
+          },
+          {
+            "t": "se",
+            "i": 147.414,
+            "d": 0.06
+          },
+          {
+            "t": "apegarem",
+            "i": 147.534,
+            "d": 0.561
+          },
+          {
+            "t": "às",
+            "i": 148.155,
+            "d": 0.1
+          },
+          {
+            "t": "tradições",
+            "i": 148.315,
+            "d": 0.64
+          },
+          {
+            "t": "ensinadas.",
+            "i": 148.995,
+            "d": 0.56
+          },
+          {
+            "t": "No",
+            "i": 150.215,
+            "d": 0.08
+          },
+          {
+            "t": "capítulo",
+            "i": 150.355,
+            "d": 0.44
+          },
+          {
+            "t": "3,",
+            "i": 150.855,
+            "d": 0.261
+          },
+          {
+            "t": "conclama",
+            "i": 151.456,
+            "d": 0.48
+          },
+          {
+            "t": "à",
+            "i": 152.016,
+            "d": 0.02
+          },
+          {
+            "t": "oração",
+            "i": 152.116,
+            "d": 0.46
+          },
+          {
+            "t": "pelo",
+            "i": 152.636,
+            "d": 0.18
+          },
+          {
+            "t": "avanço",
+            "i": 152.876,
+            "d": 0.46
+          },
+          {
+            "t": "do",
+            "i": 153.356,
+            "d": 0.06
+          },
+          {
+            "t": "Evangelho",
+            "i": 153.476,
+            "d": 0.52
+          },
+          {
+            "t": "e",
+            "i": 154.276,
+            "d": 0.02
+          },
+          {
+            "t": "ordena",
+            "i": 154.357,
+            "d": 0.34
+          },
+          {
+            "t": "rigorosa",
+            "i": 154.777,
+            "d": 0.58
+          },
+          {
+            "t": "disciplina",
+            "i": 155.397,
+            "d": 0.58
+          },
+          {
+            "t": "eclesial",
+            "i": 156.037,
+            "d": 0.5
+          },
+          {
+            "t": "contra",
+            "i": 156.857,
+            "d": 0.32
+          },
+          {
+            "t": "a",
+            "i": 157.357,
+            "d": 0.02
+          },
+          {
+            "t": "indolência,",
+            "i": 157.437,
+            "d": 0.661
+          },
+          {
+            "t": "reiterando",
+            "i": 158.378,
+            "d": 0.48
+          },
+          {
+            "t": "a",
+            "i": 158.898,
+            "d": 0.04
+          },
+          {
+            "t": "máxima",
+            "i": 158.998,
+            "d": 0.38
+          },
+          {
+            "t": "prática:",
+            "i": 159.438,
+            "d": 0.38
+          },
+          {
+            "t": "“se",
+            "i": 160.478,
+            "d": 0.1
+          },
+          {
+            "t": "alguém",
+            "i": 160.638,
+            "d": 0.3
+          },
+          {
+            "t": "não",
+            "i": 161.018,
+            "d": 0.121
+          },
+          {
+            "t": "quer",
+            "i": 161.219,
+            "d": 0.16
+          },
+          {
+            "t": "trabalhar,",
+            "i": 161.439,
+            "d": 0.46
+          },
+          {
+            "t": "também",
+            "i": 162.259,
+            "d": 0.42
+          },
+          {
+            "t": "não",
+            "i": 162.719,
+            "d": 0.12
+          },
+          {
+            "t": "coma”,",
+            "i": 162.899,
+            "d": 0.24
+          },
+          {
+            "t": "encerrando",
+            "i": 163.799,
+            "d": 0.56
+          },
+          {
+            "t": "com",
+            "i": 164.4,
+            "d": 0.14
+          },
+          {
+            "t": "a",
+            "i": 164.58,
+            "d": 0.02
+          },
+          {
+            "t": "bênção",
+            "i": 164.68,
+            "d": 0.34
+          },
+          {
+            "t": "da",
+            "i": 165.06,
+            "d": 0.08
+          },
+          {
+            "t": "paz",
+            "i": 165.2,
+            "d": 0.18
+          },
+          {
+            "t": "divina.",
+            "i": 165.42,
+            "d": 0.36
+          }
+        ]
+      },
+      {
+        "i": 4,
+        "id": "mensagem",
+        "subtitulo": "Mensagem Central",
+        "texto": "Mensagem Central. Segunda aos Tessalonicenses conclama a Igreja a manter os olhos fitos na vitória definitiva do Cordeiro, sem jamais abandonar a sobriedade espiritual, a disciplina moral e o labor diário no serviço do Reino.",
+        "inicio": 166.68,
+        "dur": 16,
+        "palavras": [
+          {
+            "t": "Mensagem",
+            "i": 166.96,
+            "d": 0.541
+          },
+          {
+            "t": "Central.",
+            "i": 167.601,
+            "d": 0.401
+          },
+          {
+            "t": "Segunda",
+            "i": 168.843,
+            "d": 0.46
+          },
+          {
+            "t": "aos",
+            "i": 169.343,
+            "d": 0.12
+          },
+          {
+            "t": "Tessalonicenses",
+            "i": 169.504,
+            "d": 0.921
+          },
+          {
+            "t": "conclama",
+            "i": 170.665,
+            "d": 0.441
+          },
+          {
+            "t": "a",
+            "i": 171.126,
+            "d": 0.02
+          },
+          {
+            "t": "Igreja",
+            "i": 171.186,
+            "d": 0.42
+          },
+          {
+            "t": "a",
+            "i": 171.846,
+            "d": 0.02
+          },
+          {
+            "t": "manter",
+            "i": 171.927,
+            "d": 0.32
+          },
+          {
+            "t": "os",
+            "i": 172.267,
+            "d": 0.12
+          },
+          {
+            "t": "olhos",
+            "i": 172.467,
+            "d": 0.221
+          },
+          {
+            "t": "fitos",
+            "i": 172.828,
+            "d": 0.4
+          },
+          {
+            "t": "na",
+            "i": 173.268,
+            "d": 0.08
+          },
+          {
+            "t": "vitória",
+            "i": 173.408,
+            "d": 0.441
+          },
+          {
+            "t": "definitiva",
+            "i": 173.969,
+            "d": 0.721
+          },
+          {
+            "t": "do",
+            "i": 174.75,
+            "d": 0.06
+          },
+          {
+            "t": "Cordeiro,",
+            "i": 174.85,
+            "d": 0.461
+          },
+          {
+            "t": "sem",
+            "i": 175.831,
+            "d": 0.141
+          },
+          {
+            "t": "jamais",
+            "i": 176.012,
+            "d": 0.42
+          },
+          {
+            "t": "abandonar",
+            "i": 176.472,
+            "d": 0.521
+          },
+          {
+            "t": "a",
+            "i": 177.153,
+            "d": 0.02
+          },
+          {
+            "t": "sobriedade",
+            "i": 177.253,
+            "d": 0.561
+          },
+          {
+            "t": "espiritual,",
+            "i": 177.874,
+            "d": 0.581
+          },
+          {
+            "t": "a",
+            "i": 178.875,
+            "d": 0.02
+          },
+          {
+            "t": "disciplina",
+            "i": 178.955,
+            "d": 0.561
+          },
+          {
+            "t": "moral",
+            "i": 179.556,
+            "d": 0.341
+          },
+          {
+            "t": "e",
+            "i": 180.257,
+            "d": 0.02
+          },
+          {
+            "t": "o",
+            "i": 180.357,
+            "d": 0.02
+          },
+          {
+            "t": "labor",
+            "i": 180.437,
+            "d": 0.361
+          },
+          {
+            "t": "diário",
+            "i": 180.898,
+            "d": 0.46
+          },
+          {
+            "t": "no",
+            "i": 181.499,
+            "d": 0.08
+          },
+          {
+            "t": "serviço",
+            "i": 181.639,
+            "d": 0.4
+          },
+          {
+            "t": "do",
+            "i": 182.079,
+            "d": 0.06
+          },
+          {
+            "t": "Reino.",
+            "i": 182.179,
+            "d": 0.261
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -26,5 +26,2569 @@
       "subtitulo": "Mensagem Central",
       "texto": "O Segundo Livro das Crônicas é um testemunho radiante de esperança e arrependimento, assegurando que nenhum pecado ou destruição humana é maior do que a misericórdia de Deus quando há confissão e busca sincera. Ao terminar com um decreto real que conclama os exilados a subir e reconstruir Sião, o livro convida cada geração a voltar-se para o SENHOR, apontando profeticamente para o Salvador Jesus Cristo, que restaurou para sempre o nosso acesso à comunhão celestial e sarou a nossa alma ferida."
     }
-  ]
+  ],
+  "audio": {
+    "arquivo": "2-cronicas.m4a",
+    "duracao_segundos": 224.2,
+    "duracao_minutos": 4,
+    "voz": "Algenib",
+    "modelo": "gemini-3.8-flash-tts",
+    "unidades": [
+      {
+        "i": 0,
+        "id": "cabecalho",
+        "subtitulo": "O Segundo Livro das Crônicas",
+        "texto": "O Segundo Livro das Crônicas. Introdução ao Segundo Livro das Crônicas.",
+        "inicio": 0,
+        "dur": 5.84,
+        "palavras": [
+          {
+            "t": "O",
+            "i": 0.321,
+            "d": 0.02
+          },
+          {
+            "t": "Segundo",
+            "i": 0.482,
+            "d": 0.521
+          },
+          {
+            "t": "Livro",
+            "i": 1.104,
+            "d": 0.321
+          },
+          {
+            "t": "das",
+            "i": 1.465,
+            "d": 0.161
+          },
+          {
+            "t": "Crônicas.",
+            "i": 1.686,
+            "d": 0.522
+          },
+          {
+            "t": "Introdução",
+            "i": 2.99,
+            "d": 0.663
+          },
+          {
+            "t": "ao",
+            "i": 3.733,
+            "d": 0.08
+          },
+          {
+            "t": "Segundo",
+            "i": 3.913,
+            "d": 0.422
+          },
+          {
+            "t": "Livro",
+            "i": 4.375,
+            "d": 0.281
+          },
+          {
+            "t": "das",
+            "i": 4.676,
+            "d": 0.14
+          },
+          {
+            "t": "Crônicas.",
+            "i": 4.857,
+            "d": 0.481
+          }
+        ]
+      },
+      {
+        "i": 1,
+        "id": "etimologia",
+        "subtitulo": "O Nome do Livro e seu Significado",
+        "texto": "O Nome do Livro e seu Significado. Como segunda parte da obra hebraica Divrei HaYamim, o Segundo Livro das Crônicas dá sequência imediata aos acontecimentos dos dias, estendendo-se da glória do reinado de Salomão até a ordem de restauração emitida pelo imperador Ciro da Pérsia. Na Septuaginta, constava como a segunda seção dos Paraleipomena. Seu título em português celebra a crônica sagrada dos reis de Judá que preservaram a tocha da aliança em torno da Casa do SENHOR.",
+        "inicio": 6.44,
+        "dur": 34.72,
+        "palavras": [
+          {
+            "t": "O",
+            "i": 6.74,
+            "d": 0.02
+          },
+          {
+            "t": "Nome",
+            "i": 6.9,
+            "d": 0.3
+          },
+          {
+            "t": "do",
+            "i": 7.24,
+            "d": 0.081
+          },
+          {
+            "t": "Livro",
+            "i": 7.381,
+            "d": 0.32
+          },
+          {
+            "t": "e",
+            "i": 8.001,
+            "d": 0.02
+          },
+          {
+            "t": "seu",
+            "i": 8.121,
+            "d": 0.14
+          },
+          {
+            "t": "Significado.",
+            "i": 8.321,
+            "d": 0.68
+          },
+          {
+            "t": "Como",
+            "i": 10.082,
+            "d": 0.2
+          },
+          {
+            "t": "segunda",
+            "i": 10.422,
+            "d": 0.381
+          },
+          {
+            "t": "parte",
+            "i": 10.883,
+            "d": 0.3
+          },
+          {
+            "t": "da",
+            "i": 11.223,
+            "d": 0.06
+          },
+          {
+            "t": "obra",
+            "i": 11.363,
+            "d": 0.14
+          },
+          {
+            "t": "hebraica",
+            "i": 11.503,
+            "d": 0.4
+          },
+          {
+            "t": "Divrei",
+            "i": 12.283,
+            "d": 0.381
+          },
+          {
+            "t": "HaYamim,",
+            "i": 12.764,
+            "d": 0.46
+          },
+          {
+            "t": "o",
+            "i": 14.044,
+            "d": 0.02
+          },
+          {
+            "t": "Segundo",
+            "i": 14.164,
+            "d": 0.461
+          },
+          {
+            "t": "Livro",
+            "i": 14.685,
+            "d": 0.24
+          },
+          {
+            "t": "das",
+            "i": 14.965,
+            "d": 0.14
+          },
+          {
+            "t": "Crônicas",
+            "i": 15.165,
+            "d": 0.46
+          },
+          {
+            "t": "dá",
+            "i": 15.905,
+            "d": 0.08
+          },
+          {
+            "t": "sequência",
+            "i": 16.066,
+            "d": 0.44
+          },
+          {
+            "t": "imediata",
+            "i": 16.586,
+            "d": 0.58
+          },
+          {
+            "t": "aos",
+            "i": 17.226,
+            "d": 0.12
+          },
+          {
+            "t": "acontecimentos",
+            "i": 17.386,
+            "d": 0.701
+          },
+          {
+            "t": "dos",
+            "i": 18.147,
+            "d": 0.14
+          },
+          {
+            "t": "dias,",
+            "i": 18.327,
+            "d": 0.28
+          },
+          {
+            "t": "estendendo-se",
+            "i": 19.147,
+            "d": 0.681
+          },
+          {
+            "t": "da",
+            "i": 19.868,
+            "d": 0.06
+          },
+          {
+            "t": "glória",
+            "i": 19.988,
+            "d": 0.36
+          },
+          {
+            "t": "do",
+            "i": 20.388,
+            "d": 0.08
+          },
+          {
+            "t": "reinado",
+            "i": 20.528,
+            "d": 0.42
+          },
+          {
+            "t": "de",
+            "i": 20.988,
+            "d": 0.08
+          },
+          {
+            "t": "Salomão",
+            "i": 21.108,
+            "d": 0.381
+          },
+          {
+            "t": "até",
+            "i": 22.009,
+            "d": 0.22
+          },
+          {
+            "t": "a",
+            "i": 22.309,
+            "d": 0.02
+          },
+          {
+            "t": "ordem",
+            "i": 22.449,
+            "d": 0.32
+          },
+          {
+            "t": "de",
+            "i": 22.829,
+            "d": 0.08
+          },
+          {
+            "t": "restauração",
+            "i": 22.97,
+            "d": 0.64
+          },
+          {
+            "t": "emitida",
+            "i": 23.83,
+            "d": 0.44
+          },
+          {
+            "t": "pelo",
+            "i": 24.33,
+            "d": 0.12
+          },
+          {
+            "t": "imperador",
+            "i": 24.49,
+            "d": 0.421
+          },
+          {
+            "t": "Ciro",
+            "i": 25.071,
+            "d": 0.26
+          },
+          {
+            "t": "da",
+            "i": 25.571,
+            "d": 0.06
+          },
+          {
+            "t": "Pérsia.",
+            "i": 25.711,
+            "d": 0.38
+          },
+          {
+            "t": "Na",
+            "i": 26.832,
+            "d": 0.08
+          },
+          {
+            "t": "Septuaginta,",
+            "i": 27.032,
+            "d": 0.66
+          },
+          {
+            "t": "constava",
+            "i": 28.132,
+            "d": 0.521
+          },
+          {
+            "t": "como",
+            "i": 28.733,
+            "d": 0.2
+          },
+          {
+            "t": "a",
+            "i": 28.993,
+            "d": 0.02
+          },
+          {
+            "t": "segunda",
+            "i": 29.153,
+            "d": 0.52
+          },
+          {
+            "t": "seção",
+            "i": 29.753,
+            "d": 0.341
+          },
+          {
+            "t": "dos",
+            "i": 30.414,
+            "d": 0.18
+          },
+          {
+            "t": "Paraleipomena.",
+            "i": 30.854,
+            "d": 0.841
+          },
+          {
+            "t": "Seu",
+            "i": 32.535,
+            "d": 0.12
+          },
+          {
+            "t": "título",
+            "i": 32.695,
+            "d": 0.28
+          },
+          {
+            "t": "em",
+            "i": 33.015,
+            "d": 0.04
+          },
+          {
+            "t": "português",
+            "i": 33.095,
+            "d": 0.441
+          },
+          {
+            "t": "celebra",
+            "i": 34.036,
+            "d": 0.4
+          },
+          {
+            "t": "a",
+            "i": 34.676,
+            "d": 0.02
+          },
+          {
+            "t": "crônica",
+            "i": 34.816,
+            "d": 0.381
+          },
+          {
+            "t": "sagrada",
+            "i": 35.317,
+            "d": 0.46
+          },
+          {
+            "t": "dos",
+            "i": 35.817,
+            "d": 0.14
+          },
+          {
+            "t": "reis",
+            "i": 36.017,
+            "d": 0.18
+          },
+          {
+            "t": "de",
+            "i": 36.217,
+            "d": 0.08
+          },
+          {
+            "t": "Judá",
+            "i": 36.337,
+            "d": 0.24
+          },
+          {
+            "t": "que",
+            "i": 37.018,
+            "d": 0.08
+          },
+          {
+            "t": "preservaram",
+            "i": 37.138,
+            "d": 0.62
+          },
+          {
+            "t": "a",
+            "i": 37.798,
+            "d": 0.02
+          },
+          {
+            "t": "tocha",
+            "i": 37.938,
+            "d": 0.32
+          },
+          {
+            "t": "da",
+            "i": 38.318,
+            "d": 0.06
+          },
+          {
+            "t": "aliança",
+            "i": 38.418,
+            "d": 0.481
+          },
+          {
+            "t": "em",
+            "i": 39.219,
+            "d": 0.08
+          },
+          {
+            "t": "torno",
+            "i": 39.399,
+            "d": 0.36
+          },
+          {
+            "t": "da",
+            "i": 39.819,
+            "d": 0.08
+          },
+          {
+            "t": "Casa",
+            "i": 39.979,
+            "d": 0.28
+          },
+          {
+            "t": "do",
+            "i": 40.3,
+            "d": 0.06
+          },
+          {
+            "t": "SENHOR.",
+            "i": 40.42,
+            "d": 0.32
+          }
+        ]
+      },
+      {
+        "i": 2,
+        "id": "contexto",
+        "subtitulo": "Autoria e Propósito Teológico",
+        "texto": "Autoria e Propósito Teológico. Também compilado pelo círculo de Esdras na era pós-exílica, o livro opta propositalmente por silenciar a história do Reino do Norte após a cisão das dez tribos, focalizando com exclusividade a dinastia de Davi e o Templo de Jerusalém. O propósito teológico central é inculcar na mente dos repatriados a realidade da intervenção divina imediata na história: buscar ao SENHOR de coração produz vitória, estabilidade e refrigério; abandonar o seu altar gera julgamento, fraqueza e desterro. A famosa declaração divina presente no capítulo 7 resume o âmago doutrinário do livro: se o meu povo, que se chama pelo meu nome, se humilhar, orar, buscar a minha face e se converter dos seus maus caminhos, Deus ouvirá dos céus, perdoará os seus pecados e sarará a sua terra.",
+        "inicio": 41.76,
+        "dur": 61.48,
+        "palavras": [
+          {
+            "t": "Autoria",
+            "i": 42.06,
+            "d": 0.5
+          },
+          {
+            "t": "e",
+            "i": 42.78,
+            "d": 0.02
+          },
+          {
+            "t": "Propósito",
+            "i": 42.88,
+            "d": 0.621
+          },
+          {
+            "t": "Teológico.",
+            "i": 43.561,
+            "d": 0.6
+          },
+          {
+            "t": "Também",
+            "i": 45.221,
+            "d": 0.3
+          },
+          {
+            "t": "compilado",
+            "i": 45.561,
+            "d": 0.54
+          },
+          {
+            "t": "pelo",
+            "i": 46.141,
+            "d": 0.16
+          },
+          {
+            "t": "círculo",
+            "i": 46.382,
+            "d": 0.34
+          },
+          {
+            "t": "de",
+            "i": 46.782,
+            "d": 0.1
+          },
+          {
+            "t": "Esdras",
+            "i": 47.022,
+            "d": 0.42
+          },
+          {
+            "t": "na",
+            "i": 47.522,
+            "d": 0.06
+          },
+          {
+            "t": "era",
+            "i": 47.662,
+            "d": 0.12
+          },
+          {
+            "t": "pós-exílica,",
+            "i": 47.842,
+            "d": 0.68
+          },
+          {
+            "t": "o",
+            "i": 49.062,
+            "d": 0.02
+          },
+          {
+            "t": "livro",
+            "i": 49.142,
+            "d": 0.28
+          },
+          {
+            "t": "opta",
+            "i": 49.603,
+            "d": 0.24
+          },
+          {
+            "t": "propositalmente",
+            "i": 49.903,
+            "d": 0.96
+          },
+          {
+            "t": "por",
+            "i": 50.923,
+            "d": 0.16
+          },
+          {
+            "t": "silenciar",
+            "i": 51.203,
+            "d": 0.78
+          },
+          {
+            "t": "a",
+            "i": 52.183,
+            "d": 0.02
+          },
+          {
+            "t": "história",
+            "i": 52.243,
+            "d": 0.421
+          },
+          {
+            "t": "do",
+            "i": 52.664,
+            "d": 0.06
+          },
+          {
+            "t": "Reino",
+            "i": 52.804,
+            "d": 0.28
+          },
+          {
+            "t": "do",
+            "i": 53.104,
+            "d": 0.08
+          },
+          {
+            "t": "Norte",
+            "i": 53.244,
+            "d": 0.4
+          },
+          {
+            "t": "após",
+            "i": 53.844,
+            "d": 0.34
+          },
+          {
+            "t": "a",
+            "i": 54.224,
+            "d": 0.02
+          },
+          {
+            "t": "cisão",
+            "i": 54.384,
+            "d": 0.42
+          },
+          {
+            "t": "das",
+            "i": 54.884,
+            "d": 0.14
+          },
+          {
+            "t": "dez",
+            "i": 55.084,
+            "d": 0.2
+          },
+          {
+            "t": "tribos,",
+            "i": 55.324,
+            "d": 0.381
+          },
+          {
+            "t": "focalizando",
+            "i": 56.385,
+            "d": 0.6
+          },
+          {
+            "t": "com",
+            "i": 57.025,
+            "d": 0.16
+          },
+          {
+            "t": "exclusividade",
+            "i": 57.285,
+            "d": 0.92
+          },
+          {
+            "t": "a",
+            "i": 58.485,
+            "d": 0.02
+          },
+          {
+            "t": "dinastia",
+            "i": 58.585,
+            "d": 0.621
+          },
+          {
+            "t": "de",
+            "i": 59.266,
+            "d": 0.06
+          },
+          {
+            "t": "Davi",
+            "i": 59.366,
+            "d": 0.26
+          },
+          {
+            "t": "e",
+            "i": 60.026,
+            "d": 0.02
+          },
+          {
+            "t": "o",
+            "i": 60.106,
+            "d": 0.02
+          },
+          {
+            "t": "Templo",
+            "i": 60.226,
+            "d": 0.34
+          },
+          {
+            "t": "de",
+            "i": 60.606,
+            "d": 0.06
+          },
+          {
+            "t": "Jerusalém.",
+            "i": 60.706,
+            "d": 0.54
+          },
+          {
+            "t": "O",
+            "i": 62.407,
+            "d": 0.02
+          },
+          {
+            "t": "propósito",
+            "i": 62.467,
+            "d": 0.46
+          },
+          {
+            "t": "teológico",
+            "i": 62.967,
+            "d": 0.52
+          },
+          {
+            "t": "central",
+            "i": 63.587,
+            "d": 0.44
+          },
+          {
+            "t": "é",
+            "i": 64.347,
+            "d": 0.02
+          },
+          {
+            "t": "inculcar",
+            "i": 64.427,
+            "d": 0.741
+          },
+          {
+            "t": "na",
+            "i": 65.228,
+            "d": 0.08
+          },
+          {
+            "t": "mente",
+            "i": 65.408,
+            "d": 0.3
+          },
+          {
+            "t": "dos",
+            "i": 65.748,
+            "d": 0.14
+          },
+          {
+            "t": "repatriados",
+            "i": 65.928,
+            "d": 0.78
+          },
+          {
+            "t": "a",
+            "i": 67.088,
+            "d": 0.02
+          },
+          {
+            "t": "realidade",
+            "i": 67.208,
+            "d": 0.701
+          },
+          {
+            "t": "da",
+            "i": 67.949,
+            "d": 0.06
+          },
+          {
+            "t": "intervenção",
+            "i": 68.069,
+            "d": 0.84
+          },
+          {
+            "t": "divina",
+            "i": 68.989,
+            "d": 0.5
+          },
+          {
+            "t": "imediata",
+            "i": 69.709,
+            "d": 0.66
+          },
+          {
+            "t": "na",
+            "i": 70.409,
+            "d": 0.06
+          },
+          {
+            "t": "história:",
+            "i": 70.489,
+            "d": 0.46
+          },
+          {
+            "t": "buscar",
+            "i": 71.55,
+            "d": 0.38
+          },
+          {
+            "t": "ao",
+            "i": 71.97,
+            "d": 0.06
+          },
+          {
+            "t": "SENHOR",
+            "i": 72.09,
+            "d": 0.34
+          },
+          {
+            "t": "de",
+            "i": 72.49,
+            "d": 0.08
+          },
+          {
+            "t": "coração",
+            "i": 72.65,
+            "d": 0.5
+          },
+          {
+            "t": "produz",
+            "i": 73.25,
+            "d": 0.32
+          },
+          {
+            "t": "vitória,",
+            "i": 73.63,
+            "d": 0.541
+          },
+          {
+            "t": "estabilidade",
+            "i": 74.591,
+            "d": 0.78
+          },
+          {
+            "t": "e",
+            "i": 75.551,
+            "d": 0.02
+          },
+          {
+            "t": "refrigério;",
+            "i": 75.651,
+            "d": 0.64
+          },
+          {
+            "t": "abandonar",
+            "i": 76.951,
+            "d": 0.521
+          },
+          {
+            "t": "o",
+            "i": 77.512,
+            "d": 0.02
+          },
+          {
+            "t": "seu",
+            "i": 77.572,
+            "d": 0.12
+          },
+          {
+            "t": "altar",
+            "i": 77.732,
+            "d": 0.34
+          },
+          {
+            "t": "gera",
+            "i": 78.452,
+            "d": 0.18
+          },
+          {
+            "t": "julgamento,",
+            "i": 78.732,
+            "d": 0.64
+          },
+          {
+            "t": "fraqueza",
+            "i": 79.672,
+            "d": 0.701
+          },
+          {
+            "t": "e",
+            "i": 80.633,
+            "d": 0.02
+          },
+          {
+            "t": "desterro.",
+            "i": 80.713,
+            "d": 0.52
+          },
+          {
+            "t": "A",
+            "i": 82.593,
+            "d": 0.02
+          },
+          {
+            "t": "famosa",
+            "i": 82.673,
+            "d": 0.36
+          },
+          {
+            "t": "declaração",
+            "i": 83.153,
+            "d": 0.601
+          },
+          {
+            "t": "divina",
+            "i": 83.794,
+            "d": 0.52
+          },
+          {
+            "t": "presente",
+            "i": 84.494,
+            "d": 0.4
+          },
+          {
+            "t": "no",
+            "i": 84.934,
+            "d": 0.06
+          },
+          {
+            "t": "capítulo",
+            "i": 85.034,
+            "d": 0.42
+          },
+          {
+            "t": "7",
+            "i": 85.534,
+            "d": 0.28
+          },
+          {
+            "t": "resume",
+            "i": 86.154,
+            "d": 0.421
+          },
+          {
+            "t": "o",
+            "i": 86.715,
+            "d": 0.02
+          },
+          {
+            "t": "âmago",
+            "i": 86.895,
+            "d": 0.34
+          },
+          {
+            "t": "doutrinário",
+            "i": 87.315,
+            "d": 0.62
+          },
+          {
+            "t": "do",
+            "i": 87.955,
+            "d": 0.06
+          },
+          {
+            "t": "livro:",
+            "i": 88.075,
+            "d": 0.24
+          },
+          {
+            "t": "se",
+            "i": 89.135,
+            "d": 0.08
+          },
+          {
+            "t": "o",
+            "i": 89.275,
+            "d": 0.02
+          },
+          {
+            "t": "meu",
+            "i": 89.355,
+            "d": 0.141
+          },
+          {
+            "t": "povo,",
+            "i": 89.636,
+            "d": 0.36
+          },
+          {
+            "t": "que",
+            "i": 90.436,
+            "d": 0.08
+          },
+          {
+            "t": "se",
+            "i": 90.576,
+            "d": 0.08
+          },
+          {
+            "t": "chama",
+            "i": 90.776,
+            "d": 0.24
+          },
+          {
+            "t": "pelo",
+            "i": 91.096,
+            "d": 0.18
+          },
+          {
+            "t": "meu",
+            "i": 91.356,
+            "d": 0.16
+          },
+          {
+            "t": "nome,",
+            "i": 91.596,
+            "d": 0.3
+          },
+          {
+            "t": "se",
+            "i": 92.276,
+            "d": 0.08
+          },
+          {
+            "t": "humilhar,",
+            "i": 92.396,
+            "d": 0.561
+          },
+          {
+            "t": "orar,",
+            "i": 93.277,
+            "d": 0.36
+          },
+          {
+            "t": "buscar",
+            "i": 93.997,
+            "d": 0.5
+          },
+          {
+            "t": "a",
+            "i": 94.537,
+            "d": 0.04
+          },
+          {
+            "t": "minha",
+            "i": 94.597,
+            "d": 0.16
+          },
+          {
+            "t": "face",
+            "i": 94.857,
+            "d": 0.42
+          },
+          {
+            "t": "e",
+            "i": 95.658,
+            "d": 0.02
+          },
+          {
+            "t": "se",
+            "i": 95.758,
+            "d": 0.08
+          },
+          {
+            "t": "converter",
+            "i": 95.918,
+            "d": 0.68
+          },
+          {
+            "t": "dos",
+            "i": 96.698,
+            "d": 0.12
+          },
+          {
+            "t": "seus",
+            "i": 96.878,
+            "d": 0.18
+          },
+          {
+            "t": "maus",
+            "i": 97.138,
+            "d": 0.24
+          },
+          {
+            "t": "caminhos,",
+            "i": 97.418,
+            "d": 0.44
+          },
+          {
+            "t": "Deus",
+            "i": 98.398,
+            "d": 0.261
+          },
+          {
+            "t": "ouvirá",
+            "i": 98.719,
+            "d": 0.34
+          },
+          {
+            "t": "dos",
+            "i": 99.139,
+            "d": 0.1
+          },
+          {
+            "t": "céus,",
+            "i": 99.299,
+            "d": 0.3
+          },
+          {
+            "t": "perdoará",
+            "i": 99.999,
+            "d": 0.5
+          },
+          {
+            "t": "os",
+            "i": 100.579,
+            "d": 0.06
+          },
+          {
+            "t": "seus",
+            "i": 100.679,
+            "d": 0.14
+          },
+          {
+            "t": "pecados",
+            "i": 100.859,
+            "d": 0.52
+          },
+          {
+            "t": "e",
+            "i": 101.679,
+            "d": 0.02
+          },
+          {
+            "t": "sarará",
+            "i": 101.8,
+            "d": 0.38
+          },
+          {
+            "t": "a",
+            "i": 102.28,
+            "d": 0.02
+          },
+          {
+            "t": "sua",
+            "i": 102.36,
+            "d": 0.18
+          },
+          {
+            "t": "terra.",
+            "i": 102.62,
+            "d": 0.26
+          }
+        ]
+      },
+      {
+        "i": 3,
+        "id": "estrutura",
+        "subtitulo": "Estrutura e Grandes Blocos Históricos",
+        "texto": "Estrutura e Grandes Blocos Históricos. O livro está estruturado com elegância em dois blocos narrativos complementares. O primeiro bloco, do capítulo 1 ao 9, é inteiramente consagrado à magnificência do governo de Salomão: seu anseio por sabedoria divina acima das riquezas, a construção esmerada do santuário sobre o monte Moriá, a oração tocante de dedicação e a descida dramática do fogo dos céus que consumiu as ofertas enquanto a glória do SENHOR enchia a Casa, fechando com a reverência dos reis da terra à sua glória. O segundo bloco, do capítulo 10 ao 36, percorre a trajetória da linhagem davídica no trono de Jerusalém, dando imenso destaque aos períodos de avivamento e reforma religiosa sob governantes piedosos — em especial as orações de fé de Asa e Josafá, a espetacular purificação do Templo e restauração da Páscoa sob Ezequias, e o comovente quebrantamento nacional promovido por Josias. A obra conclui narrando a persistente rebeldia dos últimos monarcas, a derrocada babilônica e o silêncio do sábado da terra durante os setenta anos de exílio, culminando de súbito na proclamação libertadora de Ciro, rei da Pérsia, autorizando o povo a retornar e reedificar o Templo do Deus dos céus.",
+        "inicio": 103.84,
+        "dur": 80.72,
+        "palavras": [
+          {
+            "t": "Estrutura",
+            "i": 104.1,
+            "d": 0.62
+          },
+          {
+            "t": "e",
+            "i": 104.9,
+            "d": 0.02
+          },
+          {
+            "t": "Grandes",
+            "i": 105.02,
+            "d": 0.34
+          },
+          {
+            "t": "Blocos",
+            "i": 105.44,
+            "d": 0.34
+          },
+          {
+            "t": "Históricos.",
+            "i": 105.82,
+            "d": 0.541
+          },
+          {
+            "t": "O",
+            "i": 107.261,
+            "d": 0.02
+          },
+          {
+            "t": "livro",
+            "i": 107.341,
+            "d": 0.26
+          },
+          {
+            "t": "está",
+            "i": 107.641,
+            "d": 0.14
+          },
+          {
+            "t": "estruturado",
+            "i": 107.861,
+            "d": 0.64
+          },
+          {
+            "t": "com",
+            "i": 108.561,
+            "d": 0.1
+          },
+          {
+            "t": "elegância",
+            "i": 108.721,
+            "d": 0.54
+          },
+          {
+            "t": "em",
+            "i": 109.421,
+            "d": 0.06
+          },
+          {
+            "t": "dois",
+            "i": 109.621,
+            "d": 0.2
+          },
+          {
+            "t": "blocos",
+            "i": 109.881,
+            "d": 0.361
+          },
+          {
+            "t": "narrativos",
+            "i": 110.302,
+            "d": 0.54
+          },
+          {
+            "t": "complementares.",
+            "i": 110.882,
+            "d": 0.7
+          },
+          {
+            "t": "O",
+            "i": 112.242,
+            "d": 0.02
+          },
+          {
+            "t": "primeiro",
+            "i": 112.302,
+            "d": 0.28
+          },
+          {
+            "t": "bloco,",
+            "i": 112.602,
+            "d": 0.3
+          },
+          {
+            "t": "do",
+            "i": 113.182,
+            "d": 0.06
+          },
+          {
+            "t": "capítulo",
+            "i": 113.282,
+            "d": 0.42
+          },
+          {
+            "t": "1",
+            "i": 113.822,
+            "d": 0.08
+          },
+          {
+            "t": "ao",
+            "i": 114.103,
+            "d": 0.08
+          },
+          {
+            "t": "9,",
+            "i": 114.243,
+            "d": 0.74
+          },
+          {
+            "t": "é",
+            "i": 115.003,
+            "d": 0.02
+          },
+          {
+            "t": "inteiramente",
+            "i": 115.023,
+            "d": 0.74
+          },
+          {
+            "t": "consagrado",
+            "i": 115.803,
+            "d": 0.64
+          },
+          {
+            "t": "à",
+            "i": 116.503,
+            "d": 0.02
+          },
+          {
+            "t": "magnificência",
+            "i": 116.663,
+            "d": 0.98
+          },
+          {
+            "t": "do",
+            "i": 117.683,
+            "d": 0.06
+          },
+          {
+            "t": "governo",
+            "i": 117.803,
+            "d": 0.481
+          },
+          {
+            "t": "de",
+            "i": 118.324,
+            "d": 0.06
+          },
+          {
+            "t": "Salomão:",
+            "i": 118.424,
+            "d": 0.36
+          },
+          {
+            "t": "seu",
+            "i": 119.484,
+            "d": 0.12
+          },
+          {
+            "t": "anseio",
+            "i": 119.644,
+            "d": 0.42
+          },
+          {
+            "t": "por",
+            "i": 120.104,
+            "d": 0.16
+          },
+          {
+            "t": "sabedoria",
+            "i": 120.344,
+            "d": 0.46
+          },
+          {
+            "t": "divina",
+            "i": 120.844,
+            "d": 0.46
+          },
+          {
+            "t": "acima",
+            "i": 121.364,
+            "d": 0.3
+          },
+          {
+            "t": "das",
+            "i": 121.704,
+            "d": 0.1
+          },
+          {
+            "t": "riquezas,",
+            "i": 121.844,
+            "d": 0.561
+          },
+          {
+            "t": "a",
+            "i": 122.845,
+            "d": 0.02
+          },
+          {
+            "t": "construção",
+            "i": 122.925,
+            "d": 0.58
+          },
+          {
+            "t": "esmerada",
+            "i": 123.645,
+            "d": 0.64
+          },
+          {
+            "t": "do",
+            "i": 124.325,
+            "d": 0.06
+          },
+          {
+            "t": "santuário",
+            "i": 124.465,
+            "d": 0.5
+          },
+          {
+            "t": "sobre",
+            "i": 125.045,
+            "d": 0.22
+          },
+          {
+            "t": "o",
+            "i": 125.305,
+            "d": 0.02
+          },
+          {
+            "t": "monte",
+            "i": 125.385,
+            "d": 0.28
+          },
+          {
+            "t": "Moriá,",
+            "i": 125.705,
+            "d": 0.24
+          },
+          {
+            "t": "a",
+            "i": 126.646,
+            "d": 0.02
+          },
+          {
+            "t": "oração",
+            "i": 126.726,
+            "d": 0.38
+          },
+          {
+            "t": "tocante",
+            "i": 127.206,
+            "d": 0.64
+          },
+          {
+            "t": "de",
+            "i": 127.886,
+            "d": 0.08
+          },
+          {
+            "t": "dedicação",
+            "i": 128.006,
+            "d": 0.7
+          },
+          {
+            "t": "e",
+            "i": 129.006,
+            "d": 0.02
+          },
+          {
+            "t": "a",
+            "i": 129.086,
+            "d": 0.02
+          },
+          {
+            "t": "descida",
+            "i": 129.146,
+            "d": 0.36
+          },
+          {
+            "t": "dramática",
+            "i": 129.566,
+            "d": 0.561
+          },
+          {
+            "t": "do",
+            "i": 130.167,
+            "d": 0.08
+          },
+          {
+            "t": "fogo",
+            "i": 130.407,
+            "d": 0.26
+          },
+          {
+            "t": "dos",
+            "i": 130.707,
+            "d": 0.1
+          },
+          {
+            "t": "céus",
+            "i": 130.867,
+            "d": 0.28
+          },
+          {
+            "t": "que",
+            "i": 131.407,
+            "d": 0.08
+          },
+          {
+            "t": "consumiu",
+            "i": 131.567,
+            "d": 0.48
+          },
+          {
+            "t": "as",
+            "i": 132.087,
+            "d": 0.08
+          },
+          {
+            "t": "ofertas",
+            "i": 132.227,
+            "d": 0.5
+          },
+          {
+            "t": "enquanto",
+            "i": 132.887,
+            "d": 0.32
+          },
+          {
+            "t": "a",
+            "i": 133.247,
+            "d": 0.04
+          },
+          {
+            "t": "glória",
+            "i": 133.347,
+            "d": 0.34
+          },
+          {
+            "t": "do",
+            "i": 133.707,
+            "d": 0.06
+          },
+          {
+            "t": "SENHOR",
+            "i": 133.827,
+            "d": 0.361
+          },
+          {
+            "t": "enchia",
+            "i": 134.248,
+            "d": 0.42
+          },
+          {
+            "t": "a",
+            "i": 134.708,
+            "d": 0.02
+          },
+          {
+            "t": "Casa,",
+            "i": 134.808,
+            "d": 0.36
+          },
+          {
+            "t": "fechando",
+            "i": 135.728,
+            "d": 0.44
+          },
+          {
+            "t": "com",
+            "i": 136.208,
+            "d": 0.12
+          },
+          {
+            "t": "a",
+            "i": 136.368,
+            "d": 0.02
+          },
+          {
+            "t": "reverência",
+            "i": 136.448,
+            "d": 0.56
+          },
+          {
+            "t": "dos",
+            "i": 137.048,
+            "d": 0.12
+          },
+          {
+            "t": "reis",
+            "i": 137.208,
+            "d": 0.18
+          },
+          {
+            "t": "da",
+            "i": 137.408,
+            "d": 0.08
+          },
+          {
+            "t": "terra",
+            "i": 137.588,
+            "d": 0.28
+          },
+          {
+            "t": "à",
+            "i": 138.068,
+            "d": 0.02
+          },
+          {
+            "t": "sua",
+            "i": 138.209,
+            "d": 0.16
+          },
+          {
+            "t": "glória.",
+            "i": 138.409,
+            "d": 0.3
+          },
+          {
+            "t": "O",
+            "i": 139.749,
+            "d": 0.02
+          },
+          {
+            "t": "segundo",
+            "i": 139.829,
+            "d": 0.26
+          },
+          {
+            "t": "bloco,",
+            "i": 140.129,
+            "d": 0.28
+          },
+          {
+            "t": "do",
+            "i": 140.649,
+            "d": 0.06
+          },
+          {
+            "t": "capítulo",
+            "i": 140.749,
+            "d": 0.4
+          },
+          {
+            "t": "10",
+            "i": 141.229,
+            "d": 0.24
+          },
+          {
+            "t": "ao",
+            "i": 141.529,
+            "d": 0.08
+          },
+          {
+            "t": "36,",
+            "i": 141.649,
+            "d": 0.541
+          },
+          {
+            "t": "percorre",
+            "i": 142.71,
+            "d": 0.42
+          },
+          {
+            "t": "a",
+            "i": 143.19,
+            "d": 0.02
+          },
+          {
+            "t": "trajetória",
+            "i": 143.27,
+            "d": 0.6
+          },
+          {
+            "t": "da",
+            "i": 143.91,
+            "d": 0.06
+          },
+          {
+            "t": "linhagem",
+            "i": 144.03,
+            "d": 0.48
+          },
+          {
+            "t": "davídica",
+            "i": 144.57,
+            "d": 0.6
+          },
+          {
+            "t": "no",
+            "i": 145.23,
+            "d": 0.08
+          },
+          {
+            "t": "trono",
+            "i": 145.37,
+            "d": 0.26
+          },
+          {
+            "t": "de",
+            "i": 145.67,
+            "d": 0.08
+          },
+          {
+            "t": "Jerusalém,",
+            "i": 145.79,
+            "d": 0.481
+          },
+          {
+            "t": "dando",
+            "i": 146.891,
+            "d": 0.2
+          },
+          {
+            "t": "imenso",
+            "i": 147.191,
+            "d": 0.4
+          },
+          {
+            "t": "destaque",
+            "i": 147.631,
+            "d": 0.44
+          },
+          {
+            "t": "aos",
+            "i": 148.111,
+            "d": 0.1
+          },
+          {
+            "t": "períodos",
+            "i": 148.251,
+            "d": 0.4
+          },
+          {
+            "t": "de",
+            "i": 148.671,
+            "d": 0.06
+          },
+          {
+            "t": "avivamento",
+            "i": 148.771,
+            "d": 0.62
+          },
+          {
+            "t": "e",
+            "i": 149.531,
+            "d": 0.02
+          },
+          {
+            "t": "reforma",
+            "i": 149.611,
+            "d": 0.48
+          },
+          {
+            "t": "religiosa",
+            "i": 150.151,
+            "d": 0.521
+          },
+          {
+            "t": "sob",
+            "i": 150.732,
+            "d": 0.16
+          },
+          {
+            "t": "governantes",
+            "i": 151.032,
+            "d": 0.56
+          },
+          {
+            "t": "piedosos",
+            "i": 151.632,
+            "d": 0.52
+          },
+          {
+            "t": "—",
+            "i": 152.152,
+            "d": 0.0
+          },
+          {
+            "t": "em",
+            "i": 152.792,
+            "d": 0.08
+          },
+          {
+            "t": "especial",
+            "i": 152.912,
+            "d": 0.46
+          },
+          {
+            "t": "as",
+            "i": 153.512,
+            "d": 0.08
+          },
+          {
+            "t": "orações",
+            "i": 153.652,
+            "d": 0.36
+          },
+          {
+            "t": "de",
+            "i": 154.052,
+            "d": 0.06
+          },
+          {
+            "t": "fé",
+            "i": 154.192,
+            "d": 0.141
+          },
+          {
+            "t": "de",
+            "i": 154.473,
+            "d": 0.1
+          },
+          {
+            "t": "Asa",
+            "i": 154.733,
+            "d": 0.26
+          },
+          {
+            "t": "e",
+            "i": 155.133,
+            "d": 0.02
+          },
+          {
+            "t": "Josafá,",
+            "i": 155.213,
+            "d": 0.38
+          },
+          {
+            "t": "a",
+            "i": 156.333,
+            "d": 0.02
+          },
+          {
+            "t": "espetacular",
+            "i": 156.413,
+            "d": 0.64
+          },
+          {
+            "t": "purificação",
+            "i": 157.133,
+            "d": 0.62
+          },
+          {
+            "t": "do",
+            "i": 157.773,
+            "d": 0.08
+          },
+          {
+            "t": "Templo",
+            "i": 157.913,
+            "d": 0.38
+          },
+          {
+            "t": "e",
+            "i": 158.374,
+            "d": 0.02
+          },
+          {
+            "t": "restauração",
+            "i": 158.494,
+            "d": 0.6
+          },
+          {
+            "t": "da",
+            "i": 159.134,
+            "d": 0.08
+          },
+          {
+            "t": "Páscoa",
+            "i": 159.314,
+            "d": 0.46
+          },
+          {
+            "t": "sob",
+            "i": 159.934,
+            "d": 0.16
+          },
+          {
+            "t": "Ezequias,",
+            "i": 160.174,
+            "d": 0.5
+          },
+          {
+            "t": "e",
+            "i": 161.254,
+            "d": 0.02
+          },
+          {
+            "t": "o",
+            "i": 161.354,
+            "d": 0.02
+          },
+          {
+            "t": "comovente",
+            "i": 161.434,
+            "d": 0.7
+          },
+          {
+            "t": "quebrantamento",
+            "i": 162.174,
+            "d": 0.641
+          },
+          {
+            "t": "nacional",
+            "i": 162.855,
+            "d": 0.46
+          },
+          {
+            "t": "promovido",
+            "i": 163.395,
+            "d": 0.46
+          },
+          {
+            "t": "por",
+            "i": 163.895,
+            "d": 0.1
+          },
+          {
+            "t": "Josias.",
+            "i": 164.035,
+            "d": 0.46
+          },
+          {
+            "t": "A",
+            "i": 165.195,
+            "d": 0.02
+          },
+          {
+            "t": "obra",
+            "i": 165.335,
+            "d": 0.18
+          },
+          {
+            "t": "conclui",
+            "i": 165.575,
+            "d": 0.38
+          },
+          {
+            "t": "narrando",
+            "i": 165.995,
+            "d": 0.36
+          },
+          {
+            "t": "a",
+            "i": 166.416,
+            "d": 0.02
+          },
+          {
+            "t": "persistente",
+            "i": 166.516,
+            "d": 0.64
+          },
+          {
+            "t": "rebeldia",
+            "i": 167.216,
+            "d": 0.56
+          },
+          {
+            "t": "dos",
+            "i": 167.836,
+            "d": 0.14
+          },
+          {
+            "t": "últimos",
+            "i": 168.036,
+            "d": 0.28
+          },
+          {
+            "t": "monarcas,",
+            "i": 168.356,
+            "d": 0.48
+          },
+          {
+            "t": "a",
+            "i": 169.276,
+            "d": 0.02
+          },
+          {
+            "t": "derrocada",
+            "i": 169.356,
+            "d": 0.52
+          },
+          {
+            "t": "babilônica",
+            "i": 169.916,
+            "d": 0.581
+          },
+          {
+            "t": "e",
+            "i": 170.817,
+            "d": 0.02
+          },
+          {
+            "t": "o",
+            "i": 170.877,
+            "d": 0.02
+          },
+          {
+            "t": "silêncio",
+            "i": 170.997,
+            "d": 0.46
+          },
+          {
+            "t": "do",
+            "i": 171.497,
+            "d": 0.06
+          },
+          {
+            "t": "sábado",
+            "i": 171.757,
+            "d": 0.36
+          },
+          {
+            "t": "da",
+            "i": 172.177,
+            "d": 0.08
+          },
+          {
+            "t": "terra",
+            "i": 172.357,
+            "d": 0.3
+          },
+          {
+            "t": "durante",
+            "i": 172.837,
+            "d": 0.28
+          },
+          {
+            "t": "os",
+            "i": 173.137,
+            "d": 0.06
+          },
+          {
+            "t": "setenta",
+            "i": 173.217,
+            "d": 0.54
+          },
+          {
+            "t": "anos",
+            "i": 173.857,
+            "d": 0.22
+          },
+          {
+            "t": "de",
+            "i": 174.117,
+            "d": 0.06
+          },
+          {
+            "t": "exílio,",
+            "i": 174.237,
+            "d": 0.341
+          },
+          {
+            "t": "culminando",
+            "i": 175.118,
+            "d": 0.54
+          },
+          {
+            "t": "de",
+            "i": 175.898,
+            "d": 0.08
+          },
+          {
+            "t": "súbito",
+            "i": 176.078,
+            "d": 0.36
+          },
+          {
+            "t": "na",
+            "i": 176.678,
+            "d": 0.08
+          },
+          {
+            "t": "proclamação",
+            "i": 176.818,
+            "d": 0.6
+          },
+          {
+            "t": "libertadora",
+            "i": 177.478,
+            "d": 0.66
+          },
+          {
+            "t": "de",
+            "i": 178.198,
+            "d": 0.08
+          },
+          {
+            "t": "Ciro,",
+            "i": 178.418,
+            "d": 0.261
+          },
+          {
+            "t": "rei",
+            "i": 178.899,
+            "d": 0.12
+          },
+          {
+            "t": "da",
+            "i": 179.059,
+            "d": 0.08
+          },
+          {
+            "t": "Pérsia,",
+            "i": 179.199,
+            "d": 0.36
+          },
+          {
+            "t": "autorizando",
+            "i": 180.099,
+            "d": 0.56
+          },
+          {
+            "t": "o",
+            "i": 180.699,
+            "d": 0.02
+          },
+          {
+            "t": "povo",
+            "i": 180.819,
+            "d": 0.28
+          },
+          {
+            "t": "a",
+            "i": 181.139,
+            "d": 0.02
+          },
+          {
+            "t": "retornar",
+            "i": 181.219,
+            "d": 0.5
+          },
+          {
+            "t": "e",
+            "i": 182.039,
+            "d": 0.02
+          },
+          {
+            "t": "reedificar",
+            "i": 182.179,
+            "d": 0.601
+          },
+          {
+            "t": "o",
+            "i": 182.84,
+            "d": 0.02
+          },
+          {
+            "t": "Templo",
+            "i": 182.92,
+            "d": 0.34
+          },
+          {
+            "t": "do",
+            "i": 183.44,
+            "d": 0.08
+          },
+          {
+            "t": "Deus",
+            "i": 183.58,
+            "d": 0.18
+          },
+          {
+            "t": "dos",
+            "i": 183.8,
+            "d": 0.1
+          },
+          {
+            "t": "céus.",
+            "i": 183.94,
+            "d": 0.28
+          }
+        ]
+      },
+      {
+        "i": 4,
+        "id": "mensagem",
+        "subtitulo": "Mensagem Central",
+        "texto": "Mensagem Central. O Segundo Livro das Crônicas é um testemunho radiante de esperança e arrependimento, assegurando que nenhum pecado ou destruição humana é maior do que a misericórdia de Deus quando há confissão e busca sincera. Ao terminar com um decreto real que conclama os exilados a subir e reconstruir Sião, o livro convida cada geração a voltar-se para o SENHOR, apontando profeticamente para o Salvador Jesus Cristo, que restaurou para sempre o nosso acesso à comunhão celestial e sarou a nossa alma ferida.",
+        "inicio": 185.16,
+        "dur": 39.04,
+        "palavras": [
+          {
+            "t": "Mensagem",
+            "i": 185.5,
+            "d": 0.62
+          },
+          {
+            "t": "Central.",
+            "i": 186.181,
+            "d": 0.38
+          },
+          {
+            "t": "O",
+            "i": 187.381,
+            "d": 0.02
+          },
+          {
+            "t": "Segundo",
+            "i": 187.501,
+            "d": 0.52
+          },
+          {
+            "t": "Livro",
+            "i": 188.081,
+            "d": 0.261
+          },
+          {
+            "t": "das",
+            "i": 188.382,
+            "d": 0.14
+          },
+          {
+            "t": "Crônicas",
+            "i": 188.582,
+            "d": 0.56
+          },
+          {
+            "t": "é",
+            "i": 189.322,
+            "d": 0.02
+          },
+          {
+            "t": "um",
+            "i": 189.442,
+            "d": 0.06
+          },
+          {
+            "t": "testemunho",
+            "i": 189.562,
+            "d": 0.561
+          },
+          {
+            "t": "radiante",
+            "i": 190.223,
+            "d": 0.78
+          },
+          {
+            "t": "de",
+            "i": 191.063,
+            "d": 0.06
+          },
+          {
+            "t": "esperança",
+            "i": 191.163,
+            "d": 0.7
+          },
+          {
+            "t": "e",
+            "i": 191.943,
+            "d": 0.02
+          },
+          {
+            "t": "arrependimento,",
+            "i": 192.024,
+            "d": 0.76
+          },
+          {
+            "t": "assegurando",
+            "i": 193.324,
+            "d": 0.48
+          },
+          {
+            "t": "que",
+            "i": 193.864,
+            "d": 0.121
+          },
+          {
+            "t": "nenhum",
+            "i": 194.265,
+            "d": 0.52
+          },
+          {
+            "t": "pecado",
+            "i": 194.865,
+            "d": 0.56
+          },
+          {
+            "t": "ou",
+            "i": 195.645,
+            "d": 0.06
+          },
+          {
+            "t": "destruição",
+            "i": 195.785,
+            "d": 0.601
+          },
+          {
+            "t": "humana",
+            "i": 196.406,
+            "d": 0.38
+          },
+          {
+            "t": "é",
+            "i": 197.286,
+            "d": 0.02
+          },
+          {
+            "t": "maior",
+            "i": 197.406,
+            "d": 0.461
+          },
+          {
+            "t": "do",
+            "i": 197.947,
+            "d": 0.08
+          },
+          {
+            "t": "que",
+            "i": 198.067,
+            "d": 0.08
+          },
+          {
+            "t": "a",
+            "i": 198.187,
+            "d": 0.02
+          },
+          {
+            "t": "misericórdia",
+            "i": 198.267,
+            "d": 0.82
+          },
+          {
+            "t": "de",
+            "i": 199.127,
+            "d": 0.08
+          },
+          {
+            "t": "Deus",
+            "i": 199.287,
+            "d": 0.28
+          },
+          {
+            "t": "quando",
+            "i": 200.048,
+            "d": 0.24
+          },
+          {
+            "t": "há",
+            "i": 200.348,
+            "d": 0.04
+          },
+          {
+            "t": "confissão",
+            "i": 200.508,
+            "d": 0.62
+          },
+          {
+            "t": "e",
+            "i": 201.428,
+            "d": 0.02
+          },
+          {
+            "t": "busca",
+            "i": 201.548,
+            "d": 0.261
+          },
+          {
+            "t": "sincera.",
+            "i": 201.849,
+            "d": 0.44
+          },
+          {
+            "t": "Ao",
+            "i": 203.229,
+            "d": 0.08
+          },
+          {
+            "t": "terminar",
+            "i": 203.349,
+            "d": 0.461
+          },
+          {
+            "t": "com",
+            "i": 203.87,
+            "d": 0.12
+          },
+          {
+            "t": "um",
+            "i": 204.01,
+            "d": 0.06
+          },
+          {
+            "t": "decreto",
+            "i": 204.11,
+            "d": 0.42
+          },
+          {
+            "t": "real",
+            "i": 204.65,
+            "d": 0.32
+          },
+          {
+            "t": "que",
+            "i": 205.27,
+            "d": 0.1
+          },
+          {
+            "t": "conclama",
+            "i": 205.45,
+            "d": 0.621
+          },
+          {
+            "t": "os",
+            "i": 206.151,
+            "d": 0.1
+          },
+          {
+            "t": "exilados",
+            "i": 206.311,
+            "d": 0.56
+          },
+          {
+            "t": "a",
+            "i": 206.931,
+            "d": 0.02
+          },
+          {
+            "t": "subir",
+            "i": 207.071,
+            "d": 0.5
+          },
+          {
+            "t": "e",
+            "i": 207.632,
+            "d": 0.04
+          },
+          {
+            "t": "reconstruir",
+            "i": 207.792,
+            "d": 0.7
+          },
+          {
+            "t": "Sião,",
+            "i": 208.572,
+            "d": 0.24
+          },
+          {
+            "t": "o",
+            "i": 209.472,
+            "d": 0.02
+          },
+          {
+            "t": "livro",
+            "i": 209.573,
+            "d": 0.28
+          },
+          {
+            "t": "convida",
+            "i": 209.913,
+            "d": 0.44
+          },
+          {
+            "t": "cada",
+            "i": 210.573,
+            "d": 0.34
+          },
+          {
+            "t": "geração",
+            "i": 210.953,
+            "d": 0.54
+          },
+          {
+            "t": "a",
+            "i": 211.814,
+            "d": 0.02
+          },
+          {
+            "t": "voltar-se",
+            "i": 211.894,
+            "d": 0.68
+          },
+          {
+            "t": "para",
+            "i": 212.634,
+            "d": 0.18
+          },
+          {
+            "t": "o",
+            "i": 212.854,
+            "d": 0.02
+          },
+          {
+            "t": "SENHOR,",
+            "i": 212.934,
+            "d": 0.3
+          },
+          {
+            "t": "apontando",
+            "i": 213.835,
+            "d": 0.5
+          },
+          {
+            "t": "profeticamente",
+            "i": 214.435,
+            "d": 0.86
+          },
+          {
+            "t": "para",
+            "i": 215.596,
+            "d": 0.14
+          },
+          {
+            "t": "o",
+            "i": 215.756,
+            "d": 0.02
+          },
+          {
+            "t": "Salvador",
+            "i": 215.836,
+            "d": 0.46
+          },
+          {
+            "t": "Jesus",
+            "i": 216.356,
+            "d": 0.28
+          },
+          {
+            "t": "Cristo,",
+            "i": 216.696,
+            "d": 0.32
+          },
+          {
+            "t": "que",
+            "i": 217.437,
+            "d": 0.1
+          },
+          {
+            "t": "restaurou",
+            "i": 217.717,
+            "d": 0.56
+          },
+          {
+            "t": "para",
+            "i": 218.417,
+            "d": 0.26
+          },
+          {
+            "t": "sempre",
+            "i": 218.837,
+            "d": 0.38
+          },
+          {
+            "t": "o",
+            "i": 219.538,
+            "d": 0.02
+          },
+          {
+            "t": "nosso",
+            "i": 219.618,
+            "d": 0.24
+          },
+          {
+            "t": "acesso",
+            "i": 219.898,
+            "d": 0.52
+          },
+          {
+            "t": "à",
+            "i": 220.498,
+            "d": 0.02
+          },
+          {
+            "t": "comunhão",
+            "i": 220.618,
+            "d": 0.44
+          },
+          {
+            "t": "celestial",
+            "i": 221.118,
+            "d": 0.561
+          },
+          {
+            "t": "e",
+            "i": 222.139,
+            "d": 0.02
+          },
+          {
+            "t": "sarou",
+            "i": 222.319,
+            "d": 0.4
+          },
+          {
+            "t": "a",
+            "i": 222.919,
+            "d": 0.02
+          },
+          {
+            "t": "nossa",
+            "i": 222.999,
+            "d": 0.301
+          },
+          {
+            "t": "alma",
+            "i": 223.32,
+            "d": 0.16
+          },
+          {
+            "t": "ferida.",
+            "i": 223.54,
+            "d": 0.36
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -105,22 +105,103 @@ describe('IntroducaoLivro', () => {
     const sub = container.querySelector('.introducao-subtitulo-obra')
     expect(sub?.textContent).toBe('Introdução ao Livro de Gênesis')
 
-    // Os 4 pilares/blocos
-    const blocos = container.querySelectorAll('.introducao-bloco')
-    expect(blocos).toHaveLength(4)
+    // Quatro estrofes, sem cards e sem rótulo de "Pilar"
+    const estrofes = container.querySelectorAll('.introducao-estrofe')
+    expect(estrofes).toHaveLength(4)
+    expect(container.textContent).not.toContain('Pilar')
+    expect(container.querySelector('.introducao-bloco')).toBeNull()
 
-    expect(blocos[0].textContent).toContain('Pilar 1')
-    expect(blocos[0].textContent).toContain('O Portal das Escrituras e o Nome do Livro')
-    expect(blocos[0].textContent).toContain('Na tradição hebraica')
+    expect(estrofes[0].textContent).toContain('O Portal das Escrituras e o Nome do Livro')
+    expect(estrofes[0].textContent).toContain('Na tradição hebraica')
+    expect(estrofes[1].textContent).toContain('Autoria e Propósito Teológico')
+    expect(estrofes[2].textContent).toContain('Estrutura e Grandes Blocos Históricos')
+    expect(estrofes[3].textContent).toContain('Mensagem Central')
+  })
 
-    expect(blocos[1].textContent).toContain('Pilar 2')
-    expect(blocos[1].textContent).toContain('Autoria e Propósito Teológico')
+  it('realça a palavra falada usando o manifesto real (unidade com `id`, título falado antes do corpo)', async () => {
+    // Formato gravado por gerar-audio-introducao.ts: `id` (não `secao`), palavras com
+    // tempo absoluto, e o texto falado = "subtítulo. corpo".
+    const intro: introducoesLib.IntroducaoLivroData = {
+      ...MOCK_INTRO,
+      secoes: [{ id: 'etimologia', subtitulo: 'O Portal', texto: 'Na tradição hebraica' }],
+      audio: {
+        arquivo: 'genesis.m4a',
+        duracao_segundos: 10,
+        duracao_minutos: 0.2,
+        voz: 'Algenib',
+        modelo: 'gemini-3.8-flash-tts',
+        unidades: [
+          { i: 0, id: 'cabecalho', texto: 'x', inicio: 0, dur: 1, palavras: [{ t: 'O', i: 0, d: 0.5 }] },
+          {
+            i: 1,
+            id: 'etimologia',
+            texto: 'O Portal. Na tradição hebraica',
+            inicio: 2,
+            dur: 6,
+            palavras: [
+              { t: 'O', i: 2, d: 0.2 },
+              { t: 'Portal.', i: 2.3, d: 0.5 },
+              { t: 'Na', i: 4, d: 0.2 },
+              { t: 'tradição', i: 4.4, d: 0.5 },
+              { t: 'hebraica', i: 5.2, d: 0.6 },
+            ],
+          },
+        ],
+      } as introducoesLib.AudioManifestoIntroducao,
+    }
+    vi.spyOn(introducoesLib, 'carregarIntroducao').mockResolvedValue(intro)
+    vi.spyOn(introducoesLib, 'obterPrimeiraPericopeDoLivro').mockResolvedValue(null)
+    vi.spyOn(introducoesLib, 'carregarManifestoIntroducao').mockResolvedValue(null)
+    vi.spyOn(globalThis, 'fetch').mockResolvedValue({ ok: true, headers: new Headers() } as Response)
 
-    expect(blocos[2].textContent).toContain('Pilar 3')
-    expect(blocos[2].textContent).toContain('Estrutura e Grandes Blocos Históricos')
+    montar('genesis')
+    await act(async () => {
+      await new Promise((r) => setTimeout(r, 20))
+    })
 
-    expect(blocos[3].textContent).toContain('Pilar 4')
-    expect(blocos[3].textContent).toContain('Mensagem Central')
+    const audio = container.querySelector('audio') as HTMLAudioElement
+    expect(audio).not.toBeNull()
+    // 4,5 s: a palavra "tradição" (índice 2 do título + 1 do corpo = 3) está sendo dita
+    Object.defineProperty(audio, 'currentTime', { value: 4.5, configurable: true })
+    await act(async () => {
+      audio.dispatchEvent(new Event('timeupdate'))
+    })
+    const ativa = container.querySelectorAll('.word-speaking')
+    expect(ativa).toHaveLength(1)
+    expect(ativa[0].textContent?.trim()).toBe('tradição')
+    expect(container.querySelector('.introducao-estrofe.secao-ativa')).not.toBeNull()
+    // Falando o corpo: o título NÃO fica aceso
+    expect(container.querySelector('.introducao-estrofe-titulo.heading-speaking')).toBeNull()
+    expect(container.querySelector('.introducao-estrofe-texto.prose-speaking')).not.toBeNull()
+
+    // Falando o título da seção: ganha heading-speaking (brilho dourado e leve aumento), sem sublinhado de palavra
+    Object.defineProperty(audio, 'currentTime', { value: 2.4, configurable: true })
+    await act(async () => {
+      audio.dispatchEvent(new Event('timeupdate'))
+    })
+    expect(container.querySelector('.introducao-estrofe-titulo.heading-speaking')).not.toBeNull()
+    expect(container.querySelector('.introducao-estrofe-texto.prose-speaking')).toBeNull()
+    expect(container.querySelector('.word-speaking')).toBeNull()
+
+    // Cabeçalho canônico: ganha heading-speaking, sem sublinhado de palavra no h1
+    Object.defineProperty(audio, 'currentTime', { value: 0.1, configurable: true })
+    await act(async () => {
+      audio.dispatchEvent(new Event('timeupdate'))
+    })
+    expect(container.querySelector('.introducao-titulo-canonico.heading-speaking')).not.toBeNull()
+    expect(container.querySelector('.word-speaking')).toBeNull()
+
+    Object.defineProperty(audio, 'currentTime', { value: 4.5, configurable: true })
+    await act(async () => {
+      audio.dispatchEvent(new Event('timeupdate'))
+    })
+
+    // Na pausa entre palavras a luz fica na última que soou (não apaga)
+    Object.defineProperty(audio, 'currentTime', { value: 4.95, configurable: true })
+    await act(async () => {
+      audio.dispatchEvent(new Event('timeupdate'))
+    })
+    expect(container.querySelector('.word-speaking')?.textContent?.trim()).toBe('tradição')
   })
 
   it('exibe botões CTA no topo e no final apontando para a primeira perícope (/leitura/1)', async () => {

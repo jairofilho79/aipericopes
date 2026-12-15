@@ -26,5 +26,2179 @@
       "subtitulo": "Mensagem Central",
       "texto": "Primeira a Timóteo adverte que a pureza doutrinária é inseparável da integridade de vida, exortando os líderes de todas as gerações a pastorearem o rebanho com amor puro, boa consciência e fé sem fingimento."
     }
-  ]
+  ],
+  "audio": {
+    "arquivo": "1-timoteo.m4a",
+    "duracao_segundos": 196.68,
+    "duracao_minutos": 4,
+    "voz": "Algenib",
+    "modelo": "gemini-3.8-flash-tts",
+    "unidades": [
+      {
+        "i": 0,
+        "id": "cabecalho",
+        "subtitulo": "Primeira Epístola do Apóstolo Paulo a Timóteo",
+        "texto": "Primeira Epístola do Apóstolo Paulo a Timóteo. Introdução à Primeira Epístola a Timóteo.",
+        "inicio": 0,
+        "dur": 7.52,
+        "palavras": [
+          {
+            "t": "Primeira",
+            "i": 0.281,
+            "d": 0.501
+          },
+          {
+            "t": "Epístola",
+            "i": 0.842,
+            "d": 0.682
+          },
+          {
+            "t": "do",
+            "i": 1.604,
+            "d": 0.08
+          },
+          {
+            "t": "Apóstolo",
+            "i": 1.765,
+            "d": 0.521
+          },
+          {
+            "t": "Paulo",
+            "i": 2.346,
+            "d": 0.341
+          },
+          {
+            "t": "a",
+            "i": 2.928,
+            "d": 0.02
+          },
+          {
+            "t": "Timóteo.",
+            "i": 3.048,
+            "d": 0.461
+          },
+          {
+            "t": "Introdução",
+            "i": 4.632,
+            "d": 0.702
+          },
+          {
+            "t": "à",
+            "i": 5.414,
+            "d": 0.02
+          },
+          {
+            "t": "Primeira",
+            "i": 5.495,
+            "d": 0.421
+          },
+          {
+            "t": "Epístola",
+            "i": 5.956,
+            "d": 0.541
+          },
+          {
+            "t": "a",
+            "i": 6.557,
+            "d": 0.02
+          },
+          {
+            "t": "Timóteo.",
+            "i": 6.638,
+            "d": 0.481
+          }
+        ]
+      },
+      {
+        "i": 1,
+        "id": "etimologia",
+        "subtitulo": "O Início das Epístolas Pastorais",
+        "texto": "O Início das Epístolas Pastorais. Encabeçada na literatura neotestamentária grega como Pros Timotheon A — “Primeira a Timóteo” —, a missiva inaugura o prestigioso grupo canônico das cartas pastorais. O nome do destinatário, Timóteo, composto pelos termos gregos timē (“honra”) e theos (“Deus”), expressa “aquele que honra a Deus”. Filho de pai grego e mãe judia crente, Timóteo convertera-se no início das viagens de Paulo em Listra, tornando-se o seu mais estimado companheiro de ministério e seu verdadeiro filho na fé.",
+        "inicio": 8.12,
+        "dur": 39.92,
+        "palavras": [
+          {
+            "t": "O",
+            "i": 8.36,
+            "d": 0.02
+          },
+          {
+            "t": "Início",
+            "i": 8.46,
+            "d": 0.58
+          },
+          {
+            "t": "das",
+            "i": 9.1,
+            "d": 0.141
+          },
+          {
+            "t": "Epístolas",
+            "i": 9.321,
+            "d": 0.72
+          },
+          {
+            "t": "Pastorais.",
+            "i": 10.121,
+            "d": 0.64
+          },
+          {
+            "t": "Encabeçada",
+            "i": 11.622,
+            "d": 0.68
+          },
+          {
+            "t": "na",
+            "i": 12.362,
+            "d": 0.06
+          },
+          {
+            "t": "literatura",
+            "i": 12.482,
+            "d": 0.56
+          },
+          {
+            "t": "neotestamentária",
+            "i": 13.123,
+            "d": 0.86
+          },
+          {
+            "t": "grega",
+            "i": 14.043,
+            "d": 0.36
+          },
+          {
+            "t": "como",
+            "i": 14.623,
+            "d": 0.26
+          },
+          {
+            "t": "Pros",
+            "i": 15.364,
+            "d": 0.32
+          },
+          {
+            "t": "Timotheon",
+            "i": 15.924,
+            "d": 0.62
+          },
+          {
+            "t": "A",
+            "i": 16.844,
+            "d": 0.02
+          },
+          {
+            "t": "—",
+            "i": 16.864,
+            "d": 0.0
+          },
+          {
+            "t": "“Primeira",
+            "i": 17.485,
+            "d": 0.44
+          },
+          {
+            "t": "a",
+            "i": 17.985,
+            "d": 0.02
+          },
+          {
+            "t": "Timóteo”",
+            "i": 18.065,
+            "d": 0.5
+          },
+          {
+            "t": "—,",
+            "i": 18.565,
+            "d": 0.0
+          },
+          {
+            "t": "a",
+            "i": 19.106,
+            "d": 0.02
+          },
+          {
+            "t": "missiva",
+            "i": 19.186,
+            "d": 0.44
+          },
+          {
+            "t": "inaugura",
+            "i": 19.786,
+            "d": 0.54
+          },
+          {
+            "t": "o",
+            "i": 20.366,
+            "d": 0.02
+          },
+          {
+            "t": "prestigioso",
+            "i": 20.446,
+            "d": 0.861
+          },
+          {
+            "t": "grupo",
+            "i": 21.407,
+            "d": 0.28
+          },
+          {
+            "t": "canônico",
+            "i": 21.747,
+            "d": 0.56
+          },
+          {
+            "t": "das",
+            "i": 22.367,
+            "d": 0.18
+          },
+          {
+            "t": "cartas",
+            "i": 22.707,
+            "d": 0.34
+          },
+          {
+            "t": "pastorais.",
+            "i": 23.108,
+            "d": 0.56
+          },
+          {
+            "t": "O",
+            "i": 24.388,
+            "d": 0.02
+          },
+          {
+            "t": "nome",
+            "i": 24.468,
+            "d": 0.24
+          },
+          {
+            "t": "do",
+            "i": 24.748,
+            "d": 0.06
+          },
+          {
+            "t": "destinatário,",
+            "i": 24.848,
+            "d": 0.681
+          },
+          {
+            "t": "Timóteo,",
+            "i": 25.809,
+            "d": 0.54
+          },
+          {
+            "t": "composto",
+            "i": 26.829,
+            "d": 0.501
+          },
+          {
+            "t": "pelos",
+            "i": 27.37,
+            "d": 0.22
+          },
+          {
+            "t": "termos",
+            "i": 27.65,
+            "d": 0.28
+          },
+          {
+            "t": "gregos",
+            "i": 27.99,
+            "d": 0.38
+          },
+          {
+            "t": "timē",
+            "i": 28.69,
+            "d": 0.28
+          },
+          {
+            "t": "(“honra”)",
+            "i": 29.491,
+            "d": 0.32
+          },
+          {
+            "t": "e",
+            "i": 30.291,
+            "d": 0.02
+          },
+          {
+            "t": "theos",
+            "i": 30.491,
+            "d": 0.42
+          },
+          {
+            "t": "(“Deus”),",
+            "i": 31.312,
+            "d": 0.32
+          },
+          {
+            "t": "expressa",
+            "i": 32.192,
+            "d": 0.5
+          },
+          {
+            "t": "“aquele",
+            "i": 33.052,
+            "d": 0.581
+          },
+          {
+            "t": "que",
+            "i": 33.733,
+            "d": 0.12
+          },
+          {
+            "t": "honra",
+            "i": 33.933,
+            "d": 0.36
+          },
+          {
+            "t": "a",
+            "i": 34.333,
+            "d": 0.02
+          },
+          {
+            "t": "Deus”.",
+            "i": 34.393,
+            "d": 0.26
+          },
+          {
+            "t": "Filho",
+            "i": 35.674,
+            "d": 0.26
+          },
+          {
+            "t": "de",
+            "i": 35.974,
+            "d": 0.1
+          },
+          {
+            "t": "pai",
+            "i": 36.214,
+            "d": 0.14
+          },
+          {
+            "t": "grego",
+            "i": 36.394,
+            "d": 0.36
+          },
+          {
+            "t": "e",
+            "i": 36.814,
+            "d": 0.02
+          },
+          {
+            "t": "mãe",
+            "i": 36.954,
+            "d": 0.201
+          },
+          {
+            "t": "judia",
+            "i": 37.235,
+            "d": 0.32
+          },
+          {
+            "t": "crente,",
+            "i": 37.635,
+            "d": 0.34
+          },
+          {
+            "t": "Timóteo",
+            "i": 38.375,
+            "d": 0.46
+          },
+          {
+            "t": "convertera-se",
+            "i": 38.875,
+            "d": 0.701
+          },
+          {
+            "t": "no",
+            "i": 39.616,
+            "d": 0.06
+          },
+          {
+            "t": "início",
+            "i": 39.736,
+            "d": 0.38
+          },
+          {
+            "t": "das",
+            "i": 40.136,
+            "d": 0.14
+          },
+          {
+            "t": "viagens",
+            "i": 40.336,
+            "d": 0.42
+          },
+          {
+            "t": "de",
+            "i": 40.796,
+            "d": 0.08
+          },
+          {
+            "t": "Paulo",
+            "i": 40.936,
+            "d": 0.321
+          },
+          {
+            "t": "em",
+            "i": 41.437,
+            "d": 0.06
+          },
+          {
+            "t": "Listra,",
+            "i": 41.577,
+            "d": 0.34
+          },
+          {
+            "t": "tornando-se",
+            "i": 42.397,
+            "d": 0.58
+          },
+          {
+            "t": "o",
+            "i": 43.098,
+            "d": 0.02
+          },
+          {
+            "t": "seu",
+            "i": 43.218,
+            "d": 0.14
+          },
+          {
+            "t": "mais",
+            "i": 43.518,
+            "d": 0.28
+          },
+          {
+            "t": "estimado",
+            "i": 43.878,
+            "d": 0.52
+          },
+          {
+            "t": "companheiro",
+            "i": 44.438,
+            "d": 0.5
+          },
+          {
+            "t": "de",
+            "i": 44.978,
+            "d": 0.06
+          },
+          {
+            "t": "ministério",
+            "i": 45.099,
+            "d": 0.56
+          },
+          {
+            "t": "e",
+            "i": 45.959,
+            "d": 0.02
+          },
+          {
+            "t": "seu",
+            "i": 46.079,
+            "d": 0.14
+          },
+          {
+            "t": "verdadeiro",
+            "i": 46.379,
+            "d": 0.64
+          },
+          {
+            "t": "filho",
+            "i": 47.16,
+            "d": 0.26
+          },
+          {
+            "t": "na",
+            "i": 47.46,
+            "d": 0.08
+          },
+          {
+            "t": "fé.",
+            "i": 47.62,
+            "d": 0.1
+          }
+        ]
+      },
+      {
+        "i": 2,
+        "id": "contexto",
+        "subtitulo": "Autoria, o Desafio Efésio e a Casa de Deus",
+        "texto": "Autoria, o Desafio Efésio e a Casa de Deus. Redigida por volta dos anos 63 a 65 d.C., após o apóstolo ter sido libertado de seu primeiro confinamento em Roma e enquanto transitava pela Macedônia, a carta dirige-se a Timóteo, que fora deixado em Éfeso para cuidar daquela influente comunidade. A igreja efésia encontrava-se ameaçada por mestres arrogantes que promoviam fábulas judaicas, genealogias sem fim, especulações vazias e um ascetismo doentio que proibia o casamento e certos alimentos. O objetivo de Paulo não era meramente exortar um jovem obreiro, mas fornecer um código apostólico permanente sobre a ordem, o governo e a conduta que devem reger a Igreja do Deus vivo — coluna e baluarte da verdade.",
+        "inicio": 48.64,
+        "dur": 54.6,
+        "palavras": [
+          {
+            "t": "Autoria,",
+            "i": 48.92,
+            "d": 0.54
+          },
+          {
+            "t": "o",
+            "i": 50.101,
+            "d": 0.02
+          },
+          {
+            "t": "Desafio",
+            "i": 50.201,
+            "d": 0.58
+          },
+          {
+            "t": "Efésio",
+            "i": 50.841,
+            "d": 0.58
+          },
+          {
+            "t": "e",
+            "i": 51.721,
+            "d": 0.02
+          },
+          {
+            "t": "a",
+            "i": 51.821,
+            "d": 0.02
+          },
+          {
+            "t": "Casa",
+            "i": 52.061,
+            "d": 0.3
+          },
+          {
+            "t": "de",
+            "i": 52.421,
+            "d": 0.08
+          },
+          {
+            "t": "Deus.",
+            "i": 52.541,
+            "d": 0.321
+          },
+          {
+            "t": "Redigida",
+            "i": 54.462,
+            "d": 0.46
+          },
+          {
+            "t": "por",
+            "i": 54.962,
+            "d": 0.14
+          },
+          {
+            "t": "volta",
+            "i": 55.162,
+            "d": 0.321
+          },
+          {
+            "t": "dos",
+            "i": 55.523,
+            "d": 0.16
+          },
+          {
+            "t": "anos",
+            "i": 55.763,
+            "d": 0.26
+          },
+          {
+            "t": "63",
+            "i": 56.183,
+            "d": 0.98
+          },
+          {
+            "t": "a",
+            "i": 57.263,
+            "d": 0.02
+          },
+          {
+            "t": "65",
+            "i": 57.323,
+            "d": 1.061
+          },
+          {
+            "t": "d.C.,",
+            "i": 58.504,
+            "d": 0.16
+          },
+          {
+            "t": "após",
+            "i": 59.504,
+            "d": 0.28
+          },
+          {
+            "t": "o",
+            "i": 59.824,
+            "d": 0.02
+          },
+          {
+            "t": "apóstolo",
+            "i": 59.904,
+            "d": 0.52
+          },
+          {
+            "t": "ter",
+            "i": 60.464,
+            "d": 0.12
+          },
+          {
+            "t": "sido",
+            "i": 60.664,
+            "d": 0.16
+          },
+          {
+            "t": "libertado",
+            "i": 60.884,
+            "d": 0.561
+          },
+          {
+            "t": "de",
+            "i": 61.485,
+            "d": 0.06
+          },
+          {
+            "t": "seu",
+            "i": 61.625,
+            "d": 0.12
+          },
+          {
+            "t": "primeiro",
+            "i": 61.825,
+            "d": 0.46
+          },
+          {
+            "t": "confinamento",
+            "i": 62.325,
+            "d": 0.66
+          },
+          {
+            "t": "em",
+            "i": 63.025,
+            "d": 0.04
+          },
+          {
+            "t": "Roma",
+            "i": 63.125,
+            "d": 0.3
+          },
+          {
+            "t": "e",
+            "i": 63.686,
+            "d": 0.02
+          },
+          {
+            "t": "enquanto",
+            "i": 63.806,
+            "d": 0.38
+          },
+          {
+            "t": "transitava",
+            "i": 64.246,
+            "d": 0.6
+          },
+          {
+            "t": "pela",
+            "i": 64.946,
+            "d": 0.18
+          },
+          {
+            "t": "Macedônia,",
+            "i": 65.146,
+            "d": 0.52
+          },
+          {
+            "t": "a",
+            "i": 66.226,
+            "d": 0.02
+          },
+          {
+            "t": "carta",
+            "i": 66.306,
+            "d": 0.261
+          },
+          {
+            "t": "dirige-se",
+            "i": 66.607,
+            "d": 0.5
+          },
+          {
+            "t": "a",
+            "i": 67.167,
+            "d": 0.02
+          },
+          {
+            "t": "Timóteo,",
+            "i": 67.247,
+            "d": 0.6
+          },
+          {
+            "t": "que",
+            "i": 68.167,
+            "d": 0.08
+          },
+          {
+            "t": "fora",
+            "i": 68.287,
+            "d": 0.2
+          },
+          {
+            "t": "deixado",
+            "i": 68.507,
+            "d": 0.4
+          },
+          {
+            "t": "em",
+            "i": 68.947,
+            "d": 0.06
+          },
+          {
+            "t": "Éfeso",
+            "i": 69.128,
+            "d": 0.34
+          },
+          {
+            "t": "para",
+            "i": 69.548,
+            "d": 0.16
+          },
+          {
+            "t": "cuidar",
+            "i": 69.768,
+            "d": 0.32
+          },
+          {
+            "t": "daquela",
+            "i": 70.148,
+            "d": 0.32
+          },
+          {
+            "t": "influente",
+            "i": 70.528,
+            "d": 0.66
+          },
+          {
+            "t": "comunidade.",
+            "i": 71.228,
+            "d": 0.58
+          },
+          {
+            "t": "A",
+            "i": 72.889,
+            "d": 0.02
+          },
+          {
+            "t": "igreja",
+            "i": 72.969,
+            "d": 0.32
+          },
+          {
+            "t": "efésia",
+            "i": 73.329,
+            "d": 0.38
+          },
+          {
+            "t": "encontrava-se",
+            "i": 73.769,
+            "d": 0.62
+          },
+          {
+            "t": "ameaçada",
+            "i": 74.449,
+            "d": 0.641
+          },
+          {
+            "t": "por",
+            "i": 75.17,
+            "d": 0.14
+          },
+          {
+            "t": "mestres",
+            "i": 75.41,
+            "d": 0.42
+          },
+          {
+            "t": "arrogantes",
+            "i": 75.89,
+            "d": 0.72
+          },
+          {
+            "t": "que",
+            "i": 76.69,
+            "d": 0.14
+          },
+          {
+            "t": "promoviam",
+            "i": 77.27,
+            "d": 0.461
+          },
+          {
+            "t": "fábulas",
+            "i": 77.811,
+            "d": 0.4
+          },
+          {
+            "t": "judaicas,",
+            "i": 78.251,
+            "d": 0.84
+          },
+          {
+            "t": "genealogias",
+            "i": 79.351,
+            "d": 0.64
+          },
+          {
+            "t": "sem",
+            "i": 80.011,
+            "d": 0.141
+          },
+          {
+            "t": "fim,",
+            "i": 80.252,
+            "d": 0.24
+          },
+          {
+            "t": "especulações",
+            "i": 80.992,
+            "d": 0.68
+          },
+          {
+            "t": "vazias",
+            "i": 81.732,
+            "d": 0.72
+          },
+          {
+            "t": "e",
+            "i": 82.652,
+            "d": 0.02
+          },
+          {
+            "t": "um",
+            "i": 82.773,
+            "d": 0.12
+          },
+          {
+            "t": "ascetismo",
+            "i": 83.193,
+            "d": 0.76
+          },
+          {
+            "t": "doentio",
+            "i": 83.993,
+            "d": 0.56
+          },
+          {
+            "t": "que",
+            "i": 84.893,
+            "d": 0.08
+          },
+          {
+            "t": "proibia",
+            "i": 85.013,
+            "d": 0.42
+          },
+          {
+            "t": "o",
+            "i": 85.493,
+            "d": 0.021
+          },
+          {
+            "t": "casamento",
+            "i": 85.574,
+            "d": 0.64
+          },
+          {
+            "t": "e",
+            "i": 86.294,
+            "d": 0.02
+          },
+          {
+            "t": "certos",
+            "i": 86.414,
+            "d": 0.28
+          },
+          {
+            "t": "alimentos.",
+            "i": 86.734,
+            "d": 0.48
+          },
+          {
+            "t": "O",
+            "i": 88.235,
+            "d": 0.02
+          },
+          {
+            "t": "objetivo",
+            "i": 88.315,
+            "d": 0.4
+          },
+          {
+            "t": "de",
+            "i": 88.735,
+            "d": 0.08
+          },
+          {
+            "t": "Paulo",
+            "i": 88.875,
+            "d": 0.32
+          },
+          {
+            "t": "não",
+            "i": 89.255,
+            "d": 0.14
+          },
+          {
+            "t": "era",
+            "i": 89.475,
+            "d": 0.12
+          },
+          {
+            "t": "meramente",
+            "i": 89.655,
+            "d": 0.54
+          },
+          {
+            "t": "exortar",
+            "i": 90.235,
+            "d": 0.64
+          },
+          {
+            "t": "um",
+            "i": 90.935,
+            "d": 0.061
+          },
+          {
+            "t": "jovem",
+            "i": 91.096,
+            "d": 0.32
+          },
+          {
+            "t": "obreiro,",
+            "i": 91.476,
+            "d": 0.42
+          },
+          {
+            "t": "mas",
+            "i": 92.256,
+            "d": 0.24
+          },
+          {
+            "t": "fornecer",
+            "i": 92.716,
+            "d": 0.56
+          },
+          {
+            "t": "um",
+            "i": 93.316,
+            "d": 0.06
+          },
+          {
+            "t": "código",
+            "i": 93.516,
+            "d": 0.361
+          },
+          {
+            "t": "apostólico",
+            "i": 93.937,
+            "d": 0.68
+          },
+          {
+            "t": "permanente",
+            "i": 94.697,
+            "d": 0.7
+          },
+          {
+            "t": "sobre",
+            "i": 95.497,
+            "d": 0.22
+          },
+          {
+            "t": "a",
+            "i": 95.757,
+            "d": 0.02
+          },
+          {
+            "t": "ordem,",
+            "i": 95.937,
+            "d": 0.32
+          },
+          {
+            "t": "o",
+            "i": 96.558,
+            "d": 0.02
+          },
+          {
+            "t": "governo",
+            "i": 96.618,
+            "d": 0.54
+          },
+          {
+            "t": "e",
+            "i": 97.518,
+            "d": 0.02
+          },
+          {
+            "t": "a",
+            "i": 97.598,
+            "d": 0.02
+          },
+          {
+            "t": "conduta",
+            "i": 97.678,
+            "d": 0.5
+          },
+          {
+            "t": "que",
+            "i": 98.238,
+            "d": 0.08
+          },
+          {
+            "t": "devem",
+            "i": 98.358,
+            "d": 0.22
+          },
+          {
+            "t": "reger",
+            "i": 98.618,
+            "d": 0.3
+          },
+          {
+            "t": "a",
+            "i": 98.958,
+            "d": 0.02
+          },
+          {
+            "t": "Igreja",
+            "i": 99.038,
+            "d": 0.421
+          },
+          {
+            "t": "do",
+            "i": 99.499,
+            "d": 0.06
+          },
+          {
+            "t": "Deus",
+            "i": 99.659,
+            "d": 0.24
+          },
+          {
+            "t": "vivo",
+            "i": 99.979,
+            "d": 0.28
+          },
+          {
+            "t": "—",
+            "i": 100.259,
+            "d": 0.0
+          },
+          {
+            "t": "coluna",
+            "i": 100.779,
+            "d": 0.6
+          },
+          {
+            "t": "e",
+            "i": 101.659,
+            "d": 0.02
+          },
+          {
+            "t": "baluarte",
+            "i": 101.839,
+            "d": 0.581
+          },
+          {
+            "t": "da",
+            "i": 102.46,
+            "d": 0.06
+          },
+          {
+            "t": "verdade.",
+            "i": 102.58,
+            "d": 0.42
+          }
+        ]
+      },
+      {
+        "i": 3,
+        "id": "estrutura",
+        "subtitulo": "Ordem Litúrgica, Liderança e Deveres Pastorais",
+        "texto": "Ordem Litúrgica, Liderança e Deveres Pastorais. O livro articula-se com sabedoria em três movimentos práticos e teológicos. O primeiro movimento, nos capítulos 1 e 2, confronta com rigor os falsos mestres, reafirma a função legítima da Lei moral à luz do glorioso Evangelho da graça — que redimiu Paulo, o principal dos pecadores —, e estabelece a prioridade da oração universal por governantes e cidadãos, delineando a postura modesta e reverente no culto comunitário. O segundo movimento, nos capítulos 3 e 4, fixa os requisitos espirituais e o ilibado caráter moral para os cargos de presbíteros e diáconos, alertando para a apostasia dos últimos tempos e ensinando Timóteo a exercitar-se na verdadeira piedade e na leitura pública das Escrituras. O terceiro movimento, nos capítulos 5 e 6, traz diretrizes sensíveis para a assistência pastoral às viúvas, a honra devida aos presbíteros que labutam na pregação, as advertências contra a ganância e a cilada do amor ao dinheiro, encerrando com o solene mandato de combater o bom combate da fé e guardar o sagrado depósito do Evangelho.",
+        "inicio": 103.84,
+        "dur": 74.4,
+        "palavras": [
+          {
+            "t": "Ordem",
+            "i": 104.22,
+            "d": 0.32
+          },
+          {
+            "t": "Litúrgica,",
+            "i": 104.6,
+            "d": 0.66
+          },
+          {
+            "t": "Liderança",
+            "i": 105.66,
+            "d": 0.621
+          },
+          {
+            "t": "e",
+            "i": 106.681,
+            "d": 0.02
+          },
+          {
+            "t": "Deveres",
+            "i": 106.781,
+            "d": 0.54
+          },
+          {
+            "t": "Pastorais.",
+            "i": 107.401,
+            "d": 0.54
+          },
+          {
+            "t": "O",
+            "i": 108.941,
+            "d": 0.02
+          },
+          {
+            "t": "livro",
+            "i": 109.041,
+            "d": 0.3
+          },
+          {
+            "t": "articula-se",
+            "i": 109.401,
+            "d": 0.701
+          },
+          {
+            "t": "com",
+            "i": 110.202,
+            "d": 0.12
+          },
+          {
+            "t": "sabedoria",
+            "i": 110.402,
+            "d": 0.64
+          },
+          {
+            "t": "em",
+            "i": 111.102,
+            "d": 0.06
+          },
+          {
+            "t": "três",
+            "i": 111.302,
+            "d": 0.22
+          },
+          {
+            "t": "movimentos",
+            "i": 111.582,
+            "d": 0.48
+          },
+          {
+            "t": "práticos",
+            "i": 112.162,
+            "d": 0.58
+          },
+          {
+            "t": "e",
+            "i": 112.802,
+            "d": 0.02
+          },
+          {
+            "t": "teológicos.",
+            "i": 112.882,
+            "d": 0.601
+          },
+          {
+            "t": "O",
+            "i": 114.363,
+            "d": 0.02
+          },
+          {
+            "t": "primeiro",
+            "i": 114.403,
+            "d": 0.32
+          },
+          {
+            "t": "movimento,",
+            "i": 114.763,
+            "d": 0.46
+          },
+          {
+            "t": "nos",
+            "i": 115.403,
+            "d": 0.12
+          },
+          {
+            "t": "capítulos",
+            "i": 115.563,
+            "d": 0.56
+          },
+          {
+            "t": "1",
+            "i": 116.203,
+            "d": 0.06
+          },
+          {
+            "t": "e",
+            "i": 116.283,
+            "d": 0.02
+          },
+          {
+            "t": "2,",
+            "i": 116.363,
+            "d": 0.24
+          },
+          {
+            "t": "confronta",
+            "i": 117.004,
+            "d": 0.52
+          },
+          {
+            "t": "com",
+            "i": 117.604,
+            "d": 0.12
+          },
+          {
+            "t": "rigor",
+            "i": 117.804,
+            "d": 0.46
+          },
+          {
+            "t": "os",
+            "i": 118.284,
+            "d": 0.1
+          },
+          {
+            "t": "falsos",
+            "i": 118.444,
+            "d": 0.34
+          },
+          {
+            "t": "mestres,",
+            "i": 118.844,
+            "d": 0.42
+          },
+          {
+            "t": "reafirma",
+            "i": 119.644,
+            "d": 0.62
+          },
+          {
+            "t": "a",
+            "i": 120.344,
+            "d": 0.02
+          },
+          {
+            "t": "função",
+            "i": 120.444,
+            "d": 0.341
+          },
+          {
+            "t": "legítima",
+            "i": 120.845,
+            "d": 0.58
+          },
+          {
+            "t": "da",
+            "i": 121.465,
+            "d": 0.08
+          },
+          {
+            "t": "Lei",
+            "i": 121.605,
+            "d": 0.1
+          },
+          {
+            "t": "moral",
+            "i": 121.765,
+            "d": 0.32
+          },
+          {
+            "t": "à",
+            "i": 122.265,
+            "d": 0.02
+          },
+          {
+            "t": "luz",
+            "i": 122.425,
+            "d": 0.2
+          },
+          {
+            "t": "do",
+            "i": 122.645,
+            "d": 0.06
+          },
+          {
+            "t": "glorioso",
+            "i": 122.745,
+            "d": 0.54
+          },
+          {
+            "t": "Evangelho",
+            "i": 123.305,
+            "d": 0.48
+          },
+          {
+            "t": "da",
+            "i": 123.805,
+            "d": 0.06
+          },
+          {
+            "t": "graça",
+            "i": 123.925,
+            "d": 0.36
+          },
+          {
+            "t": "—",
+            "i": 124.285,
+            "d": 0.0
+          },
+          {
+            "t": "que",
+            "i": 124.646,
+            "d": 0.08
+          },
+          {
+            "t": "redimiu",
+            "i": 124.826,
+            "d": 0.38
+          },
+          {
+            "t": "Paulo,",
+            "i": 125.266,
+            "d": 0.32
+          },
+          {
+            "t": "o",
+            "i": 125.766,
+            "d": 0.02
+          },
+          {
+            "t": "principal",
+            "i": 125.926,
+            "d": 0.48
+          },
+          {
+            "t": "dos",
+            "i": 126.426,
+            "d": 0.1
+          },
+          {
+            "t": "pecadores",
+            "i": 126.566,
+            "d": 0.5
+          },
+          {
+            "t": "—,",
+            "i": 127.066,
+            "d": 0.0
+          },
+          {
+            "t": "e",
+            "i": 127.506,
+            "d": 0.02
+          },
+          {
+            "t": "estabelece",
+            "i": 127.586,
+            "d": 0.661
+          },
+          {
+            "t": "a",
+            "i": 128.307,
+            "d": 0.02
+          },
+          {
+            "t": "prioridade",
+            "i": 128.367,
+            "d": 0.64
+          },
+          {
+            "t": "da",
+            "i": 129.067,
+            "d": 0.06
+          },
+          {
+            "t": "oração",
+            "i": 129.207,
+            "d": 0.44
+          },
+          {
+            "t": "universal",
+            "i": 129.687,
+            "d": 0.6
+          },
+          {
+            "t": "por",
+            "i": 130.367,
+            "d": 0.12
+          },
+          {
+            "t": "governantes",
+            "i": 130.567,
+            "d": 0.7
+          },
+          {
+            "t": "e",
+            "i": 131.307,
+            "d": 0.02
+          },
+          {
+            "t": "cidadãos,",
+            "i": 131.387,
+            "d": 0.481
+          },
+          {
+            "t": "delineando",
+            "i": 132.348,
+            "d": 0.64
+          },
+          {
+            "t": "a",
+            "i": 133.048,
+            "d": 0.02
+          },
+          {
+            "t": "postura",
+            "i": 133.188,
+            "d": 0.4
+          },
+          {
+            "t": "modesta",
+            "i": 133.648,
+            "d": 0.56
+          },
+          {
+            "t": "e",
+            "i": 134.288,
+            "d": 0.02
+          },
+          {
+            "t": "reverente",
+            "i": 134.388,
+            "d": 0.58
+          },
+          {
+            "t": "no",
+            "i": 135.008,
+            "d": 0.08
+          },
+          {
+            "t": "culto",
+            "i": 135.208,
+            "d": 0.261
+          },
+          {
+            "t": "comunitário.",
+            "i": 135.509,
+            "d": 0.58
+          },
+          {
+            "t": "O",
+            "i": 136.909,
+            "d": 0.02
+          },
+          {
+            "t": "segundo",
+            "i": 136.989,
+            "d": 0.32
+          },
+          {
+            "t": "movimento,",
+            "i": 137.349,
+            "d": 0.46
+          },
+          {
+            "t": "nos",
+            "i": 137.969,
+            "d": 0.12
+          },
+          {
+            "t": "capítulos",
+            "i": 138.129,
+            "d": 0.52
+          },
+          {
+            "t": "3",
+            "i": 138.769,
+            "d": 0.26
+          },
+          {
+            "t": "e",
+            "i": 139.089,
+            "d": 0.02
+          },
+          {
+            "t": "4,",
+            "i": 139.169,
+            "d": 0.301
+          },
+          {
+            "t": "fixa",
+            "i": 139.95,
+            "d": 0.3
+          },
+          {
+            "t": "os",
+            "i": 140.31,
+            "d": 0.06
+          },
+          {
+            "t": "requisitos",
+            "i": 140.41,
+            "d": 0.54
+          },
+          {
+            "t": "espirituais",
+            "i": 141.01,
+            "d": 0.74
+          },
+          {
+            "t": "e",
+            "i": 142.07,
+            "d": 0.02
+          },
+          {
+            "t": "o",
+            "i": 142.15,
+            "d": 0.02
+          },
+          {
+            "t": "ilibado",
+            "i": 142.21,
+            "d": 0.52
+          },
+          {
+            "t": "caráter",
+            "i": 142.81,
+            "d": 0.421
+          },
+          {
+            "t": "moral",
+            "i": 143.291,
+            "d": 0.34
+          },
+          {
+            "t": "para",
+            "i": 143.691,
+            "d": 0.16
+          },
+          {
+            "t": "os",
+            "i": 143.871,
+            "d": 0.08
+          },
+          {
+            "t": "cargos",
+            "i": 144.031,
+            "d": 0.34
+          },
+          {
+            "t": "de",
+            "i": 144.391,
+            "d": 0.08
+          },
+          {
+            "t": "presbíteros",
+            "i": 144.511,
+            "d": 0.68
+          },
+          {
+            "t": "e",
+            "i": 145.291,
+            "d": 0.02
+          },
+          {
+            "t": "diáconos,",
+            "i": 145.391,
+            "d": 0.5
+          },
+          {
+            "t": "alertando",
+            "i": 146.311,
+            "d": 0.561
+          },
+          {
+            "t": "para",
+            "i": 146.932,
+            "d": 0.16
+          },
+          {
+            "t": "a",
+            "i": 147.112,
+            "d": 0.02
+          },
+          {
+            "t": "apostasia",
+            "i": 147.152,
+            "d": 0.66
+          },
+          {
+            "t": "dos",
+            "i": 147.852,
+            "d": 0.14
+          },
+          {
+            "t": "últimos",
+            "i": 148.032,
+            "d": 0.28
+          },
+          {
+            "t": "tempos",
+            "i": 148.352,
+            "d": 0.32
+          },
+          {
+            "t": "e",
+            "i": 149.012,
+            "d": 0.02
+          },
+          {
+            "t": "ensinando",
+            "i": 149.092,
+            "d": 0.6
+          },
+          {
+            "t": "Timóteo",
+            "i": 149.752,
+            "d": 0.48
+          },
+          {
+            "t": "a",
+            "i": 150.393,
+            "d": 0.02
+          },
+          {
+            "t": "exercitar-se",
+            "i": 150.493,
+            "d": 0.84
+          },
+          {
+            "t": "na",
+            "i": 151.373,
+            "d": 0.08
+          },
+          {
+            "t": "verdadeira",
+            "i": 151.493,
+            "d": 0.6
+          },
+          {
+            "t": "piedade",
+            "i": 152.173,
+            "d": 0.56
+          },
+          {
+            "t": "e",
+            "i": 153.033,
+            "d": 0.02
+          },
+          {
+            "t": "na",
+            "i": 153.113,
+            "d": 0.08
+          },
+          {
+            "t": "leitura",
+            "i": 153.233,
+            "d": 0.36
+          },
+          {
+            "t": "pública",
+            "i": 153.713,
+            "d": 0.401
+          },
+          {
+            "t": "das",
+            "i": 154.174,
+            "d": 0.12
+          },
+          {
+            "t": "Escrituras.",
+            "i": 154.354,
+            "d": 0.58
+          },
+          {
+            "t": "O",
+            "i": 155.814,
+            "d": 0.02
+          },
+          {
+            "t": "terceiro",
+            "i": 155.874,
+            "d": 0.44
+          },
+          {
+            "t": "movimento,",
+            "i": 156.354,
+            "d": 0.48
+          },
+          {
+            "t": "nos",
+            "i": 156.974,
+            "d": 0.12
+          },
+          {
+            "t": "capítulos",
+            "i": 157.134,
+            "d": 0.46
+          },
+          {
+            "t": "5",
+            "i": 157.674,
+            "d": 0.241
+          },
+          {
+            "t": "e",
+            "i": 157.935,
+            "d": 0.02
+          },
+          {
+            "t": "6,",
+            "i": 158.035,
+            "d": 0.22
+          },
+          {
+            "t": "traz",
+            "i": 158.715,
+            "d": 0.22
+          },
+          {
+            "t": "diretrizes",
+            "i": 158.995,
+            "d": 0.58
+          },
+          {
+            "t": "sensíveis",
+            "i": 159.635,
+            "d": 0.72
+          },
+          {
+            "t": "para",
+            "i": 160.415,
+            "d": 0.16
+          },
+          {
+            "t": "a",
+            "i": 160.595,
+            "d": 0.02
+          },
+          {
+            "t": "assistência",
+            "i": 160.655,
+            "d": 0.54
+          },
+          {
+            "t": "pastoral",
+            "i": 161.255,
+            "d": 0.461
+          },
+          {
+            "t": "às",
+            "i": 161.756,
+            "d": 0.08
+          },
+          {
+            "t": "viúvas,",
+            "i": 161.876,
+            "d": 0.44
+          },
+          {
+            "t": "a",
+            "i": 162.756,
+            "d": 0.02
+          },
+          {
+            "t": "honra",
+            "i": 162.876,
+            "d": 0.36
+          },
+          {
+            "t": "devida",
+            "i": 163.316,
+            "d": 0.4
+          },
+          {
+            "t": "aos",
+            "i": 163.756,
+            "d": 0.12
+          },
+          {
+            "t": "presbíteros",
+            "i": 163.916,
+            "d": 0.68
+          },
+          {
+            "t": "que",
+            "i": 164.636,
+            "d": 0.1
+          },
+          {
+            "t": "labutam",
+            "i": 164.776,
+            "d": 0.481
+          },
+          {
+            "t": "na",
+            "i": 165.297,
+            "d": 0.06
+          },
+          {
+            "t": "pregação,",
+            "i": 165.417,
+            "d": 0.46
+          },
+          {
+            "t": "as",
+            "i": 166.457,
+            "d": 0.1
+          },
+          {
+            "t": "advertências",
+            "i": 166.597,
+            "d": 0.7
+          },
+          {
+            "t": "contra",
+            "i": 167.377,
+            "d": 0.28
+          },
+          {
+            "t": "a",
+            "i": 167.697,
+            "d": 0.02
+          },
+          {
+            "t": "ganância",
+            "i": 167.757,
+            "d": 0.56
+          },
+          {
+            "t": "e",
+            "i": 168.477,
+            "d": 0.02
+          },
+          {
+            "t": "a",
+            "i": 168.557,
+            "d": 0.02
+          },
+          {
+            "t": "cilada",
+            "i": 168.677,
+            "d": 0.421
+          },
+          {
+            "t": "do",
+            "i": 169.138,
+            "d": 0.06
+          },
+          {
+            "t": "amor",
+            "i": 169.258,
+            "d": 0.24
+          },
+          {
+            "t": "ao",
+            "i": 169.538,
+            "d": 0.06
+          },
+          {
+            "t": "dinheiro,",
+            "i": 169.638,
+            "d": 0.38
+          },
+          {
+            "t": "encerrando",
+            "i": 170.478,
+            "d": 0.64
+          },
+          {
+            "t": "com",
+            "i": 171.218,
+            "d": 0.16
+          },
+          {
+            "t": "o",
+            "i": 171.378,
+            "d": 0.02
+          },
+          {
+            "t": "solene",
+            "i": 171.518,
+            "d": 0.48
+          },
+          {
+            "t": "mandato",
+            "i": 172.038,
+            "d": 0.5
+          },
+          {
+            "t": "de",
+            "i": 172.819,
+            "d": 0.08
+          },
+          {
+            "t": "combater",
+            "i": 172.979,
+            "d": 0.6
+          },
+          {
+            "t": "o",
+            "i": 173.619,
+            "d": 0.02
+          },
+          {
+            "t": "bom",
+            "i": 173.779,
+            "d": 0.16
+          },
+          {
+            "t": "combate",
+            "i": 174.019,
+            "d": 0.5
+          },
+          {
+            "t": "da",
+            "i": 174.539,
+            "d": 0.08
+          },
+          {
+            "t": "fé",
+            "i": 174.699,
+            "d": 0.1
+          },
+          {
+            "t": "e",
+            "i": 175.259,
+            "d": 0.02
+          },
+          {
+            "t": "guardar",
+            "i": 175.359,
+            "d": 0.44
+          },
+          {
+            "t": "o",
+            "i": 175.999,
+            "d": 0.02
+          },
+          {
+            "t": "sagrado",
+            "i": 176.139,
+            "d": 0.501
+          },
+          {
+            "t": "depósito",
+            "i": 176.7,
+            "d": 0.6
+          },
+          {
+            "t": "do",
+            "i": 177.34,
+            "d": 0.06
+          },
+          {
+            "t": "Evangelho.",
+            "i": 177.44,
+            "d": 0.5
+          }
+        ]
+      },
+      {
+        "i": 4,
+        "id": "mensagem",
+        "subtitulo": "Mensagem Central",
+        "texto": "Mensagem Central. Primeira a Timóteo adverte que a pureza doutrinária é inseparável da integridade de vida, exortando os líderes de todas as gerações a pastorearem o rebanho com amor puro, boa consciência e fé sem fingimento.",
+        "inicio": 178.84,
+        "dur": 17.84,
+        "palavras": [
+          {
+            "t": "Mensagem",
+            "i": 179.16,
+            "d": 0.721
+          },
+          {
+            "t": "Central.",
+            "i": 179.961,
+            "d": 0.401
+          },
+          {
+            "t": "Primeira",
+            "i": 181.343,
+            "d": 0.42
+          },
+          {
+            "t": "a",
+            "i": 181.803,
+            "d": 0.02
+          },
+          {
+            "t": "Timóteo",
+            "i": 181.883,
+            "d": 0.561
+          },
+          {
+            "t": "adverte",
+            "i": 182.764,
+            "d": 0.521
+          },
+          {
+            "t": "que",
+            "i": 183.345,
+            "d": 0.1
+          },
+          {
+            "t": "a",
+            "i": 183.605,
+            "d": 0.02
+          },
+          {
+            "t": "pureza",
+            "i": 183.705,
+            "d": 0.441
+          },
+          {
+            "t": "doutrinária",
+            "i": 184.226,
+            "d": 0.701
+          },
+          {
+            "t": "é",
+            "i": 185.287,
+            "d": 0.02
+          },
+          {
+            "t": "inseparável",
+            "i": 185.307,
+            "d": 0.901
+          },
+          {
+            "t": "da",
+            "i": 186.228,
+            "d": 0.08
+          },
+          {
+            "t": "integridade",
+            "i": 186.348,
+            "d": 0.681
+          },
+          {
+            "t": "de",
+            "i": 187.069,
+            "d": 0.08
+          },
+          {
+            "t": "vida,",
+            "i": 187.209,
+            "d": 0.241
+          },
+          {
+            "t": "exortando",
+            "i": 188.03,
+            "d": 0.481
+          },
+          {
+            "t": "os",
+            "i": 188.551,
+            "d": 0.08
+          },
+          {
+            "t": "líderes",
+            "i": 188.751,
+            "d": 0.381
+          },
+          {
+            "t": "de",
+            "i": 189.172,
+            "d": 0.1
+          },
+          {
+            "t": "todas",
+            "i": 189.452,
+            "d": 0.36
+          },
+          {
+            "t": "as",
+            "i": 189.852,
+            "d": 0.08
+          },
+          {
+            "t": "gerações",
+            "i": 189.972,
+            "d": 0.541
+          },
+          {
+            "t": "a",
+            "i": 190.833,
+            "d": 0.02
+          },
+          {
+            "t": "pastorearem",
+            "i": 190.934,
+            "d": 0.7
+          },
+          {
+            "t": "o",
+            "i": 191.674,
+            "d": 0.02
+          },
+          {
+            "t": "rebanho",
+            "i": 191.754,
+            "d": 0.401
+          },
+          {
+            "t": "com",
+            "i": 192.235,
+            "d": 0.12
+          },
+          {
+            "t": "amor",
+            "i": 192.415,
+            "d": 0.24
+          },
+          {
+            "t": "puro,",
+            "i": 192.756,
+            "d": 0.32
+          },
+          {
+            "t": "boa",
+            "i": 193.536,
+            "d": 0.201
+          },
+          {
+            "t": "consciência",
+            "i": 193.797,
+            "d": 0.62
+          },
+          {
+            "t": "e",
+            "i": 194.818,
+            "d": 0.02
+          },
+          {
+            "t": "fé",
+            "i": 194.978,
+            "d": 0.14
+          },
+          {
+            "t": "sem",
+            "i": 195.559,
+            "d": 0.16
+          },
+          {
+            "t": "fingimento.",
+            "i": 195.799,
+            "d": 0.621
+          }
+        ]
+      }
+    ]
+  }
 }

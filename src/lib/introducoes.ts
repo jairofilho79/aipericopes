@@ -8,6 +8,15 @@ export type SecaoIntroducao = {
   texto: string
 }
 
+export type AudioManifestoIntroducao = {
+  arquivo: string
+  duracao_segundos: number
+  duracao_minutos: number
+  voz: string
+  modelo: string
+  unidades: UnidadeManifestoIntroducao[]
+}
+
 export type IntroducaoLivroData = {
   livro: string
   slug: string
@@ -17,6 +26,7 @@ export type IntroducaoLivroData = {
   titulo_introducao: string
   secoes: SecaoIntroducao[]
   texto_completo?: string
+  audio?: AudioManifestoIntroducao
 }
 
 export type PalavraManifestoIntroducao = {
@@ -28,7 +38,9 @@ export type PalavraManifestoIntroducao = {
 
 export type UnidadeManifestoIntroducao = {
   i: number
-  secao: string
+  /** Id da seção (o manifesto gerado grava `id`; `secao` é o nome legado). */
+  id?: string
+  secao?: string
   texto: string
   inicio: number
   dur: number

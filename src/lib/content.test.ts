@@ -1,5 +1,17 @@
 import { describe, expect, it, vi } from 'vitest'
-import { anteriorNoTestamento, loadIndex, posicaoNoLivro, progressoPorLivro, proximaNoTestamento, aceitaFiltro, contagemPorLivro, filtroDeOrdens, statusPorOrdem, mesmosStatus } from './content'
+import {
+  anteriorNoTestamento,
+  loadIndex,
+  posicaoNoLivro,
+  progressoPorLivro,
+  proximaNoTestamento,
+  proximoPassoDeLeitura,
+  aceitaFiltro,
+  contagemPorLivro,
+  filtroDeOrdens,
+  statusPorOrdem,
+  mesmosStatus,
+} from './content'
 import type { Pericope, PericopeIndex, Progresso } from './types'
 
 function respostaJson(body: unknown): Response {
@@ -278,5 +290,35 @@ describe('posicaoNoLivro', () => {
     const foraDeOrdem = [pl(1000, 'Gênesis'), pl(3000, 'Gênesis'), pl(1001, 'Gênesis')]
     expect(posicaoNoLivro(foraDeOrdem, 'Gênesis', 3000)).toEqual({ n: 2, m: 3 })
     expect(posicaoNoLivro(foraDeOrdem, 'Gênesis', 1001)).toEqual({ n: 3, m: 3 })
+  })
+})
+
+describe('proximoPassoDeLeitura', () => {
+  const LISTA: PericopeIndex[] = [
+    { ordem: 1, livro: 'Gênesis', abbrev: 'Gn', titulo_pericope_pt: 'P1' } as unknown as PericopeIndex,
+    { ordem: 2, livro: 'Gênesis', abbrev: 'Gn', titulo_pericope_pt: 'P2' } as unknown as PericopeIndex,
+    { ordem: 3, livro: 'Êxodo', abbrev: 'Ex', titulo_pericope_pt: 'P3' } as unknown as PericopeIndex,
+    { ordem: 4, livro: 'Apocalipse', abbrev: 'Ap', titulo_pericope_pt: 'P4' } as unknown as PericopeIndex,
+  ]
+
+  it('no meio do livro, avança normalmente para a próxima perícope', () => {
+    expect(proximoPassoDeLeitura(LISTA, 1)).toEqual({ tipo: 'pericope', ordem: 2 })
+  })
+
+  it('na última perícope do livro, aponta para a introdução do próximo livro', () => {
+    expect(proximoPassoDeLeitura(LISTA, 2)).toEqual({
+      tipo: 'introducao',
+      livro: 'Êxodo',
+      slug: 'exodo',
+      primeiraOrdem: 3,
+    })
+  })
+
+  it('na última perícope do último livro da Bíblia, devolve null', () => {
+    expect(proximoPassoDeLeitura(LISTA, 4)).toBeNull()
+  })
+
+  it('ordem inexistente devolve null', () => {
+    expect(proximoPassoDeLeitura(LISTA, 999)).toBeNull()
   })
 })

@@ -26,5 +26,2379 @@
       "subtitulo": "Mensagem Central",
       "texto": "O Livro de Rute proclama a maravilhosa verdade de que Deus governa cada detalhe das circunstâncias diárias para cumprir seus propósitos eternos de graça. Ao enxertar uma mulher gentílica na linhagem sagrada do rei de Israel, a história prefigura Cristo Jesus — o nosso perfeito e supremo Redentor —, que nos acolheu quando éramos estrangeiros e nos resgatou da indigência espiritual para nos tornar participantes da aliança eterna do Pai."
     }
-  ]
+  ],
+  "audio": {
+    "arquivo": "rute.m4a",
+    "duracao_segundos": 196.32,
+    "duracao_minutos": 4,
+    "voz": "Algenib",
+    "modelo": "gemini-3.8-flash-tts",
+    "unidades": [
+      {
+        "i": 0,
+        "id": "cabecalho",
+        "subtitulo": "O Livro de Rute",
+        "texto": "O Livro de Rute. Introdução ao Livro de Rute.",
+        "inicio": 0,
+        "dur": 3.92,
+        "palavras": [
+          {
+            "t": "O",
+            "i": 0.302,
+            "d": 0.02
+          },
+          {
+            "t": "Livro",
+            "i": 0.422,
+            "d": 0.302
+          },
+          {
+            "t": "de",
+            "i": 0.804,
+            "d": 0.081
+          },
+          {
+            "t": "Rute.",
+            "i": 0.965,
+            "d": 0.342
+          },
+          {
+            "t": "Introdução",
+            "i": 1.829,
+            "d": 0.603
+          },
+          {
+            "t": "ao",
+            "i": 2.734,
+            "d": 0.1
+          },
+          {
+            "t": "Livro",
+            "i": 2.875,
+            "d": 0.261
+          },
+          {
+            "t": "de",
+            "i": 3.176,
+            "d": 0.081
+          },
+          {
+            "t": "Rute.",
+            "i": 3.297,
+            "d": 0.261
+          }
+        ]
+      },
+      {
+        "i": 1,
+        "id": "etimologia",
+        "subtitulo": "O Nome do Livro e seu Significado",
+        "texto": "O Nome do Livro e seu Significado. O livro recebe o nome de sua notável protagonista feminina, Rut, na tradição hebraica — uma palavra que evoca as raízes semíticas de amizade, companheirismo e consolação. Mantido em sua forma original grega e latina pela Septuaginta e pela Vulgata, o título celebra a comovente história de uma jovem estrangeira de Moabe. Em contraste vívido com a dureza de coração e a infidelidade que caracterizaram aquela época, o nome de Rute brilha como um estandarte de amor leal, altruísmo e devoção filial.",
+        "inicio": 4.52,
+        "dur": 38.68,
+        "palavras": [
+          {
+            "t": "O",
+            "i": 4.86,
+            "d": 0.02
+          },
+          {
+            "t": "Nome",
+            "i": 4.98,
+            "d": 0.22
+          },
+          {
+            "t": "do",
+            "i": 5.24,
+            "d": 0.06
+          },
+          {
+            "t": "Livro",
+            "i": 5.38,
+            "d": 0.301
+          },
+          {
+            "t": "e",
+            "i": 5.881,
+            "d": 0.02
+          },
+          {
+            "t": "seu",
+            "i": 6.001,
+            "d": 0.14
+          },
+          {
+            "t": "Significado.",
+            "i": 6.181,
+            "d": 0.68
+          },
+          {
+            "t": "O",
+            "i": 7.662,
+            "d": 0.02
+          },
+          {
+            "t": "livro",
+            "i": 7.762,
+            "d": 0.3
+          },
+          {
+            "t": "recebe",
+            "i": 8.142,
+            "d": 0.34
+          },
+          {
+            "t": "o",
+            "i": 8.522,
+            "d": 0.02
+          },
+          {
+            "t": "nome",
+            "i": 8.602,
+            "d": 0.26
+          },
+          {
+            "t": "de",
+            "i": 8.902,
+            "d": 0.08
+          },
+          {
+            "t": "sua",
+            "i": 9.042,
+            "d": 0.14
+          },
+          {
+            "t": "notável",
+            "i": 9.242,
+            "d": 0.481
+          },
+          {
+            "t": "protagonista",
+            "i": 9.763,
+            "d": 0.6
+          },
+          {
+            "t": "feminina,",
+            "i": 10.403,
+            "d": 0.44
+          },
+          {
+            "t": "Rut,",
+            "i": 11.384,
+            "d": 0.22
+          },
+          {
+            "t": "na",
+            "i": 12.104,
+            "d": 0.08
+          },
+          {
+            "t": "tradição",
+            "i": 12.244,
+            "d": 0.42
+          },
+          {
+            "t": "hebraica",
+            "i": 12.684,
+            "d": 0.42
+          },
+          {
+            "t": "—",
+            "i": 13.104,
+            "d": 0.0
+          },
+          {
+            "t": "uma",
+            "i": 13.825,
+            "d": 0.1
+          },
+          {
+            "t": "palavra",
+            "i": 13.985,
+            "d": 0.38
+          },
+          {
+            "t": "que",
+            "i": 14.425,
+            "d": 0.08
+          },
+          {
+            "t": "evoca",
+            "i": 14.565,
+            "d": 0.42
+          },
+          {
+            "t": "as",
+            "i": 15.045,
+            "d": 0.08
+          },
+          {
+            "t": "raízes",
+            "i": 15.206,
+            "d": 0.38
+          },
+          {
+            "t": "semíticas",
+            "i": 15.626,
+            "d": 0.62
+          },
+          {
+            "t": "de",
+            "i": 16.406,
+            "d": 0.14
+          },
+          {
+            "t": "amizade,",
+            "i": 16.746,
+            "d": 0.681
+          },
+          {
+            "t": "companheirismo",
+            "i": 17.667,
+            "d": 0.78
+          },
+          {
+            "t": "e",
+            "i": 18.727,
+            "d": 0.02
+          },
+          {
+            "t": "consolação.",
+            "i": 18.807,
+            "d": 0.661
+          },
+          {
+            "t": "Mantido",
+            "i": 20.228,
+            "d": 0.48
+          },
+          {
+            "t": "em",
+            "i": 20.768,
+            "d": 0.04
+          },
+          {
+            "t": "sua",
+            "i": 20.888,
+            "d": 0.141
+          },
+          {
+            "t": "forma",
+            "i": 21.129,
+            "d": 0.28
+          },
+          {
+            "t": "original",
+            "i": 21.469,
+            "d": 0.5
+          },
+          {
+            "t": "grega",
+            "i": 22.069,
+            "d": 0.34
+          },
+          {
+            "t": "e",
+            "i": 22.489,
+            "d": 0.02
+          },
+          {
+            "t": "latina",
+            "i": 22.569,
+            "d": 0.441
+          },
+          {
+            "t": "pela",
+            "i": 23.15,
+            "d": 0.2
+          },
+          {
+            "t": "Septuaginta",
+            "i": 23.45,
+            "d": 0.76
+          },
+          {
+            "t": "e",
+            "i": 24.31,
+            "d": 0.02
+          },
+          {
+            "t": "pela",
+            "i": 24.41,
+            "d": 0.18
+          },
+          {
+            "t": "Vulgata,",
+            "i": 24.63,
+            "d": 0.461
+          },
+          {
+            "t": "o",
+            "i": 25.591,
+            "d": 0.02
+          },
+          {
+            "t": "título",
+            "i": 25.711,
+            "d": 0.38
+          },
+          {
+            "t": "celebra",
+            "i": 26.211,
+            "d": 0.44
+          },
+          {
+            "t": "a",
+            "i": 26.691,
+            "d": 0.02
+          },
+          {
+            "t": "comovente",
+            "i": 26.792,
+            "d": 0.62
+          },
+          {
+            "t": "história",
+            "i": 27.432,
+            "d": 0.46
+          },
+          {
+            "t": "de",
+            "i": 27.992,
+            "d": 0.08
+          },
+          {
+            "t": "uma",
+            "i": 28.092,
+            "d": 0.14
+          },
+          {
+            "t": "jovem",
+            "i": 28.392,
+            "d": 0.341
+          },
+          {
+            "t": "estrangeira",
+            "i": 28.813,
+            "d": 0.6
+          },
+          {
+            "t": "de",
+            "i": 29.453,
+            "d": 0.08
+          },
+          {
+            "t": "Moabe.",
+            "i": 29.573,
+            "d": 0.4
+          },
+          {
+            "t": "Em",
+            "i": 30.794,
+            "d": 0.06
+          },
+          {
+            "t": "contraste",
+            "i": 30.894,
+            "d": 0.56
+          },
+          {
+            "t": "vívido",
+            "i": 31.594,
+            "d": 0.38
+          },
+          {
+            "t": "com",
+            "i": 32.074,
+            "d": 0.14
+          },
+          {
+            "t": "a",
+            "i": 32.254,
+            "d": 0.02
+          },
+          {
+            "t": "dureza",
+            "i": 32.334,
+            "d": 0.401
+          },
+          {
+            "t": "de",
+            "i": 32.775,
+            "d": 0.06
+          },
+          {
+            "t": "coração",
+            "i": 32.875,
+            "d": 0.5
+          },
+          {
+            "t": "e",
+            "i": 33.775,
+            "d": 0.02
+          },
+          {
+            "t": "a",
+            "i": 33.835,
+            "d": 0.02
+          },
+          {
+            "t": "infidelidade",
+            "i": 33.895,
+            "d": 0.801
+          },
+          {
+            "t": "que",
+            "i": 34.816,
+            "d": 0.08
+          },
+          {
+            "t": "caracterizaram",
+            "i": 34.976,
+            "d": 0.74
+          },
+          {
+            "t": "aquela",
+            "i": 35.756,
+            "d": 0.24
+          },
+          {
+            "t": "época,",
+            "i": 36.116,
+            "d": 0.28
+          },
+          {
+            "t": "o",
+            "i": 36.897,
+            "d": 0.02
+          },
+          {
+            "t": "nome",
+            "i": 36.977,
+            "d": 0.2
+          },
+          {
+            "t": "de",
+            "i": 37.217,
+            "d": 0.08
+          },
+          {
+            "t": "Rute",
+            "i": 37.377,
+            "d": 0.32
+          },
+          {
+            "t": "brilha",
+            "i": 37.977,
+            "d": 0.34
+          },
+          {
+            "t": "como",
+            "i": 38.538,
+            "d": 0.16
+          },
+          {
+            "t": "um",
+            "i": 38.738,
+            "d": 0.06
+          },
+          {
+            "t": "estandarte",
+            "i": 38.838,
+            "d": 0.78
+          },
+          {
+            "t": "de",
+            "i": 39.658,
+            "d": 0.06
+          },
+          {
+            "t": "amor",
+            "i": 39.778,
+            "d": 0.36
+          },
+          {
+            "t": "leal,",
+            "i": 40.218,
+            "d": 0.321
+          },
+          {
+            "t": "altruísmo",
+            "i": 40.879,
+            "d": 0.62
+          },
+          {
+            "t": "e",
+            "i": 41.839,
+            "d": 0.02
+          },
+          {
+            "t": "devoção",
+            "i": 41.979,
+            "d": 0.481
+          },
+          {
+            "t": "filial.",
+            "i": 42.52,
+            "d": 0.38
+          }
+        ]
+      },
+      {
+        "i": 2,
+        "id": "contexto",
+        "subtitulo": "Autoria e Propósito Teológico",
+        "texto": "Autoria e Propósito Teológico. Embora a autoria seja anônima — com a tradição judaica apontando para o profeta Samuel —, a narrativa se passa expressamente na época em que os juízes governavam, culminando na linhagem que introduz o rei Davi. Enquanto o Livro dos Juízes retrata as grandes crises bélicas e a corrupção moral da nação, Rute nos conduz ao ambiente íntimo e rural de Belém, onde homens e mulheres tementes a Deus vivem com integridade cotidiana. O propósito teológico do livro repousa sobre a manifestação do hesed — a bondade pactual e a fidelidade incondicional de Deus —, revelando como o SENHOR recompensa a fé autêntica e opera providencialmente através das leis do parente remidor, o go'el, para resgatar os desamparados da miséria.",
+        "inicio": 43.8,
+        "dur": 53.6,
+        "palavras": [
+          {
+            "t": "Autoria",
+            "i": 44.26,
+            "d": 0.62
+          },
+          {
+            "t": "e",
+            "i": 44.96,
+            "d": 0.02
+          },
+          {
+            "t": "Propósito",
+            "i": 45.06,
+            "d": 0.601
+          },
+          {
+            "t": "Teológico.",
+            "i": 45.721,
+            "d": 0.64
+          },
+          {
+            "t": "Embora",
+            "i": 47.461,
+            "d": 0.32
+          },
+          {
+            "t": "a",
+            "i": 47.822,
+            "d": 0.02
+          },
+          {
+            "t": "autoria",
+            "i": 47.862,
+            "d": 0.44
+          },
+          {
+            "t": "seja",
+            "i": 48.382,
+            "d": 0.2
+          },
+          {
+            "t": "anônima",
+            "i": 48.642,
+            "d": 0.38
+          },
+          {
+            "t": "—",
+            "i": 49.022,
+            "d": 0.0
+          },
+          {
+            "t": "com",
+            "i": 49.342,
+            "d": 0.14
+          },
+          {
+            "t": "a",
+            "i": 49.542,
+            "d": 0.02
+          },
+          {
+            "t": "tradição",
+            "i": 49.622,
+            "d": 0.42
+          },
+          {
+            "t": "judaica",
+            "i": 50.102,
+            "d": 0.461
+          },
+          {
+            "t": "apontando",
+            "i": 50.623,
+            "d": 0.56
+          },
+          {
+            "t": "para",
+            "i": 51.243,
+            "d": 0.14
+          },
+          {
+            "t": "o",
+            "i": 51.423,
+            "d": 0.02
+          },
+          {
+            "t": "profeta",
+            "i": 51.483,
+            "d": 0.4
+          },
+          {
+            "t": "Samuel",
+            "i": 51.943,
+            "d": 0.36
+          },
+          {
+            "t": "—,",
+            "i": 52.303,
+            "d": 0.0
+          },
+          {
+            "t": "a",
+            "i": 52.963,
+            "d": 0.02
+          },
+          {
+            "t": "narrativa",
+            "i": 53.023,
+            "d": 0.501
+          },
+          {
+            "t": "se",
+            "i": 53.584,
+            "d": 0.08
+          },
+          {
+            "t": "passa",
+            "i": 53.724,
+            "d": 0.34
+          },
+          {
+            "t": "expressamente",
+            "i": 54.184,
+            "d": 0.78
+          },
+          {
+            "t": "na",
+            "i": 55.024,
+            "d": 0.08
+          },
+          {
+            "t": "época",
+            "i": 55.224,
+            "d": 0.32
+          },
+          {
+            "t": "em",
+            "i": 55.604,
+            "d": 0.06
+          },
+          {
+            "t": "que",
+            "i": 55.684,
+            "d": 0.1
+          },
+          {
+            "t": "os",
+            "i": 55.824,
+            "d": 0.081
+          },
+          {
+            "t": "juízes",
+            "i": 55.965,
+            "d": 0.44
+          },
+          {
+            "t": "governavam,",
+            "i": 56.445,
+            "d": 0.58
+          },
+          {
+            "t": "culminando",
+            "i": 57.505,
+            "d": 0.58
+          },
+          {
+            "t": "na",
+            "i": 58.125,
+            "d": 0.08
+          },
+          {
+            "t": "linhagem",
+            "i": 58.305,
+            "d": 0.481
+          },
+          {
+            "t": "que",
+            "i": 58.846,
+            "d": 0.08
+          },
+          {
+            "t": "introduz",
+            "i": 59.006,
+            "d": 0.64
+          },
+          {
+            "t": "o",
+            "i": 59.706,
+            "d": 0.02
+          },
+          {
+            "t": "rei",
+            "i": 59.766,
+            "d": 0.14
+          },
+          {
+            "t": "Davi.",
+            "i": 59.946,
+            "d": 0.2
+          },
+          {
+            "t": "Enquanto",
+            "i": 61.206,
+            "d": 0.441
+          },
+          {
+            "t": "o",
+            "i": 61.687,
+            "d": 0.02
+          },
+          {
+            "t": "Livro",
+            "i": 61.747,
+            "d": 0.22
+          },
+          {
+            "t": "dos",
+            "i": 62.007,
+            "d": 0.14
+          },
+          {
+            "t": "Juízes",
+            "i": 62.187,
+            "d": 0.48
+          },
+          {
+            "t": "retrata",
+            "i": 62.767,
+            "d": 0.4
+          },
+          {
+            "t": "as",
+            "i": 63.227,
+            "d": 0.06
+          },
+          {
+            "t": "grandes",
+            "i": 63.367,
+            "d": 0.4
+          },
+          {
+            "t": "crises",
+            "i": 63.807,
+            "d": 0.381
+          },
+          {
+            "t": "bélicas",
+            "i": 64.268,
+            "d": 0.5
+          },
+          {
+            "t": "e",
+            "i": 65.068,
+            "d": 0.02
+          },
+          {
+            "t": "a",
+            "i": 65.148,
+            "d": 0.02
+          },
+          {
+            "t": "corrupção",
+            "i": 65.228,
+            "d": 0.56
+          },
+          {
+            "t": "moral",
+            "i": 65.868,
+            "d": 0.32
+          },
+          {
+            "t": "da",
+            "i": 66.228,
+            "d": 0.06
+          },
+          {
+            "t": "nação,",
+            "i": 66.348,
+            "d": 0.341
+          },
+          {
+            "t": "Rute",
+            "i": 67.289,
+            "d": 0.4
+          },
+          {
+            "t": "nos",
+            "i": 67.929,
+            "d": 0.18
+          },
+          {
+            "t": "conduz",
+            "i": 68.189,
+            "d": 0.38
+          },
+          {
+            "t": "ao",
+            "i": 68.649,
+            "d": 0.06
+          },
+          {
+            "t": "ambiente",
+            "i": 68.769,
+            "d": 0.46
+          },
+          {
+            "t": "íntimo",
+            "i": 69.43,
+            "d": 0.5
+          },
+          {
+            "t": "e",
+            "i": 69.99,
+            "d": 0.02
+          },
+          {
+            "t": "rural",
+            "i": 70.11,
+            "d": 0.32
+          },
+          {
+            "t": "de",
+            "i": 70.47,
+            "d": 0.08
+          },
+          {
+            "t": "Belém,",
+            "i": 70.57,
+            "d": 0.28
+          },
+          {
+            "t": "onde",
+            "i": 71.45,
+            "d": 0.26
+          },
+          {
+            "t": "homens",
+            "i": 71.85,
+            "d": 0.401
+          },
+          {
+            "t": "e",
+            "i": 72.291,
+            "d": 0.02
+          },
+          {
+            "t": "mulheres",
+            "i": 72.351,
+            "d": 0.4
+          },
+          {
+            "t": "tementes",
+            "i": 72.831,
+            "d": 0.52
+          },
+          {
+            "t": "a",
+            "i": 73.391,
+            "d": 0.02
+          },
+          {
+            "t": "Deus",
+            "i": 73.471,
+            "d": 0.26
+          },
+          {
+            "t": "vivem",
+            "i": 74.131,
+            "d": 0.32
+          },
+          {
+            "t": "com",
+            "i": 74.511,
+            "d": 0.141
+          },
+          {
+            "t": "integridade",
+            "i": 74.712,
+            "d": 0.72
+          },
+          {
+            "t": "cotidiana.",
+            "i": 75.452,
+            "d": 0.56
+          },
+          {
+            "t": "O",
+            "i": 77.032,
+            "d": 0.02
+          },
+          {
+            "t": "propósito",
+            "i": 77.112,
+            "d": 0.541
+          },
+          {
+            "t": "teológico",
+            "i": 77.713,
+            "d": 0.54
+          },
+          {
+            "t": "do",
+            "i": 78.273,
+            "d": 0.06
+          },
+          {
+            "t": "livro",
+            "i": 78.393,
+            "d": 0.28
+          },
+          {
+            "t": "repousa",
+            "i": 78.893,
+            "d": 0.46
+          },
+          {
+            "t": "sobre",
+            "i": 79.433,
+            "d": 0.2
+          },
+          {
+            "t": "a",
+            "i": 79.673,
+            "d": 0.02
+          },
+          {
+            "t": "manifestação",
+            "i": 79.733,
+            "d": 0.821
+          },
+          {
+            "t": "do",
+            "i": 80.614,
+            "d": 0.06
+          },
+          {
+            "t": "hesed",
+            "i": 80.834,
+            "d": 0.44
+          },
+          {
+            "t": "—",
+            "i": 81.274,
+            "d": 0.0
+          },
+          {
+            "t": "a",
+            "i": 81.834,
+            "d": 0.02
+          },
+          {
+            "t": "bondade",
+            "i": 81.894,
+            "d": 0.48
+          },
+          {
+            "t": "pactual",
+            "i": 82.434,
+            "d": 0.501
+          },
+          {
+            "t": "e",
+            "i": 83.135,
+            "d": 0.02
+          },
+          {
+            "t": "a",
+            "i": 83.215,
+            "d": 0.02
+          },
+          {
+            "t": "fidelidade",
+            "i": 83.335,
+            "d": 0.76
+          },
+          {
+            "t": "incondicional",
+            "i": 84.275,
+            "d": 0.78
+          },
+          {
+            "t": "de",
+            "i": 85.075,
+            "d": 0.08
+          },
+          {
+            "t": "Deus",
+            "i": 85.195,
+            "d": 0.241
+          },
+          {
+            "t": "—,",
+            "i": 85.436,
+            "d": 0.0
+          },
+          {
+            "t": "revelando",
+            "i": 86.036,
+            "d": 0.46
+          },
+          {
+            "t": "como",
+            "i": 86.596,
+            "d": 0.32
+          },
+          {
+            "t": "o",
+            "i": 86.976,
+            "d": 0.02
+          },
+          {
+            "t": "SENHOR",
+            "i": 87.076,
+            "d": 0.32
+          },
+          {
+            "t": "recompensa",
+            "i": 87.456,
+            "d": 0.681
+          },
+          {
+            "t": "a",
+            "i": 88.197,
+            "d": 0.02
+          },
+          {
+            "t": "fé",
+            "i": 88.297,
+            "d": 0.1
+          },
+          {
+            "t": "autêntica",
+            "i": 88.497,
+            "d": 0.66
+          },
+          {
+            "t": "e",
+            "i": 89.497,
+            "d": 0.02
+          },
+          {
+            "t": "opera",
+            "i": 89.577,
+            "d": 0.26
+          },
+          {
+            "t": "providencialmente",
+            "i": 89.917,
+            "d": 1.101
+          },
+          {
+            "t": "através",
+            "i": 91.138,
+            "d": 0.38
+          },
+          {
+            "t": "das",
+            "i": 91.558,
+            "d": 0.16
+          },
+          {
+            "t": "leis",
+            "i": 91.798,
+            "d": 0.26
+          },
+          {
+            "t": "do",
+            "i": 92.118,
+            "d": 0.08
+          },
+          {
+            "t": "parente",
+            "i": 92.278,
+            "d": 0.46
+          },
+          {
+            "t": "remidor,",
+            "i": 92.798,
+            "d": 0.4
+          },
+          {
+            "t": "o",
+            "i": 93.619,
+            "d": 0.02
+          },
+          {
+            "t": "go'el,",
+            "i": 93.759,
+            "d": 0.28
+          },
+          {
+            "t": "para",
+            "i": 94.619,
+            "d": 0.16
+          },
+          {
+            "t": "resgatar",
+            "i": 94.839,
+            "d": 0.54
+          },
+          {
+            "t": "os",
+            "i": 95.439,
+            "d": 0.08
+          },
+          {
+            "t": "desamparados",
+            "i": 95.579,
+            "d": 0.801
+          },
+          {
+            "t": "da",
+            "i": 96.54,
+            "d": 0.06
+          },
+          {
+            "t": "miséria.",
+            "i": 96.66,
+            "d": 0.38
+          }
+        ]
+      },
+      {
+        "i": 3,
+        "id": "estrutura",
+        "subtitulo": "Estrutura e Grandes Blocos Históricos",
+        "texto": "Estrutura e Grandes Blocos Históricos. A narrativa se constrói com elegante perfeição literária em quatro atos harmoniosos, correspondentes a cada um dos quatro capítulos. No primeiro ato, no capítulo 1, testemunhamos a tragédia da perda, da viuvez e da fome em Moabe, culminando na nobre declaração de Rute, que se recusa a abandonar sua sogra Noemi e faz do Deus de Israel o seu próprio Deus ao retornar a Belém. No segundo ato, no capítulo 2, a providência guia os passos de Rute para respigar nos campos de Boaz, um proprietário próspero e compassivo que a acolhe debaixo das asas protetoras do SENHOR. No terceiro ato, no capítulo 3, desenrola-se o corajoso e solene encontro noturno na eira de cevada, onde Rute reivindica o dever de resgate pactual. No quarto ato, no capítulo 4, o acordo é selado com sabedoria perante os anciãos nas portas da cidade, culminando no casamento, na redenção da herança, no nascimento do menino Obede e na grandiosa genealogia que conduz diretamente ao rei Davi.",
+        "inicio": 98,
+        "dur": 65.36,
+        "palavras": [
+          {
+            "t": "Estrutura",
+            "i": 98.28,
+            "d": 0.74
+          },
+          {
+            "t": "e",
+            "i": 99.2,
+            "d": 0.02
+          },
+          {
+            "t": "Grandes",
+            "i": 99.4,
+            "d": 0.381
+          },
+          {
+            "t": "Blocos",
+            "i": 99.861,
+            "d": 0.32
+          },
+          {
+            "t": "Históricos.",
+            "i": 100.221,
+            "d": 0.6
+          },
+          {
+            "t": "A",
+            "i": 101.321,
+            "d": 0.02
+          },
+          {
+            "t": "narrativa",
+            "i": 101.401,
+            "d": 0.62
+          },
+          {
+            "t": "se",
+            "i": 102.121,
+            "d": 0.08
+          },
+          {
+            "t": "constrói",
+            "i": 102.241,
+            "d": 0.44
+          },
+          {
+            "t": "com",
+            "i": 102.741,
+            "d": 0.14
+          },
+          {
+            "t": "elegante",
+            "i": 102.962,
+            "d": 0.56
+          },
+          {
+            "t": "perfeição",
+            "i": 103.582,
+            "d": 0.46
+          },
+          {
+            "t": "literária",
+            "i": 104.082,
+            "d": 0.54
+          },
+          {
+            "t": "em",
+            "i": 104.722,
+            "d": 0.08
+          },
+          {
+            "t": "quatro",
+            "i": 104.942,
+            "d": 0.32
+          },
+          {
+            "t": "atos",
+            "i": 105.342,
+            "d": 0.22
+          },
+          {
+            "t": "harmoniosos,",
+            "i": 105.602,
+            "d": 0.681
+          },
+          {
+            "t": "correspondentes",
+            "i": 106.603,
+            "d": 0.7
+          },
+          {
+            "t": "a",
+            "i": 107.363,
+            "d": 0.02
+          },
+          {
+            "t": "cada",
+            "i": 107.483,
+            "d": 0.26
+          },
+          {
+            "t": "um",
+            "i": 107.823,
+            "d": 0.08
+          },
+          {
+            "t": "dos",
+            "i": 107.943,
+            "d": 0.12
+          },
+          {
+            "t": "quatro",
+            "i": 108.123,
+            "d": 0.22
+          },
+          {
+            "t": "capítulos.",
+            "i": 108.383,
+            "d": 0.5
+          },
+          {
+            "t": "No",
+            "i": 109.464,
+            "d": 0.06
+          },
+          {
+            "t": "primeiro",
+            "i": 109.564,
+            "d": 0.3
+          },
+          {
+            "t": "ato,",
+            "i": 109.964,
+            "d": 0.22
+          },
+          {
+            "t": "no",
+            "i": 110.344,
+            "d": 0.06
+          },
+          {
+            "t": "capítulo",
+            "i": 110.464,
+            "d": 0.4
+          },
+          {
+            "t": "1,",
+            "i": 110.944,
+            "d": 0.06
+          },
+          {
+            "t": "testemunhamos",
+            "i": 111.424,
+            "d": 0.66
+          },
+          {
+            "t": "a",
+            "i": 112.144,
+            "d": 0.02
+          },
+          {
+            "t": "tragédia",
+            "i": 112.224,
+            "d": 0.501
+          },
+          {
+            "t": "da",
+            "i": 112.765,
+            "d": 0.06
+          },
+          {
+            "t": "perda,",
+            "i": 112.945,
+            "d": 0.36
+          },
+          {
+            "t": "da",
+            "i": 113.625,
+            "d": 0.08
+          },
+          {
+            "t": "viuvez",
+            "i": 113.745,
+            "d": 0.6
+          },
+          {
+            "t": "e",
+            "i": 114.505,
+            "d": 0.02
+          },
+          {
+            "t": "da",
+            "i": 114.585,
+            "d": 0.08
+          },
+          {
+            "t": "fome",
+            "i": 114.805,
+            "d": 0.3
+          },
+          {
+            "t": "em",
+            "i": 115.145,
+            "d": 0.04
+          },
+          {
+            "t": "Moabe,",
+            "i": 115.225,
+            "d": 0.36
+          },
+          {
+            "t": "culminando",
+            "i": 116.026,
+            "d": 0.44
+          },
+          {
+            "t": "na",
+            "i": 116.526,
+            "d": 0.06
+          },
+          {
+            "t": "nobre",
+            "i": 116.706,
+            "d": 0.34
+          },
+          {
+            "t": "declaração",
+            "i": 117.106,
+            "d": 0.48
+          },
+          {
+            "t": "de",
+            "i": 117.626,
+            "d": 0.06
+          },
+          {
+            "t": "Rute,",
+            "i": 117.746,
+            "d": 0.3
+          },
+          {
+            "t": "que",
+            "i": 118.326,
+            "d": 0.08
+          },
+          {
+            "t": "se",
+            "i": 118.466,
+            "d": 0.06
+          },
+          {
+            "t": "recusa",
+            "i": 118.586,
+            "d": 0.56
+          },
+          {
+            "t": "a",
+            "i": 119.166,
+            "d": 0.02
+          },
+          {
+            "t": "abandonar",
+            "i": 119.226,
+            "d": 0.461
+          },
+          {
+            "t": "sua",
+            "i": 119.727,
+            "d": 0.12
+          },
+          {
+            "t": "sogra",
+            "i": 119.927,
+            "d": 0.26
+          },
+          {
+            "t": "Noemi",
+            "i": 120.247,
+            "d": 0.28
+          },
+          {
+            "t": "e",
+            "i": 120.907,
+            "d": 0.02
+          },
+          {
+            "t": "faz",
+            "i": 121.047,
+            "d": 0.22
+          },
+          {
+            "t": "do",
+            "i": 121.307,
+            "d": 0.08
+          },
+          {
+            "t": "Deus",
+            "i": 121.487,
+            "d": 0.22
+          },
+          {
+            "t": "de",
+            "i": 121.727,
+            "d": 0.04
+          },
+          {
+            "t": "Israel",
+            "i": 121.807,
+            "d": 0.38
+          },
+          {
+            "t": "o",
+            "i": 122.447,
+            "d": 0.02
+          },
+          {
+            "t": "seu",
+            "i": 122.568,
+            "d": 0.12
+          },
+          {
+            "t": "próprio",
+            "i": 122.788,
+            "d": 0.38
+          },
+          {
+            "t": "Deus",
+            "i": 123.208,
+            "d": 0.24
+          },
+          {
+            "t": "ao",
+            "i": 123.708,
+            "d": 0.06
+          },
+          {
+            "t": "retornar",
+            "i": 123.808,
+            "d": 0.44
+          },
+          {
+            "t": "a",
+            "i": 124.288,
+            "d": 0.02
+          },
+          {
+            "t": "Belém.",
+            "i": 124.348,
+            "d": 0.24
+          },
+          {
+            "t": "No",
+            "i": 125.168,
+            "d": 0.08
+          },
+          {
+            "t": "segundo",
+            "i": 125.308,
+            "d": 0.34
+          },
+          {
+            "t": "ato,",
+            "i": 125.748,
+            "d": 0.201
+          },
+          {
+            "t": "no",
+            "i": 126.069,
+            "d": 0.06
+          },
+          {
+            "t": "capítulo",
+            "i": 126.169,
+            "d": 0.42
+          },
+          {
+            "t": "2,",
+            "i": 126.629,
+            "d": 0.22
+          },
+          {
+            "t": "a",
+            "i": 127.329,
+            "d": 0.02
+          },
+          {
+            "t": "providência",
+            "i": 127.389,
+            "d": 0.56
+          },
+          {
+            "t": "guia",
+            "i": 128.029,
+            "d": 0.18
+          },
+          {
+            "t": "os",
+            "i": 128.249,
+            "d": 0.08
+          },
+          {
+            "t": "passos",
+            "i": 128.389,
+            "d": 0.3
+          },
+          {
+            "t": "de",
+            "i": 128.729,
+            "d": 0.08
+          },
+          {
+            "t": "Rute",
+            "i": 128.869,
+            "d": 0.281
+          },
+          {
+            "t": "para",
+            "i": 129.19,
+            "d": 0.14
+          },
+          {
+            "t": "respigar",
+            "i": 129.39,
+            "d": 0.58
+          },
+          {
+            "t": "nos",
+            "i": 130.03,
+            "d": 0.14
+          },
+          {
+            "t": "campos",
+            "i": 130.23,
+            "d": 0.28
+          },
+          {
+            "t": "de",
+            "i": 130.55,
+            "d": 0.06
+          },
+          {
+            "t": "Boaz,",
+            "i": 130.65,
+            "d": 0.32
+          },
+          {
+            "t": "um",
+            "i": 131.35,
+            "d": 0.08
+          },
+          {
+            "t": "proprietário",
+            "i": 131.47,
+            "d": 0.54
+          },
+          {
+            "t": "próspero",
+            "i": 132.09,
+            "d": 0.501
+          },
+          {
+            "t": "e",
+            "i": 132.651,
+            "d": 0.02
+          },
+          {
+            "t": "compassivo",
+            "i": 132.731,
+            "d": 0.62
+          },
+          {
+            "t": "que",
+            "i": 133.631,
+            "d": 0.08
+          },
+          {
+            "t": "a",
+            "i": 133.771,
+            "d": 0.02
+          },
+          {
+            "t": "acolhe",
+            "i": 133.851,
+            "d": 0.32
+          },
+          {
+            "t": "debaixo",
+            "i": 134.231,
+            "d": 0.52
+          },
+          {
+            "t": "das",
+            "i": 134.791,
+            "d": 0.18
+          },
+          {
+            "t": "asas",
+            "i": 135.051,
+            "d": 0.26
+          },
+          {
+            "t": "protetoras",
+            "i": 135.371,
+            "d": 0.661
+          },
+          {
+            "t": "do",
+            "i": 136.072,
+            "d": 0.06
+          },
+          {
+            "t": "SENHOR.",
+            "i": 136.192,
+            "d": 0.32
+          },
+          {
+            "t": "No",
+            "i": 137.152,
+            "d": 0.08
+          },
+          {
+            "t": "terceiro",
+            "i": 137.292,
+            "d": 0.38
+          },
+          {
+            "t": "ato,",
+            "i": 137.792,
+            "d": 0.2
+          },
+          {
+            "t": "no",
+            "i": 138.092,
+            "d": 0.08
+          },
+          {
+            "t": "capítulo",
+            "i": 138.212,
+            "d": 0.38
+          },
+          {
+            "t": "3,",
+            "i": 138.652,
+            "d": 0.241
+          },
+          {
+            "t": "desenrola-se",
+            "i": 139.313,
+            "d": 0.8
+          },
+          {
+            "t": "o",
+            "i": 140.133,
+            "d": 0.02
+          },
+          {
+            "t": "corajoso",
+            "i": 140.233,
+            "d": 0.74
+          },
+          {
+            "t": "e",
+            "i": 140.993,
+            "d": 0.02
+          },
+          {
+            "t": "solene",
+            "i": 141.093,
+            "d": 0.38
+          },
+          {
+            "t": "encontro",
+            "i": 141.513,
+            "d": 0.42
+          },
+          {
+            "t": "noturno",
+            "i": 141.973,
+            "d": 0.501
+          },
+          {
+            "t": "na",
+            "i": 142.534,
+            "d": 0.08
+          },
+          {
+            "t": "eira",
+            "i": 142.774,
+            "d": 0.2
+          },
+          {
+            "t": "de",
+            "i": 143.034,
+            "d": 0.06
+          },
+          {
+            "t": "cevada,",
+            "i": 143.174,
+            "d": 0.44
+          },
+          {
+            "t": "onde",
+            "i": 143.994,
+            "d": 0.16
+          },
+          {
+            "t": "Rute",
+            "i": 144.194,
+            "d": 0.26
+          },
+          {
+            "t": "reivindica",
+            "i": 144.534,
+            "d": 0.76
+          },
+          {
+            "t": "o",
+            "i": 145.334,
+            "d": 0.02
+          },
+          {
+            "t": "dever",
+            "i": 145.395,
+            "d": 0.36
+          },
+          {
+            "t": "de",
+            "i": 145.795,
+            "d": 0.08
+          },
+          {
+            "t": "resgate",
+            "i": 145.935,
+            "d": 0.52
+          },
+          {
+            "t": "pactual.",
+            "i": 146.495,
+            "d": 0.44
+          },
+          {
+            "t": "No",
+            "i": 147.535,
+            "d": 0.08
+          },
+          {
+            "t": "quarto",
+            "i": 147.675,
+            "d": 0.3
+          },
+          {
+            "t": "ato,",
+            "i": 148.075,
+            "d": 0.2
+          },
+          {
+            "t": "no",
+            "i": 148.415,
+            "d": 0.06
+          },
+          {
+            "t": "capítulo",
+            "i": 148.515,
+            "d": 0.361
+          },
+          {
+            "t": "4,",
+            "i": 148.916,
+            "d": 0.3
+          },
+          {
+            "t": "o",
+            "i": 149.696,
+            "d": 0.02
+          },
+          {
+            "t": "acordo",
+            "i": 149.756,
+            "d": 0.34
+          },
+          {
+            "t": "é",
+            "i": 150.116,
+            "d": 0.02
+          },
+          {
+            "t": "selado",
+            "i": 150.216,
+            "d": 0.34
+          },
+          {
+            "t": "com",
+            "i": 150.596,
+            "d": 0.12
+          },
+          {
+            "t": "sabedoria",
+            "i": 150.836,
+            "d": 0.6
+          },
+          {
+            "t": "perante",
+            "i": 151.516,
+            "d": 0.34
+          },
+          {
+            "t": "os",
+            "i": 151.876,
+            "d": 0.101
+          },
+          {
+            "t": "anciãos",
+            "i": 152.037,
+            "d": 0.48
+          },
+          {
+            "t": "nas",
+            "i": 152.577,
+            "d": 0.18
+          },
+          {
+            "t": "portas",
+            "i": 152.877,
+            "d": 0.38
+          },
+          {
+            "t": "da",
+            "i": 153.277,
+            "d": 0.06
+          },
+          {
+            "t": "cidade,",
+            "i": 153.397,
+            "d": 0.38
+          },
+          {
+            "t": "culminando",
+            "i": 154.197,
+            "d": 0.5
+          },
+          {
+            "t": "no",
+            "i": 154.757,
+            "d": 0.04
+          },
+          {
+            "t": "casamento,",
+            "i": 154.857,
+            "d": 0.601
+          },
+          {
+            "t": "na",
+            "i": 155.678,
+            "d": 0.08
+          },
+          {
+            "t": "redenção",
+            "i": 155.798,
+            "d": 0.5
+          },
+          {
+            "t": "da",
+            "i": 156.318,
+            "d": 0.08
+          },
+          {
+            "t": "herança,",
+            "i": 156.418,
+            "d": 0.38
+          },
+          {
+            "t": "no",
+            "i": 157.158,
+            "d": 0.08
+          },
+          {
+            "t": "nascimento",
+            "i": 157.318,
+            "d": 0.7
+          },
+          {
+            "t": "do",
+            "i": 158.038,
+            "d": 0.08
+          },
+          {
+            "t": "menino",
+            "i": 158.138,
+            "d": 0.321
+          },
+          {
+            "t": "Obede",
+            "i": 158.559,
+            "d": 0.4
+          },
+          {
+            "t": "e",
+            "i": 159.319,
+            "d": 0.02
+          },
+          {
+            "t": "na",
+            "i": 159.399,
+            "d": 0.06
+          },
+          {
+            "t": "grandiosa",
+            "i": 159.579,
+            "d": 0.6
+          },
+          {
+            "t": "genealogia",
+            "i": 160.239,
+            "d": 0.76
+          },
+          {
+            "t": "que",
+            "i": 161.179,
+            "d": 0.1
+          },
+          {
+            "t": "conduz",
+            "i": 161.319,
+            "d": 0.36
+          },
+          {
+            "t": "diretamente",
+            "i": 161.76,
+            "d": 0.64
+          },
+          {
+            "t": "ao",
+            "i": 162.56,
+            "d": 0.06
+          },
+          {
+            "t": "rei",
+            "i": 162.7,
+            "d": 0.1
+          },
+          {
+            "t": "Davi.",
+            "i": 162.82,
+            "d": 0.22
+          }
+        ]
+      },
+      {
+        "i": 4,
+        "id": "mensagem",
+        "subtitulo": "Mensagem Central",
+        "texto": "Mensagem Central. O Livro de Rute proclama a maravilhosa verdade de que Deus governa cada detalhe das circunstâncias diárias para cumprir seus propósitos eternos de graça. Ao enxertar uma mulher gentílica na linhagem sagrada do rei de Israel, a história prefigura Cristo Jesus — o nosso perfeito e supremo Redentor —, que nos acolheu quando éramos estrangeiros e nos resgatou da indigência espiritual para nos tornar participantes da aliança eterna do Pai.",
+        "inicio": 163.96,
+        "dur": 32.36,
+        "palavras": [
+          {
+            "t": "Mensagem",
+            "i": 164.24,
+            "d": 0.641
+          },
+          {
+            "t": "Central.",
+            "i": 164.961,
+            "d": 0.4
+          },
+          {
+            "t": "O",
+            "i": 166.442,
+            "d": 0.02
+          },
+          {
+            "t": "Livro",
+            "i": 166.522,
+            "d": 0.24
+          },
+          {
+            "t": "de",
+            "i": 166.822,
+            "d": 0.08
+          },
+          {
+            "t": "Rute",
+            "i": 166.962,
+            "d": 0.32
+          },
+          {
+            "t": "proclama",
+            "i": 167.482,
+            "d": 0.48
+          },
+          {
+            "t": "a",
+            "i": 168.083,
+            "d": 0.02
+          },
+          {
+            "t": "maravilhosa",
+            "i": 168.183,
+            "d": 0.78
+          },
+          {
+            "t": "verdade",
+            "i": 169.023,
+            "d": 0.52
+          },
+          {
+            "t": "de",
+            "i": 169.603,
+            "d": 0.061
+          },
+          {
+            "t": "que",
+            "i": 169.724,
+            "d": 0.08
+          },
+          {
+            "t": "Deus",
+            "i": 169.864,
+            "d": 0.32
+          },
+          {
+            "t": "governa",
+            "i": 170.324,
+            "d": 0.46
+          },
+          {
+            "t": "cada",
+            "i": 171.024,
+            "d": 0.341
+          },
+          {
+            "t": "detalhe",
+            "i": 171.445,
+            "d": 0.5
+          },
+          {
+            "t": "das",
+            "i": 171.985,
+            "d": 0.12
+          },
+          {
+            "t": "circunstâncias",
+            "i": 172.125,
+            "d": 0.68
+          },
+          {
+            "t": "diárias",
+            "i": 172.866,
+            "d": 0.48
+          },
+          {
+            "t": "para",
+            "i": 173.686,
+            "d": 0.1
+          },
+          {
+            "t": "cumprir",
+            "i": 173.846,
+            "d": 0.42
+          },
+          {
+            "t": "seus",
+            "i": 174.346,
+            "d": 0.141
+          },
+          {
+            "t": "propósitos",
+            "i": 174.547,
+            "d": 0.62
+          },
+          {
+            "t": "eternos",
+            "i": 175.227,
+            "d": 0.54
+          },
+          {
+            "t": "de",
+            "i": 175.807,
+            "d": 0.06
+          },
+          {
+            "t": "graça.",
+            "i": 175.907,
+            "d": 0.381
+          },
+          {
+            "t": "Ao",
+            "i": 177.048,
+            "d": 0.08
+          },
+          {
+            "t": "enxertar",
+            "i": 177.168,
+            "d": 0.4
+          },
+          {
+            "t": "uma",
+            "i": 177.608,
+            "d": 0.1
+          },
+          {
+            "t": "mulher",
+            "i": 177.769,
+            "d": 0.26
+          },
+          {
+            "t": "gentílica",
+            "i": 178.069,
+            "d": 0.6
+          },
+          {
+            "t": "na",
+            "i": 178.729,
+            "d": 0.08
+          },
+          {
+            "t": "linhagem",
+            "i": 178.869,
+            "d": 0.42
+          },
+          {
+            "t": "sagrada",
+            "i": 179.41,
+            "d": 0.54
+          },
+          {
+            "t": "do",
+            "i": 179.99,
+            "d": 0.08
+          },
+          {
+            "t": "rei",
+            "i": 180.15,
+            "d": 0.16
+          },
+          {
+            "t": "de",
+            "i": 180.35,
+            "d": 0.06
+          },
+          {
+            "t": "Israel,",
+            "i": 180.45,
+            "d": 0.38
+          },
+          {
+            "t": "a",
+            "i": 181.471,
+            "d": 0.02
+          },
+          {
+            "t": "história",
+            "i": 181.511,
+            "d": 0.48
+          },
+          {
+            "t": "prefigura",
+            "i": 182.051,
+            "d": 0.541
+          },
+          {
+            "t": "Cristo",
+            "i": 182.732,
+            "d": 0.36
+          },
+          {
+            "t": "Jesus",
+            "i": 183.132,
+            "d": 0.42
+          },
+          {
+            "t": "—",
+            "i": 183.552,
+            "d": 0.0
+          },
+          {
+            "t": "o",
+            "i": 184.072,
+            "d": 0.02
+          },
+          {
+            "t": "nosso",
+            "i": 184.172,
+            "d": 0.261
+          },
+          {
+            "t": "perfeito",
+            "i": 184.593,
+            "d": 0.66
+          },
+          {
+            "t": "e",
+            "i": 185.513,
+            "d": 0.02
+          },
+          {
+            "t": "supremo",
+            "i": 185.653,
+            "d": 0.521
+          },
+          {
+            "t": "Redentor",
+            "i": 186.214,
+            "d": 0.46
+          },
+          {
+            "t": "—,",
+            "i": 186.674,
+            "d": 0.0
+          },
+          {
+            "t": "que",
+            "i": 187.254,
+            "d": 0.08
+          },
+          {
+            "t": "nos",
+            "i": 187.374,
+            "d": 0.121
+          },
+          {
+            "t": "acolheu",
+            "i": 187.535,
+            "d": 0.4
+          },
+          {
+            "t": "quando",
+            "i": 188.015,
+            "d": 0.2
+          },
+          {
+            "t": "éramos",
+            "i": 188.255,
+            "d": 0.3
+          },
+          {
+            "t": "estrangeiros",
+            "i": 188.635,
+            "d": 0.681
+          },
+          {
+            "t": "e",
+            "i": 189.836,
+            "d": 0.02
+          },
+          {
+            "t": "nos",
+            "i": 189.916,
+            "d": 0.14
+          },
+          {
+            "t": "resgatou",
+            "i": 190.116,
+            "d": 0.601
+          },
+          {
+            "t": "da",
+            "i": 190.817,
+            "d": 0.08
+          },
+          {
+            "t": "indigência",
+            "i": 190.937,
+            "d": 0.64
+          },
+          {
+            "t": "espiritual",
+            "i": 191.617,
+            "d": 0.54
+          },
+          {
+            "t": "para",
+            "i": 192.638,
+            "d": 0.12
+          },
+          {
+            "t": "nos",
+            "i": 192.818,
+            "d": 0.14
+          },
+          {
+            "t": "tornar",
+            "i": 192.998,
+            "d": 0.36
+          },
+          {
+            "t": "participantes",
+            "i": 193.498,
+            "d": 0.921
+          },
+          {
+            "t": "da",
+            "i": 194.519,
+            "d": 0.08
+          },
+          {
+            "t": "aliança",
+            "i": 194.679,
+            "d": 0.4
+          },
+          {
+            "t": "eterna",
+            "i": 195.139,
+            "d": 0.481
+          },
+          {
+            "t": "do",
+            "i": 195.66,
+            "d": 0.06
+          },
+          {
+            "t": "Pai.",
+            "i": 195.8,
+            "d": 0.2
+          }
+        ]
+      }
+    ]
+  }
 }

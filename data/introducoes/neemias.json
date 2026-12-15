@@ -26,5 +26,2579 @@
       "subtitulo": "Mensagem Central",
       "texto": "O Livro de Neemias ecoa a declaração triunfante que animou os construtores desfalecidos: a alegria do SENHOR é a vossa força. Ele nos convoca a uma liderança íntegra, altruísta e perseverante diante das afrontas, revelando que a verdadeira cidadania do povo de Deus repousa na comunhão santa com o Criador e apontando para a Nova Jerusalém celestial, cujos muros inexpugnáveis e portas de louvor são eternamente preservados pelo Rei Jesus."
     }
-  ]
+  ],
+  "audio": {
+    "arquivo": "neemias.m4a",
+    "duracao_segundos": 224.24,
+    "duracao_minutos": 4,
+    "voz": "Algenib",
+    "modelo": "gemini-3.8-flash-tts",
+    "unidades": [
+      {
+        "i": 0,
+        "id": "cabecalho",
+        "subtitulo": "O Livro de Neemias",
+        "texto": "O Livro de Neemias. Introdução ao Livro de Neemias.",
+        "inicio": 0,
+        "dur": 5.52,
+        "palavras": [
+          {
+            "t": "O",
+            "i": 0.381,
+            "d": 0.02
+          },
+          {
+            "t": "Livro",
+            "i": 0.502,
+            "d": 0.361
+          },
+          {
+            "t": "de",
+            "i": 0.963,
+            "d": 0.101
+          },
+          {
+            "t": "Neemias.",
+            "i": 1.184,
+            "d": 0.663
+          },
+          {
+            "t": "Introdução",
+            "i": 2.85,
+            "d": 0.643
+          },
+          {
+            "t": "ao",
+            "i": 3.954,
+            "d": 0.081
+          },
+          {
+            "t": "Livro",
+            "i": 4.095,
+            "d": 0.361
+          },
+          {
+            "t": "de",
+            "i": 4.516,
+            "d": 0.081
+          },
+          {
+            "t": "Neemias.",
+            "i": 4.657,
+            "d": 0.602
+          }
+        ]
+      },
+      {
+        "i": 1,
+        "id": "etimologia",
+        "subtitulo": "O Nome do Livro e seu Significado",
+        "texto": "O Nome do Livro e seu Significado. No texto sagrado hebraico, o livro leva o nome de seu líder e autor primordial, Nehemyah, vocábulo composto pelas raízes hebraicas que significam “O SENHOR consola” ou “Consolação de Deus”. Após séculos circulando associado indissoluvelmente a Esdras, o texto ganhou individualidade plena na tradição canônica ocidental. O nome de Neemias reflete com perfeição o ministério de sua vida: um bálsamo de consolo prático e revigoramento para um povo humilhado, cuja capital jazia desprotegida e exposta ao desprezo de seus vizinhos.",
+        "inicio": 6.12,
+        "dur": 39.96,
+        "palavras": [
+          {
+            "t": "O",
+            "i": 6.34,
+            "d": 0.02
+          },
+          {
+            "t": "Nome",
+            "i": 6.44,
+            "d": 0.24
+          },
+          {
+            "t": "do",
+            "i": 6.74,
+            "d": 0.06
+          },
+          {
+            "t": "Livro",
+            "i": 6.86,
+            "d": 0.361
+          },
+          {
+            "t": "e",
+            "i": 7.481,
+            "d": 0.02
+          },
+          {
+            "t": "seu",
+            "i": 7.621,
+            "d": 0.14
+          },
+          {
+            "t": "Significado.",
+            "i": 7.821,
+            "d": 0.64
+          },
+          {
+            "t": "No",
+            "i": 9.562,
+            "d": 0.08
+          },
+          {
+            "t": "texto",
+            "i": 9.722,
+            "d": 0.3
+          },
+          {
+            "t": "sagrado",
+            "i": 10.082,
+            "d": 0.4
+          },
+          {
+            "t": "hebraico,",
+            "i": 10.502,
+            "d": 0.42
+          },
+          {
+            "t": "o",
+            "i": 11.263,
+            "d": 0.02
+          },
+          {
+            "t": "livro",
+            "i": 11.343,
+            "d": 0.24
+          },
+          {
+            "t": "leva",
+            "i": 11.643,
+            "d": 0.2
+          },
+          {
+            "t": "o",
+            "i": 11.903,
+            "d": 0.02
+          },
+          {
+            "t": "nome",
+            "i": 12.003,
+            "d": 0.24
+          },
+          {
+            "t": "de",
+            "i": 12.283,
+            "d": 0.06
+          },
+          {
+            "t": "seu",
+            "i": 12.423,
+            "d": 0.12
+          },
+          {
+            "t": "líder",
+            "i": 12.623,
+            "d": 0.3
+          },
+          {
+            "t": "e",
+            "i": 13.083,
+            "d": 0.02
+          },
+          {
+            "t": "autor",
+            "i": 13.184,
+            "d": 0.24
+          },
+          {
+            "t": "primordial,",
+            "i": 13.484,
+            "d": 0.56
+          },
+          {
+            "t": "Nehemyah,",
+            "i": 14.564,
+            "d": 0.641
+          },
+          {
+            "t": "vocábulo",
+            "i": 15.725,
+            "d": 0.5
+          },
+          {
+            "t": "composto",
+            "i": 16.265,
+            "d": 0.5
+          },
+          {
+            "t": "pelas",
+            "i": 16.805,
+            "d": 0.26
+          },
+          {
+            "t": "raízes",
+            "i": 17.105,
+            "d": 0.381
+          },
+          {
+            "t": "hebraicas",
+            "i": 17.506,
+            "d": 0.52
+          },
+          {
+            "t": "que",
+            "i": 18.086,
+            "d": 0.1
+          },
+          {
+            "t": "significam",
+            "i": 18.226,
+            "d": 0.66
+          },
+          {
+            "t": "“O",
+            "i": 19.247,
+            "d": 0.02
+          },
+          {
+            "t": "SENHOR",
+            "i": 19.387,
+            "d": 0.36
+          },
+          {
+            "t": "consola”",
+            "i": 19.807,
+            "d": 0.56
+          },
+          {
+            "t": "ou",
+            "i": 20.807,
+            "d": 0.1
+          },
+          {
+            "t": "“Consolação",
+            "i": 21.208,
+            "d": 0.66
+          },
+          {
+            "t": "de",
+            "i": 21.928,
+            "d": 0.06
+          },
+          {
+            "t": "Deus”.",
+            "i": 22.028,
+            "d": 0.26
+          },
+          {
+            "t": "Após",
+            "i": 23.329,
+            "d": 0.28
+          },
+          {
+            "t": "séculos",
+            "i": 23.689,
+            "d": 0.38
+          },
+          {
+            "t": "circulando",
+            "i": 24.109,
+            "d": 0.5
+          },
+          {
+            "t": "associado",
+            "i": 24.629,
+            "d": 0.581
+          },
+          {
+            "t": "indissoluvelmente",
+            "i": 25.39,
+            "d": 1.04
+          },
+          {
+            "t": "a",
+            "i": 26.47,
+            "d": 0.02
+          },
+          {
+            "t": "Esdras,",
+            "i": 26.61,
+            "d": 0.34
+          },
+          {
+            "t": "o",
+            "i": 27.331,
+            "d": 0.02
+          },
+          {
+            "t": "texto",
+            "i": 27.451,
+            "d": 0.3
+          },
+          {
+            "t": "ganhou",
+            "i": 27.791,
+            "d": 0.22
+          },
+          {
+            "t": "individualidade",
+            "i": 28.151,
+            "d": 0.82
+          },
+          {
+            "t": "plena",
+            "i": 29.091,
+            "d": 0.361
+          },
+          {
+            "t": "na",
+            "i": 29.512,
+            "d": 0.06
+          },
+          {
+            "t": "tradição",
+            "i": 29.632,
+            "d": 0.48
+          },
+          {
+            "t": "canônica",
+            "i": 30.172,
+            "d": 0.44
+          },
+          {
+            "t": "ocidental.",
+            "i": 30.652,
+            "d": 0.481
+          },
+          {
+            "t": "O",
+            "i": 31.813,
+            "d": 0.02
+          },
+          {
+            "t": "nome",
+            "i": 31.933,
+            "d": 0.2
+          },
+          {
+            "t": "de",
+            "i": 32.173,
+            "d": 0.08
+          },
+          {
+            "t": "Neemias",
+            "i": 32.313,
+            "d": 0.52
+          },
+          {
+            "t": "reflete",
+            "i": 32.913,
+            "d": 0.441
+          },
+          {
+            "t": "com",
+            "i": 33.394,
+            "d": 0.12
+          },
+          {
+            "t": "perfeição",
+            "i": 33.634,
+            "d": 0.6
+          },
+          {
+            "t": "o",
+            "i": 34.534,
+            "d": 0.02
+          },
+          {
+            "t": "ministério",
+            "i": 34.594,
+            "d": 0.621
+          },
+          {
+            "t": "de",
+            "i": 35.235,
+            "d": 0.06
+          },
+          {
+            "t": "sua",
+            "i": 35.335,
+            "d": 0.14
+          },
+          {
+            "t": "vida:",
+            "i": 35.515,
+            "d": 0.24
+          },
+          {
+            "t": "um",
+            "i": 36.315,
+            "d": 0.06
+          },
+          {
+            "t": "bálsamo",
+            "i": 36.475,
+            "d": 0.52
+          },
+          {
+            "t": "de",
+            "i": 37.035,
+            "d": 0.081
+          },
+          {
+            "t": "consolo",
+            "i": 37.156,
+            "d": 0.46
+          },
+          {
+            "t": "prático",
+            "i": 37.696,
+            "d": 0.52
+          },
+          {
+            "t": "e",
+            "i": 38.336,
+            "d": 0.02
+          },
+          {
+            "t": "revigoramento",
+            "i": 38.456,
+            "d": 0.841
+          },
+          {
+            "t": "para",
+            "i": 39.457,
+            "d": 0.14
+          },
+          {
+            "t": "um",
+            "i": 39.637,
+            "d": 0.06
+          },
+          {
+            "t": "povo",
+            "i": 39.757,
+            "d": 0.3
+          },
+          {
+            "t": "humilhado,",
+            "i": 40.097,
+            "d": 0.6
+          },
+          {
+            "t": "cuja",
+            "i": 41.198,
+            "d": 0.18
+          },
+          {
+            "t": "capital",
+            "i": 41.438,
+            "d": 0.44
+          },
+          {
+            "t": "jazia",
+            "i": 42.178,
+            "d": 0.36
+          },
+          {
+            "t": "desprotegida",
+            "i": 42.578,
+            "d": 0.781
+          },
+          {
+            "t": "e",
+            "i": 43.659,
+            "d": 0.02
+          },
+          {
+            "t": "exposta",
+            "i": 43.759,
+            "d": 0.54
+          },
+          {
+            "t": "ao",
+            "i": 44.339,
+            "d": 0.06
+          },
+          {
+            "t": "desprezo",
+            "i": 44.419,
+            "d": 0.52
+          },
+          {
+            "t": "de",
+            "i": 44.979,
+            "d": 0.06
+          },
+          {
+            "t": "seus",
+            "i": 45.1,
+            "d": 0.16
+          },
+          {
+            "t": "vizinhos.",
+            "i": 45.32,
+            "d": 0.42
+          }
+        ]
+      },
+      {
+        "i": 2,
+        "id": "contexto",
+        "subtitulo": "Autoria e Propósito Teológico",
+        "texto": "Autoria e Propósito Teológico. Composto predominantemente a partir das memórias confessionais de Neemias escritas na primeira pessoa do singular — permeadas por orações espontâneas e marcantes —, o livro relata os acontecimentos transcorridos na segunda metade do século V a.C., por volta de 445 a.C. Neemias era o prestigiado copeiro oficial do imperador Artaxerxes I no palácio imperial de Susã; ao ser informado do opróbrio em que viviam os repatriados, cujos muros de Jerusalém estavam arruinados e cujas portas haviam sido consumidas pelo fogo, ele chora, jejua e abandona a opulência da corte para assumir o governo da província. O propósito teológico central é ilustrar a soberana cooperação entre a oração incessante e a ação diligente, provando que a proteção do SENHOR circunda os seus servos quando eles se unem para edificar a obra divina em meio à zombaria, hostilidade e pressões inimigas.",
+        "inicio": 46.68,
+        "dur": 64.6,
+        "palavras": [
+          {
+            "t": "Autoria",
+            "i": 46.98,
+            "d": 0.54
+          },
+          {
+            "t": "e",
+            "i": 47.82,
+            "d": 0.02
+          },
+          {
+            "t": "Propósito",
+            "i": 47.94,
+            "d": 0.621
+          },
+          {
+            "t": "Teológico.",
+            "i": 48.601,
+            "d": 0.6
+          },
+          {
+            "t": "Composto",
+            "i": 50.181,
+            "d": 0.54
+          },
+          {
+            "t": "predominantemente",
+            "i": 50.801,
+            "d": 0.941
+          },
+          {
+            "t": "a",
+            "i": 51.782,
+            "d": 0.02
+          },
+          {
+            "t": "partir",
+            "i": 51.862,
+            "d": 0.32
+          },
+          {
+            "t": "das",
+            "i": 52.242,
+            "d": 0.12
+          },
+          {
+            "t": "memórias",
+            "i": 52.422,
+            "d": 0.44
+          },
+          {
+            "t": "confessionais",
+            "i": 52.922,
+            "d": 0.7
+          },
+          {
+            "t": "de",
+            "i": 53.662,
+            "d": 0.06
+          },
+          {
+            "t": "Neemias",
+            "i": 53.782,
+            "d": 0.54
+          },
+          {
+            "t": "escritas",
+            "i": 54.662,
+            "d": 0.501
+          },
+          {
+            "t": "na",
+            "i": 55.203,
+            "d": 0.08
+          },
+          {
+            "t": "primeira",
+            "i": 55.343,
+            "d": 0.48
+          },
+          {
+            "t": "pessoa",
+            "i": 55.863,
+            "d": 0.42
+          },
+          {
+            "t": "do",
+            "i": 56.303,
+            "d": 0.06
+          },
+          {
+            "t": "singular",
+            "i": 56.423,
+            "d": 0.4
+          },
+          {
+            "t": "—",
+            "i": 56.823,
+            "d": 0.0
+          },
+          {
+            "t": "permeadas",
+            "i": 57.143,
+            "d": 0.7
+          },
+          {
+            "t": "por",
+            "i": 57.923,
+            "d": 0.121
+          },
+          {
+            "t": "orações",
+            "i": 58.084,
+            "d": 0.4
+          },
+          {
+            "t": "espontâneas",
+            "i": 58.544,
+            "d": 0.76
+          },
+          {
+            "t": "e",
+            "i": 59.344,
+            "d": 0.02
+          },
+          {
+            "t": "marcantes",
+            "i": 59.404,
+            "d": 0.56
+          },
+          {
+            "t": "—,",
+            "i": 59.964,
+            "d": 0.0
+          },
+          {
+            "t": "o",
+            "i": 60.424,
+            "d": 0.02
+          },
+          {
+            "t": "livro",
+            "i": 60.524,
+            "d": 0.28
+          },
+          {
+            "t": "relata",
+            "i": 60.864,
+            "d": 0.401
+          },
+          {
+            "t": "os",
+            "i": 61.305,
+            "d": 0.06
+          },
+          {
+            "t": "acontecimentos",
+            "i": 61.425,
+            "d": 0.76
+          },
+          {
+            "t": "transcorridos",
+            "i": 62.245,
+            "d": 0.72
+          },
+          {
+            "t": "na",
+            "i": 63.245,
+            "d": 0.08
+          },
+          {
+            "t": "segunda",
+            "i": 63.425,
+            "d": 0.42
+          },
+          {
+            "t": "metade",
+            "i": 63.885,
+            "d": 0.44
+          },
+          {
+            "t": "do",
+            "i": 64.365,
+            "d": 0.06
+          },
+          {
+            "t": "século",
+            "i": 64.546,
+            "d": 0.3
+          },
+          {
+            "t": "V",
+            "i": 64.946,
+            "d": 0.02
+          },
+          {
+            "t": "a.C.,",
+            "i": 65.346,
+            "d": 0.36
+          },
+          {
+            "t": "por",
+            "i": 66.266,
+            "d": 0.12
+          },
+          {
+            "t": "volta",
+            "i": 66.426,
+            "d": 0.26
+          },
+          {
+            "t": "de",
+            "i": 66.746,
+            "d": 0.08
+          },
+          {
+            "t": "445",
+            "i": 66.946,
+            "d": 1.941
+          },
+          {
+            "t": "a.C.",
+            "i": 69.967,
+            "d": 0.04
+          },
+          {
+            "t": "Neemias",
+            "i": 70.027,
+            "d": 0.6
+          },
+          {
+            "t": "era",
+            "i": 70.767,
+            "d": 0.1
+          },
+          {
+            "t": "o",
+            "i": 70.887,
+            "d": 0.021
+          },
+          {
+            "t": "prestigiado",
+            "i": 70.968,
+            "d": 0.78
+          },
+          {
+            "t": "copeiro",
+            "i": 71.808,
+            "d": 0.44
+          },
+          {
+            "t": "oficial",
+            "i": 72.328,
+            "d": 0.48
+          },
+          {
+            "t": "do",
+            "i": 72.848,
+            "d": 0.06
+          },
+          {
+            "t": "imperador",
+            "i": 72.948,
+            "d": 0.44
+          },
+          {
+            "t": "Artaxerxes",
+            "i": 73.528,
+            "d": 0.661
+          },
+          {
+            "t": "I",
+            "i": 74.329,
+            "d": 0.02
+          },
+          {
+            "t": "no",
+            "i": 74.849,
+            "d": 0.08
+          },
+          {
+            "t": "palácio",
+            "i": 75.009,
+            "d": 0.42
+          },
+          {
+            "t": "imperial",
+            "i": 75.469,
+            "d": 0.46
+          },
+          {
+            "t": "de",
+            "i": 75.969,
+            "d": 0.08
+          },
+          {
+            "t": "Susã;",
+            "i": 76.089,
+            "d": 0.26
+          },
+          {
+            "t": "ao",
+            "i": 77.049,
+            "d": 0.06
+          },
+          {
+            "t": "ser",
+            "i": 77.149,
+            "d": 0.14
+          },
+          {
+            "t": "informado",
+            "i": 77.309,
+            "d": 0.701
+          },
+          {
+            "t": "do",
+            "i": 78.07,
+            "d": 0.08
+          },
+          {
+            "t": "opróbrio",
+            "i": 78.21,
+            "d": 0.54
+          },
+          {
+            "t": "em",
+            "i": 78.77,
+            "d": 0.06
+          },
+          {
+            "t": "que",
+            "i": 78.85,
+            "d": 0.1
+          },
+          {
+            "t": "viviam",
+            "i": 78.99,
+            "d": 0.34
+          },
+          {
+            "t": "os",
+            "i": 79.35,
+            "d": 0.08
+          },
+          {
+            "t": "repatriados,",
+            "i": 79.47,
+            "d": 0.68
+          },
+          {
+            "t": "cujos",
+            "i": 80.45,
+            "d": 0.361
+          },
+          {
+            "t": "muros",
+            "i": 80.891,
+            "d": 0.28
+          },
+          {
+            "t": "de",
+            "i": 81.211,
+            "d": 0.08
+          },
+          {
+            "t": "Jerusalém",
+            "i": 81.331,
+            "d": 0.56
+          },
+          {
+            "t": "estavam",
+            "i": 81.971,
+            "d": 0.36
+          },
+          {
+            "t": "arruinados",
+            "i": 82.371,
+            "d": 0.72
+          },
+          {
+            "t": "e",
+            "i": 83.351,
+            "d": 0.02
+          },
+          {
+            "t": "cujas",
+            "i": 83.451,
+            "d": 0.28
+          },
+          {
+            "t": "portas",
+            "i": 83.811,
+            "d": 0.401
+          },
+          {
+            "t": "haviam",
+            "i": 84.232,
+            "d": 0.28
+          },
+          {
+            "t": "sido",
+            "i": 84.612,
+            "d": 0.22
+          },
+          {
+            "t": "consumidas",
+            "i": 84.892,
+            "d": 0.72
+          },
+          {
+            "t": "pelo",
+            "i": 85.672,
+            "d": 0.16
+          },
+          {
+            "t": "fogo,",
+            "i": 85.892,
+            "d": 0.28
+          },
+          {
+            "t": "ele",
+            "i": 86.572,
+            "d": 0.14
+          },
+          {
+            "t": "chora,",
+            "i": 86.832,
+            "d": 0.341
+          },
+          {
+            "t": "jejua",
+            "i": 87.633,
+            "d": 0.46
+          },
+          {
+            "t": "e",
+            "i": 88.453,
+            "d": 0.02
+          },
+          {
+            "t": "abandona",
+            "i": 88.533,
+            "d": 0.6
+          },
+          {
+            "t": "a",
+            "i": 89.193,
+            "d": 0.02
+          },
+          {
+            "t": "opulência",
+            "i": 89.273,
+            "d": 0.68
+          },
+          {
+            "t": "da",
+            "i": 89.993,
+            "d": 0.06
+          },
+          {
+            "t": "corte",
+            "i": 90.113,
+            "d": 0.381
+          },
+          {
+            "t": "para",
+            "i": 90.694,
+            "d": 0.1
+          },
+          {
+            "t": "assumir",
+            "i": 90.854,
+            "d": 0.36
+          },
+          {
+            "t": "o",
+            "i": 91.254,
+            "d": 0.02
+          },
+          {
+            "t": "governo",
+            "i": 91.294,
+            "d": 0.56
+          },
+          {
+            "t": "da",
+            "i": 91.894,
+            "d": 0.06
+          },
+          {
+            "t": "província.",
+            "i": 91.994,
+            "d": 0.48
+          },
+          {
+            "t": "O",
+            "i": 93.314,
+            "d": 0.02
+          },
+          {
+            "t": "propósito",
+            "i": 93.374,
+            "d": 0.541
+          },
+          {
+            "t": "teológico",
+            "i": 93.955,
+            "d": 0.54
+          },
+          {
+            "t": "central",
+            "i": 94.555,
+            "d": 0.42
+          },
+          {
+            "t": "é",
+            "i": 95.155,
+            "d": 0.02
+          },
+          {
+            "t": "ilustrar",
+            "i": 95.275,
+            "d": 0.54
+          },
+          {
+            "t": "a",
+            "i": 95.835,
+            "d": 0.02
+          },
+          {
+            "t": "soberana",
+            "i": 95.935,
+            "d": 0.58
+          },
+          {
+            "t": "cooperação",
+            "i": 96.595,
+            "d": 0.721
+          },
+          {
+            "t": "entre",
+            "i": 97.636,
+            "d": 0.26
+          },
+          {
+            "t": "a",
+            "i": 97.976,
+            "d": 0.02
+          },
+          {
+            "t": "oração",
+            "i": 98.156,
+            "d": 0.5
+          },
+          {
+            "t": "incessante",
+            "i": 98.736,
+            "d": 0.62
+          },
+          {
+            "t": "e",
+            "i": 99.636,
+            "d": 0.02
+          },
+          {
+            "t": "a",
+            "i": 99.736,
+            "d": 0.02
+          },
+          {
+            "t": "ação",
+            "i": 99.876,
+            "d": 0.381
+          },
+          {
+            "t": "diligente,",
+            "i": 100.297,
+            "d": 0.58
+          },
+          {
+            "t": "provando",
+            "i": 101.237,
+            "d": 0.4
+          },
+          {
+            "t": "que",
+            "i": 101.657,
+            "d": 0.06
+          },
+          {
+            "t": "a",
+            "i": 101.757,
+            "d": 0.02
+          },
+          {
+            "t": "proteção",
+            "i": 101.797,
+            "d": 0.46
+          },
+          {
+            "t": "do",
+            "i": 102.277,
+            "d": 0.06
+          },
+          {
+            "t": "SENHOR",
+            "i": 102.397,
+            "d": 0.32
+          },
+          {
+            "t": "circunda",
+            "i": 103.057,
+            "d": 0.561
+          },
+          {
+            "t": "os",
+            "i": 103.658,
+            "d": 0.08
+          },
+          {
+            "t": "seus",
+            "i": 103.798,
+            "d": 0.16
+          },
+          {
+            "t": "servos",
+            "i": 104.058,
+            "d": 0.42
+          },
+          {
+            "t": "quando",
+            "i": 104.618,
+            "d": 0.18
+          },
+          {
+            "t": "eles",
+            "i": 104.838,
+            "d": 0.16
+          },
+          {
+            "t": "se",
+            "i": 105.058,
+            "d": 0.08
+          },
+          {
+            "t": "unem",
+            "i": 105.238,
+            "d": 0.28
+          },
+          {
+            "t": "para",
+            "i": 105.578,
+            "d": 0.12
+          },
+          {
+            "t": "edificar",
+            "i": 105.758,
+            "d": 0.5
+          },
+          {
+            "t": "a",
+            "i": 106.298,
+            "d": 0.02
+          },
+          {
+            "t": "obra",
+            "i": 106.459,
+            "d": 0.22
+          },
+          {
+            "t": "divina",
+            "i": 106.719,
+            "d": 0.4
+          },
+          {
+            "t": "em",
+            "i": 107.439,
+            "d": 0.06
+          },
+          {
+            "t": "meio",
+            "i": 107.539,
+            "d": 0.2
+          },
+          {
+            "t": "à",
+            "i": 107.799,
+            "d": 0.02
+          },
+          {
+            "t": "zombaria,",
+            "i": 107.919,
+            "d": 0.52
+          },
+          {
+            "t": "hostilidade",
+            "i": 108.839,
+            "d": 0.76
+          },
+          {
+            "t": "e",
+            "i": 109.88,
+            "d": 0.02
+          },
+          {
+            "t": "pressões",
+            "i": 110.0,
+            "d": 0.44
+          },
+          {
+            "t": "inimigas.",
+            "i": 110.46,
+            "d": 0.48
+          }
+        ]
+      },
+      {
+        "i": 3,
+        "id": "estrutura",
+        "subtitulo": "Estrutura e Grandes Blocos Históricos",
+        "texto": "Estrutura e Grandes Blocos Históricos. O livro está dividido com notável clareza em duas fases que retratam a restauração externa das defesas e a renovação interna da aliança. A primeira fase, do capítulo 1 ao 7, descreve a comoção e o envio de Neemias a Jerusalém, a inspeção noturna sigilosa dos escombros, a convocação ardorosa do povo e a admirável estratégia de reconstrução dos muros, onde as famílias labutavam com uma mão segurando a ferramenta e a outra empunhando a arma, sobrepujando o escárnio e as emboscadas de Sambalate e Tobias até que a muralha foi concluída na impressionante marca de 52 dias. A segunda fase, do capítulo 8 ao 13, retrata a edificação moral da sociedade: Esdras ergue-se na praça da Porta das Águas para ler e explicar a Lei ao povo, que chora ao ouvir a Palavra e depois se alegra na celebração da Festa dos Tabernáculos; segue-se uma oração histórica sublime de arrependimento, o solene compromisso firmado em documento escrito, a dedicação jubiloso-coral dos muros e as reformas corajosas de Neemias para restaurar os dízimos sagrados, a reverência devida ao dia de sábado e a pureza familiar do remanescente.",
+        "inicio": 111.88,
+        "dur": 77.32,
+        "palavras": [
+          {
+            "t": "Estrutura",
+            "i": 112.14,
+            "d": 0.58
+          },
+          {
+            "t": "e",
+            "i": 112.9,
+            "d": 0.02
+          },
+          {
+            "t": "Grandes",
+            "i": 113.04,
+            "d": 0.44
+          },
+          {
+            "t": "Blocos",
+            "i": 113.56,
+            "d": 0.341
+          },
+          {
+            "t": "Históricos.",
+            "i": 113.921,
+            "d": 0.56
+          },
+          {
+            "t": "O",
+            "i": 115.181,
+            "d": 0.02
+          },
+          {
+            "t": "livro",
+            "i": 115.241,
+            "d": 0.22
+          },
+          {
+            "t": "está",
+            "i": 115.501,
+            "d": 0.18
+          },
+          {
+            "t": "dividido",
+            "i": 115.741,
+            "d": 0.44
+          },
+          {
+            "t": "com",
+            "i": 116.261,
+            "d": 0.16
+          },
+          {
+            "t": "notável",
+            "i": 116.521,
+            "d": 0.5
+          },
+          {
+            "t": "clareza",
+            "i": 117.061,
+            "d": 0.46
+          },
+          {
+            "t": "em",
+            "i": 117.722,
+            "d": 0.06
+          },
+          {
+            "t": "duas",
+            "i": 117.842,
+            "d": 0.22
+          },
+          {
+            "t": "fases",
+            "i": 118.122,
+            "d": 0.42
+          },
+          {
+            "t": "que",
+            "i": 118.582,
+            "d": 0.08
+          },
+          {
+            "t": "retratam",
+            "i": 118.722,
+            "d": 0.48
+          },
+          {
+            "t": "a",
+            "i": 119.262,
+            "d": 0.02
+          },
+          {
+            "t": "restauração",
+            "i": 119.322,
+            "d": 0.62
+          },
+          {
+            "t": "externa",
+            "i": 120.102,
+            "d": 0.52
+          },
+          {
+            "t": "das",
+            "i": 120.682,
+            "d": 0.14
+          },
+          {
+            "t": "defesas",
+            "i": 120.862,
+            "d": 0.48
+          },
+          {
+            "t": "e",
+            "i": 121.763,
+            "d": 0.02
+          },
+          {
+            "t": "a",
+            "i": 121.823,
+            "d": 0.02
+          },
+          {
+            "t": "renovação",
+            "i": 121.883,
+            "d": 0.52
+          },
+          {
+            "t": "interna",
+            "i": 122.603,
+            "d": 0.54
+          },
+          {
+            "t": "da",
+            "i": 123.203,
+            "d": 0.06
+          },
+          {
+            "t": "aliança.",
+            "i": 123.303,
+            "d": 0.42
+          },
+          {
+            "t": "A",
+            "i": 124.323,
+            "d": 0.02
+          },
+          {
+            "t": "primeira",
+            "i": 124.383,
+            "d": 0.3
+          },
+          {
+            "t": "fase,",
+            "i": 124.763,
+            "d": 0.34
+          },
+          {
+            "t": "do",
+            "i": 125.223,
+            "d": 0.06
+          },
+          {
+            "t": "capítulo",
+            "i": 125.323,
+            "d": 0.381
+          },
+          {
+            "t": "1",
+            "i": 125.804,
+            "d": 0.04
+          },
+          {
+            "t": "ao",
+            "i": 125.904,
+            "d": 0.08
+          },
+          {
+            "t": "7,",
+            "i": 126.064,
+            "d": 0.3
+          },
+          {
+            "t": "descreve",
+            "i": 126.724,
+            "d": 0.44
+          },
+          {
+            "t": "a",
+            "i": 127.204,
+            "d": 0.02
+          },
+          {
+            "t": "comoção",
+            "i": 127.304,
+            "d": 0.62
+          },
+          {
+            "t": "e",
+            "i": 128.124,
+            "d": 0.02
+          },
+          {
+            "t": "o",
+            "i": 128.184,
+            "d": 0.02
+          },
+          {
+            "t": "envio",
+            "i": 128.264,
+            "d": 0.38
+          },
+          {
+            "t": "de",
+            "i": 128.684,
+            "d": 0.08
+          },
+          {
+            "t": "Neemias",
+            "i": 128.804,
+            "d": 0.46
+          },
+          {
+            "t": "a",
+            "i": 129.325,
+            "d": 0.02
+          },
+          {
+            "t": "Jerusalém,",
+            "i": 129.405,
+            "d": 0.52
+          },
+          {
+            "t": "a",
+            "i": 130.625,
+            "d": 0.02
+          },
+          {
+            "t": "inspeção",
+            "i": 130.705,
+            "d": 0.38
+          },
+          {
+            "t": "noturna",
+            "i": 131.125,
+            "d": 0.46
+          },
+          {
+            "t": "sigilosa",
+            "i": 131.685,
+            "d": 0.64
+          },
+          {
+            "t": "dos",
+            "i": 132.365,
+            "d": 0.12
+          },
+          {
+            "t": "escombros,",
+            "i": 132.545,
+            "d": 0.52
+          },
+          {
+            "t": "a",
+            "i": 133.486,
+            "d": 0.02
+          },
+          {
+            "t": "convocação",
+            "i": 133.586,
+            "d": 0.68
+          },
+          {
+            "t": "ardorosa",
+            "i": 134.306,
+            "d": 0.6
+          },
+          {
+            "t": "do",
+            "i": 134.946,
+            "d": 0.08
+          },
+          {
+            "t": "povo",
+            "i": 135.106,
+            "d": 0.3
+          },
+          {
+            "t": "e",
+            "i": 135.726,
+            "d": 0.02
+          },
+          {
+            "t": "a",
+            "i": 135.806,
+            "d": 0.02
+          },
+          {
+            "t": "admirável",
+            "i": 135.866,
+            "d": 0.56
+          },
+          {
+            "t": "estratégia",
+            "i": 136.446,
+            "d": 0.661
+          },
+          {
+            "t": "de",
+            "i": 137.147,
+            "d": 0.06
+          },
+          {
+            "t": "reconstrução",
+            "i": 137.267,
+            "d": 0.8
+          },
+          {
+            "t": "dos",
+            "i": 138.107,
+            "d": 0.14
+          },
+          {
+            "t": "muros,",
+            "i": 138.327,
+            "d": 0.28
+          },
+          {
+            "t": "onde",
+            "i": 139.127,
+            "d": 0.14
+          },
+          {
+            "t": "as",
+            "i": 139.307,
+            "d": 0.06
+          },
+          {
+            "t": "famílias",
+            "i": 139.407,
+            "d": 0.44
+          },
+          {
+            "t": "labutavam",
+            "i": 139.907,
+            "d": 0.6
+          },
+          {
+            "t": "com",
+            "i": 140.607,
+            "d": 0.14
+          },
+          {
+            "t": "uma",
+            "i": 140.807,
+            "d": 0.121
+          },
+          {
+            "t": "mão",
+            "i": 141.028,
+            "d": 0.16
+          },
+          {
+            "t": "segurando",
+            "i": 141.268,
+            "d": 0.4
+          },
+          {
+            "t": "a",
+            "i": 141.688,
+            "d": 0.02
+          },
+          {
+            "t": "ferramenta",
+            "i": 141.748,
+            "d": 0.5
+          },
+          {
+            "t": "e",
+            "i": 142.608,
+            "d": 0.04
+          },
+          {
+            "t": "a",
+            "i": 142.708,
+            "d": 0.02
+          },
+          {
+            "t": "outra",
+            "i": 142.848,
+            "d": 0.22
+          },
+          {
+            "t": "empunhando",
+            "i": 143.108,
+            "d": 0.48
+          },
+          {
+            "t": "a",
+            "i": 143.628,
+            "d": 0.02
+          },
+          {
+            "t": "arma,",
+            "i": 143.728,
+            "d": 0.2
+          },
+          {
+            "t": "sobrepujando",
+            "i": 144.368,
+            "d": 0.721
+          },
+          {
+            "t": "o",
+            "i": 145.109,
+            "d": 0.02
+          },
+          {
+            "t": "escárnio",
+            "i": 145.169,
+            "d": 0.54
+          },
+          {
+            "t": "e",
+            "i": 145.849,
+            "d": 0.02
+          },
+          {
+            "t": "as",
+            "i": 145.929,
+            "d": 0.08
+          },
+          {
+            "t": "emboscadas",
+            "i": 146.049,
+            "d": 0.66
+          },
+          {
+            "t": "de",
+            "i": 146.749,
+            "d": 0.08
+          },
+          {
+            "t": "Sambalate",
+            "i": 146.969,
+            "d": 0.68
+          },
+          {
+            "t": "e",
+            "i": 147.709,
+            "d": 0.02
+          },
+          {
+            "t": "Tobias",
+            "i": 147.789,
+            "d": 0.48
+          },
+          {
+            "t": "até",
+            "i": 148.75,
+            "d": 0.16
+          },
+          {
+            "t": "que",
+            "i": 149.01,
+            "d": 0.08
+          },
+          {
+            "t": "a",
+            "i": 149.11,
+            "d": 0.02
+          },
+          {
+            "t": "muralha",
+            "i": 149.17,
+            "d": 0.36
+          },
+          {
+            "t": "foi",
+            "i": 149.57,
+            "d": 0.12
+          },
+          {
+            "t": "concluída",
+            "i": 149.75,
+            "d": 0.48
+          },
+          {
+            "t": "na",
+            "i": 150.39,
+            "d": 0.08
+          },
+          {
+            "t": "impressionante",
+            "i": 150.53,
+            "d": 0.94
+          },
+          {
+            "t": "marca",
+            "i": 151.55,
+            "d": 0.34
+          },
+          {
+            "t": "de",
+            "i": 151.93,
+            "d": 0.08
+          },
+          {
+            "t": "52",
+            "i": 152.11,
+            "d": 0.921
+          },
+          {
+            "t": "dias.",
+            "i": 153.071,
+            "d": 0.3
+          },
+          {
+            "t": "A",
+            "i": 154.071,
+            "d": 0.02
+          },
+          {
+            "t": "segunda",
+            "i": 154.171,
+            "d": 0.3
+          },
+          {
+            "t": "fase,",
+            "i": 154.531,
+            "d": 0.32
+          },
+          {
+            "t": "do",
+            "i": 155.011,
+            "d": 0.06
+          },
+          {
+            "t": "capítulo",
+            "i": 155.111,
+            "d": 0.44
+          },
+          {
+            "t": "8",
+            "i": 155.671,
+            "d": 0.22
+          },
+          {
+            "t": "ao",
+            "i": 155.931,
+            "d": 0.06
+          },
+          {
+            "t": "13,",
+            "i": 156.051,
+            "d": 0.301
+          },
+          {
+            "t": "retrata",
+            "i": 156.752,
+            "d": 0.38
+          },
+          {
+            "t": "a",
+            "i": 157.172,
+            "d": 0.02
+          },
+          {
+            "t": "edificação",
+            "i": 157.232,
+            "d": 0.6
+          },
+          {
+            "t": "moral",
+            "i": 157.892,
+            "d": 0.32
+          },
+          {
+            "t": "da",
+            "i": 158.252,
+            "d": 0.08
+          },
+          {
+            "t": "sociedade:",
+            "i": 158.392,
+            "d": 0.54
+          },
+          {
+            "t": "Esdras",
+            "i": 159.912,
+            "d": 0.381
+          },
+          {
+            "t": "ergue-se",
+            "i": 160.473,
+            "d": 0.32
+          },
+          {
+            "t": "na",
+            "i": 160.853,
+            "d": 0.06
+          },
+          {
+            "t": "praça",
+            "i": 160.993,
+            "d": 0.28
+          },
+          {
+            "t": "da",
+            "i": 161.313,
+            "d": 0.08
+          },
+          {
+            "t": "Porta",
+            "i": 161.473,
+            "d": 0.3
+          },
+          {
+            "t": "das",
+            "i": 161.813,
+            "d": 0.16
+          },
+          {
+            "t": "Águas",
+            "i": 162.093,
+            "d": 0.28
+          },
+          {
+            "t": "para",
+            "i": 162.553,
+            "d": 0.16
+          },
+          {
+            "t": "ler",
+            "i": 162.813,
+            "d": 0.2
+          },
+          {
+            "t": "e",
+            "i": 163.053,
+            "d": 0.02
+          },
+          {
+            "t": "explicar",
+            "i": 163.153,
+            "d": 0.46
+          },
+          {
+            "t": "a",
+            "i": 163.653,
+            "d": 0.02
+          },
+          {
+            "t": "Lei",
+            "i": 163.753,
+            "d": 0.16
+          },
+          {
+            "t": "ao",
+            "i": 163.973,
+            "d": 0.06
+          },
+          {
+            "t": "povo,",
+            "i": 164.114,
+            "d": 0.3
+          },
+          {
+            "t": "que",
+            "i": 164.774,
+            "d": 0.08
+          },
+          {
+            "t": "chora",
+            "i": 164.974,
+            "d": 0.32
+          },
+          {
+            "t": "ao",
+            "i": 165.354,
+            "d": 0.06
+          },
+          {
+            "t": "ouvir",
+            "i": 165.454,
+            "d": 0.26
+          },
+          {
+            "t": "a",
+            "i": 165.754,
+            "d": 0.02
+          },
+          {
+            "t": "Palavra",
+            "i": 165.814,
+            "d": 0.42
+          },
+          {
+            "t": "e",
+            "i": 166.574,
+            "d": 0.02
+          },
+          {
+            "t": "depois",
+            "i": 166.634,
+            "d": 0.3
+          },
+          {
+            "t": "se",
+            "i": 166.994,
+            "d": 0.08
+          },
+          {
+            "t": "alegra",
+            "i": 167.114,
+            "d": 0.4
+          },
+          {
+            "t": "na",
+            "i": 167.574,
+            "d": 0.06
+          },
+          {
+            "t": "celebração",
+            "i": 167.694,
+            "d": 0.521
+          },
+          {
+            "t": "da",
+            "i": 168.255,
+            "d": 0.06
+          },
+          {
+            "t": "Festa",
+            "i": 168.415,
+            "d": 0.32
+          },
+          {
+            "t": "dos",
+            "i": 168.775,
+            "d": 0.1
+          },
+          {
+            "t": "Tabernáculos;",
+            "i": 168.915,
+            "d": 0.66
+          },
+          {
+            "t": "segue-se",
+            "i": 170.315,
+            "d": 0.36
+          },
+          {
+            "t": "uma",
+            "i": 170.755,
+            "d": 0.14
+          },
+          {
+            "t": "oração",
+            "i": 170.995,
+            "d": 0.36
+          },
+          {
+            "t": "histórica",
+            "i": 171.375,
+            "d": 0.521
+          },
+          {
+            "t": "sublime",
+            "i": 171.976,
+            "d": 0.44
+          },
+          {
+            "t": "de",
+            "i": 172.456,
+            "d": 0.06
+          },
+          {
+            "t": "arrependimento,",
+            "i": 172.556,
+            "d": 0.74
+          },
+          {
+            "t": "o",
+            "i": 173.696,
+            "d": 0.02
+          },
+          {
+            "t": "solene",
+            "i": 173.796,
+            "d": 0.32
+          },
+          {
+            "t": "compromisso",
+            "i": 174.176,
+            "d": 0.64
+          },
+          {
+            "t": "firmado",
+            "i": 174.896,
+            "d": 0.44
+          },
+          {
+            "t": "em",
+            "i": 175.356,
+            "d": 0.04
+          },
+          {
+            "t": "documento",
+            "i": 175.436,
+            "d": 0.401
+          },
+          {
+            "t": "escrito,",
+            "i": 175.877,
+            "d": 0.46
+          },
+          {
+            "t": "a",
+            "i": 176.817,
+            "d": 0.02
+          },
+          {
+            "t": "dedicação",
+            "i": 176.897,
+            "d": 0.54
+          },
+          {
+            "t": "jubiloso-coral",
+            "i": 177.557,
+            "d": 1.06
+          },
+          {
+            "t": "dos",
+            "i": 178.657,
+            "d": 0.14
+          },
+          {
+            "t": "muros",
+            "i": 178.857,
+            "d": 0.34
+          },
+          {
+            "t": "e",
+            "i": 179.618,
+            "d": 0.02
+          },
+          {
+            "t": "as",
+            "i": 179.698,
+            "d": 0.08
+          },
+          {
+            "t": "reformas",
+            "i": 179.818,
+            "d": 0.48
+          },
+          {
+            "t": "corajosas",
+            "i": 180.438,
+            "d": 0.8
+          },
+          {
+            "t": "de",
+            "i": 181.278,
+            "d": 0.1
+          },
+          {
+            "t": "Neemias",
+            "i": 181.418,
+            "d": 0.48
+          },
+          {
+            "t": "para",
+            "i": 182.098,
+            "d": 0.14
+          },
+          {
+            "t": "restaurar",
+            "i": 182.298,
+            "d": 0.5
+          },
+          {
+            "t": "os",
+            "i": 182.838,
+            "d": 0.08
+          },
+          {
+            "t": "dízimos",
+            "i": 182.978,
+            "d": 0.36
+          },
+          {
+            "t": "sagrados,",
+            "i": 183.398,
+            "d": 0.501
+          },
+          {
+            "t": "a",
+            "i": 184.439,
+            "d": 0.02
+          },
+          {
+            "t": "reverência",
+            "i": 184.519,
+            "d": 0.54
+          },
+          {
+            "t": "devida",
+            "i": 185.099,
+            "d": 0.4
+          },
+          {
+            "t": "ao",
+            "i": 185.539,
+            "d": 0.08
+          },
+          {
+            "t": "dia",
+            "i": 185.659,
+            "d": 0.14
+          },
+          {
+            "t": "de",
+            "i": 185.859,
+            "d": 0.06
+          },
+          {
+            "t": "sábado",
+            "i": 186.019,
+            "d": 0.38
+          },
+          {
+            "t": "e",
+            "i": 186.739,
+            "d": 0.02
+          },
+          {
+            "t": "a",
+            "i": 186.819,
+            "d": 0.04
+          },
+          {
+            "t": "pureza",
+            "i": 186.919,
+            "d": 0.381
+          },
+          {
+            "t": "familiar",
+            "i": 187.4,
+            "d": 0.54
+          },
+          {
+            "t": "do",
+            "i": 188.12,
+            "d": 0.06
+          },
+          {
+            "t": "remanescente.",
+            "i": 188.24,
+            "d": 0.66
+          }
+        ]
+      },
+      {
+        "i": 4,
+        "id": "mensagem",
+        "subtitulo": "Mensagem Central",
+        "texto": "Mensagem Central. O Livro de Neemias ecoa a declaração triunfante que animou os construtores desfalecidos: a alegria do SENHOR é a vossa força. Ele nos convoca a uma liderança íntegra, altruísta e perseverante diante das afrontas, revelando que a verdadeira cidadania do povo de Deus repousa na comunhão santa com o Criador e apontando para a Nova Jerusalém celestial, cujos muros inexpugnáveis e portas de louvor são eternamente preservados pelo Rei Jesus.",
+        "inicio": 189.8,
+        "dur": 34.44,
+        "palavras": [
+          {
+            "t": "Mensagem",
+            "i": 190.04,
+            "d": 0.62
+          },
+          {
+            "t": "Central.",
+            "i": 190.741,
+            "d": 0.38
+          },
+          {
+            "t": "O",
+            "i": 192.241,
+            "d": 0.02
+          },
+          {
+            "t": "Livro",
+            "i": 192.361,
+            "d": 0.261
+          },
+          {
+            "t": "de",
+            "i": 192.662,
+            "d": 0.08
+          },
+          {
+            "t": "Neemias",
+            "i": 192.782,
+            "d": 0.6
+          },
+          {
+            "t": "ecoa",
+            "i": 193.462,
+            "d": 0.36
+          },
+          {
+            "t": "a",
+            "i": 193.862,
+            "d": 0.04
+          },
+          {
+            "t": "declaração",
+            "i": 193.942,
+            "d": 0.581
+          },
+          {
+            "t": "triunfante",
+            "i": 194.603,
+            "d": 0.8
+          },
+          {
+            "t": "que",
+            "i": 195.503,
+            "d": 0.08
+          },
+          {
+            "t": "animou",
+            "i": 195.643,
+            "d": 0.381
+          },
+          {
+            "t": "os",
+            "i": 196.064,
+            "d": 0.08
+          },
+          {
+            "t": "construtores",
+            "i": 196.204,
+            "d": 0.78
+          },
+          {
+            "t": "desfalecidos:",
+            "i": 197.024,
+            "d": 0.761
+          },
+          {
+            "t": "a",
+            "i": 198.745,
+            "d": 0.02
+          },
+          {
+            "t": "alegria",
+            "i": 198.845,
+            "d": 0.601
+          },
+          {
+            "t": "do",
+            "i": 199.526,
+            "d": 0.08
+          },
+          {
+            "t": "SENHOR",
+            "i": 199.686,
+            "d": 0.38
+          },
+          {
+            "t": "é",
+            "i": 200.446,
+            "d": 0.02
+          },
+          {
+            "t": "a",
+            "i": 200.546,
+            "d": 0.02
+          },
+          {
+            "t": "vossa",
+            "i": 200.726,
+            "d": 0.381
+          },
+          {
+            "t": "força.",
+            "i": 201.187,
+            "d": 0.36
+          },
+          {
+            "t": "Ele",
+            "i": 202.607,
+            "d": 0.121
+          },
+          {
+            "t": "nos",
+            "i": 202.768,
+            "d": 0.12
+          },
+          {
+            "t": "convoca",
+            "i": 202.948,
+            "d": 0.56
+          },
+          {
+            "t": "a",
+            "i": 203.548,
+            "d": 0.02
+          },
+          {
+            "t": "uma",
+            "i": 203.608,
+            "d": 0.12
+          },
+          {
+            "t": "liderança",
+            "i": 203.788,
+            "d": 0.46
+          },
+          {
+            "t": "íntegra,",
+            "i": 204.368,
+            "d": 0.401
+          },
+          {
+            "t": "altruísta",
+            "i": 205.029,
+            "d": 0.6
+          },
+          {
+            "t": "e",
+            "i": 205.909,
+            "d": 0.02
+          },
+          {
+            "t": "perseverante",
+            "i": 206.029,
+            "d": 0.801
+          },
+          {
+            "t": "diante",
+            "i": 206.89,
+            "d": 0.28
+          },
+          {
+            "t": "das",
+            "i": 207.21,
+            "d": 0.14
+          },
+          {
+            "t": "afrontas,",
+            "i": 207.41,
+            "d": 0.541
+          },
+          {
+            "t": "revelando",
+            "i": 208.411,
+            "d": 0.52
+          },
+          {
+            "t": "que",
+            "i": 208.971,
+            "d": 0.08
+          },
+          {
+            "t": "a",
+            "i": 209.111,
+            "d": 0.02
+          },
+          {
+            "t": "verdadeira",
+            "i": 209.191,
+            "d": 0.641
+          },
+          {
+            "t": "cidadania",
+            "i": 209.892,
+            "d": 0.6
+          },
+          {
+            "t": "do",
+            "i": 210.572,
+            "d": 0.06
+          },
+          {
+            "t": "povo",
+            "i": 210.752,
+            "d": 0.26
+          },
+          {
+            "t": "de",
+            "i": 211.052,
+            "d": 0.08
+          },
+          {
+            "t": "Deus",
+            "i": 211.192,
+            "d": 0.221
+          },
+          {
+            "t": "repousa",
+            "i": 211.753,
+            "d": 0.46
+          },
+          {
+            "t": "na",
+            "i": 212.253,
+            "d": 0.06
+          },
+          {
+            "t": "comunhão",
+            "i": 212.373,
+            "d": 0.42
+          },
+          {
+            "t": "santa",
+            "i": 212.993,
+            "d": 0.321
+          },
+          {
+            "t": "com",
+            "i": 213.354,
+            "d": 0.12
+          },
+          {
+            "t": "o",
+            "i": 213.514,
+            "d": 0.02
+          },
+          {
+            "t": "Criador",
+            "i": 213.574,
+            "d": 0.42
+          },
+          {
+            "t": "e",
+            "i": 214.394,
+            "d": 0.02
+          },
+          {
+            "t": "apontando",
+            "i": 214.474,
+            "d": 0.581
+          },
+          {
+            "t": "para",
+            "i": 215.135,
+            "d": 0.18
+          },
+          {
+            "t": "a",
+            "i": 215.375,
+            "d": 0.02
+          },
+          {
+            "t": "Nova",
+            "i": 215.495,
+            "d": 0.34
+          },
+          {
+            "t": "Jerusalém",
+            "i": 215.895,
+            "d": 0.5
+          },
+          {
+            "t": "celestial,",
+            "i": 216.455,
+            "d": 0.501
+          },
+          {
+            "t": "cujos",
+            "i": 217.396,
+            "d": 0.3
+          },
+          {
+            "t": "muros",
+            "i": 217.776,
+            "d": 0.28
+          },
+          {
+            "t": "inexpugnáveis",
+            "i": 218.116,
+            "d": 1.081
+          },
+          {
+            "t": "e",
+            "i": 219.357,
+            "d": 0.02
+          },
+          {
+            "t": "portas",
+            "i": 219.477,
+            "d": 0.4
+          },
+          {
+            "t": "de",
+            "i": 219.917,
+            "d": 0.081
+          },
+          {
+            "t": "louvor",
+            "i": 220.058,
+            "d": 0.48
+          },
+          {
+            "t": "são",
+            "i": 220.978,
+            "d": 0.16
+          },
+          {
+            "t": "eternamente",
+            "i": 221.218,
+            "d": 0.821
+          },
+          {
+            "t": "preservados",
+            "i": 222.139,
+            "d": 0.8
+          },
+          {
+            "t": "pelo",
+            "i": 222.999,
+            "d": 0.18
+          },
+          {
+            "t": "Rei",
+            "i": 223.219,
+            "d": 0.161
+          },
+          {
+            "t": "Jesus.",
+            "i": 223.44,
+            "d": 0.4
+          }
+        ]
+      }
+    ]
+  }
 }

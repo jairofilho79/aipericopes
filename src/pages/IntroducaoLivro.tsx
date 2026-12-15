@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import BotaoVoltar from '../components/BotaoVoltar'
 import {
   IconeFones,
@@ -7,7 +7,7 @@ import {
   IconeSetaDireita,
   IconeVoltar,
 } from '../components/icones'
-import { IconePausa, IconePlay, IconeSalto } from '../components/NarracaoPlayer'
+import { IconeMusica, IconePausa, IconePlay, IconeSalto } from '../components/NarracaoPlayer'
 import { tokens } from '../lib/alinhar-narracao'
 import {
   carregarIntroducao,
@@ -17,11 +17,21 @@ import {
   type IntroducaoLivroData,
   type ManifestoIntroducao,
   type SecaoIntroducao,
+  type UnidadeManifestoIntroducao,
 } from '../lib/introducoes'
 import { formatarTempo } from '../lib/narracao-controles'
+import { useKeyboardNav } from '../lib/use-keyboard-nav'
+import { envoltoria, getTrilhaLigada, intervalosDeFala, setTrilhaLigada, type Ponto } from '../lib/trilha'
+import { encerrar, parar, reagendar, silenciar, tocar } from '../lib/trilha-pista'
+
+/** Camas próprias das introduções, uma por Testamento (publicadas junto da trilha-v1). */
+const PREFIXO_CAMA_INTRO = 'trilha-v1'
 
 export default function IntroducaoLivro() {
   const { slug } = useParams<{ slug: string }>()
+  const [searchParams] = useSearchParams()
+  const navigate = useNavigate()
+  const autoOuvir = searchParams.get('ouvir') === '1'
   const [intro, setIntro] = useState<IntroducaoLivroData | null>(null)
   const [primeiraOrdem, setPrimeiraOrdem] = useState<number | null>(null)
   const [manifesto, setManifesto] = useState<ManifestoIntroducao | null>(null)
@@ -30,6 +40,7 @@ export default function IntroducaoLivro() {
 
   // Áudio e reprodução
   const audioRef = useRef<HTMLAudioElement | null>(null)
+  const [audioSrc, setAudioSrc] = useState<string | null>(null)
   const [audioDisponivel, setAudioDisponivel] = useState<boolean | null>(null) // null = verificando
   const [tocando, setTocando] = useState(false)
   const [tempo, setTempo] = useState(0)
@@ -38,6 +49,7 @@ export default function IntroducaoLivro() {
   const [tempoArrasto, setTempoArrasto] = useState(0)
   const [secaoAtivaId, setSecaoAtivaId] = useState<string | null>(null)
   const [palavraAtiva, setPalavraAtiva] = useState<number | null>(null)
+  const [trilha, setTrilha] = useState(getTrilhaLigada)
 
   // Carrega os dados da introdução, primeira perícope e verifica o áudio
   useEffect(() => {
@@ -51,6 +63,7 @@ export default function IntroducaoLivro() {
     setSecaoAtivaId(null)
     setPalavraAtiva(null)
     setAudioDisponivel(null)
+    setAudioSrc(null)
 
     async function carregar() {
       try {
@@ -68,8 +81,15 @@ export default function IntroducaoLivro() {
           setPrimeiraOrdem(primeira.ordem)
         }
 
-        // Tenta buscar manifesto de áudio
-        const man = await carregarManifestoIntroducao(slug!, ac.signal)
+        // Tenta buscar manifesto de áudio (da API do worker ou embutido no JSON da introdução)
+        let man = await carregarManifestoIntroducao(slug!, ac.signal)
+        if (!man && dados.audio?.unidades) {
+          man = {
+            slug: dados.slug,
+            dur_total: dados.audio.duracao_segundos,
+            unidades: dados.audio.unidades,
+          }
+        }
         if (man) {
           setManifesto(man)
           if (man.dur_total > 0) {
@@ -77,14 +97,37 @@ export default function IntroducaoLivro() {
           }
         }
 
-        // Verifica existência do arquivo de áudio via HEAD
-        try {
-          const audioUrl = urlAudioIntroducao(slug!)
-          const res = await fetch(audioUrl, { method: 'HEAD', signal: ac.signal })
-          setAudioDisponivel(res.ok)
-        } catch {
-          setAudioDisponivel(false)
+        // Se o livro já tem manifesto de áudio gerado, o arquivo correspondente existe
+        let finalAudioSrc: string | null = null
+        if (dados.audio) {
+          finalAudioSrc = `${import.meta.env.BASE_URL}data/introducoes/${dados.audio.arquivo || `${slug}.m4a`}`
+        } else {
+          // Verifica existência do arquivo de áudio via HEAD (tenta API e depois estático local)
+          try {
+            const apiAudioUrl = urlAudioIntroducao(slug!)
+            const res = await fetch(apiAudioUrl, { method: 'HEAD', signal: ac.signal })
+            if (res.ok) {
+              finalAudioSrc = apiAudioUrl
+            }
+          } catch {
+            // segue para fallback local
+          }
+
+          if (!finalAudioSrc) {
+            try {
+              const localAudioUrl = `${import.meta.env.BASE_URL}data/introducoes/${slug}.m4a`
+              const resLocal = await fetch(localAudioUrl, { method: 'HEAD', signal: ac.signal })
+              if (resLocal.ok) {
+                finalAudioSrc = localAudioUrl
+              }
+            } catch {
+              // áudio não disponível
+            }
+          }
         }
+
+        setAudioSrc(finalAudioSrc)
+        setAudioDisponivel(finalAudioSrc !== null)
       } catch {
         if (!ac.signal.aborted) {
           setErro('Não foi possível carregar a introdução do livro.')
@@ -111,7 +154,7 @@ export default function IntroducaoLivro() {
     if (!intro) return []
     const contagens = intro.secoes.map((s) => ({
       id: s.id,
-      tokens: tokens(s.texto),
+      tokens: tokens(`${s.subtitulo} ${s.texto}`),
     }))
     const totalPalavras = contagens.reduce((acc, curr) => acc + curr.tokens.length, 0)
     let accInicio = 0
@@ -132,23 +175,49 @@ export default function IntroducaoLivro() {
     })
   }, [intro, duracao])
 
+  const tksCanonico = useMemo(() => tokens(intro?.titulo_canonico || ''), [intro?.titulo_canonico])
+
   // Atualização de tempo e detecção da seção / palavra ativa
   const atualizarPosicao = useCallback(
-    (t: number) => {
+    (tAudio: number) => {
       if (!intro) return
+      // Adianto de 120ms para antecipar a fala e compensar latência visual/acústica
+      const t = tAudio + 0.12
 
       // Caso 1: manifesto explícito com unidades
       if (manifesto && manifesto.unidades.length > 0) {
-        const u = manifesto.unidades.find(
-          (uni) => t >= uni.inicio && t < uni.inicio + uni.dur,
-        )
+        const unidades = manifesto.unidades
+        let u: UnidadeManifestoIntroducao | undefined
+        for (let idx = 0; idx < unidades.length; idx++) {
+          const uni = unidades[idx]
+          const proxInicio = idx < unidades.length - 1 ? unidades[idx + 1].inicio : uni.inicio + uni.dur + 5.0
+          if (t >= uni.inicio && t < proxInicio) {
+            u = uni
+            break
+          }
+        }
+
         if (u) {
-          setSecaoAtivaId(u.secao)
+          const alvoId = u.secao ?? u.id ?? null
+          setSecaoAtivaId(alvoId)
           if (u.palavras && u.palavras.length > 0) {
-            const wIdx = u.palavras.findIndex((w) => {
-              const durW = w.dur ?? w.d ?? 0.35
-              return t >= w.i && t < w.i + durW
-            })
+            let wIdx = -1
+            for (let k = 0; k < u.palavras.length; k++) {
+              const p = u.palavras[k]
+              const d = p.d ?? p.dur ?? 0.35
+              const fimPalavra = p.i + d
+              const proxInicio = k < u.palavras.length - 1 ? u.palavras[k + 1].i : fimPalavra + 0.35
+              if (t >= p.i && t < Math.max(fimPalavra, proxInicio)) {
+                wIdx = k
+                break
+              }
+            }
+            if (wIdx === -1 && t < u.palavras[0].i) {
+              wIdx = 0
+            }
+            if (wIdx === -1 && t >= u.palavras[u.palavras.length - 1].i) {
+              wIdx = u.palavras.length - 1
+            }
             setPalavraAtiva(wIdx >= 0 ? wIdx : null)
           } else {
             setPalavraAtiva(null)
@@ -157,7 +226,7 @@ export default function IntroducaoLivro() {
         }
       }
 
-      // Caso 2: alinhamento proporcional por tamanho das seções
+      // Caso 2: alinhamento proporcional por tamanho das seções (quando não há palavras)
       if (secoesIntervalos.length > 0 && duracao > 0) {
         const intSecao = secoesIntervalos.find((s) => t >= s.inicio && t < s.fim)
         if (intSecao) {
@@ -223,7 +292,7 @@ export default function IntroducaoLivro() {
     if (!audio || !duracao) return
     // Busca no manifesto
     if (manifesto) {
-      const u = manifesto.unidades.find((uni) => uni.secao === secaoId)
+      const u = manifesto.unidades.find((uni) => (uni.secao ?? uni.id) === secaoId)
       if (u) {
         audio.currentTime = u.inicio
         setTempo(u.inicio)
@@ -241,6 +310,99 @@ export default function IntroducaoLivro() {
       if (!tocando) audio.play().catch(() => {})
     }
   }
+
+  // Cama instrumental do Testamento, por baixo da narração (mesma pista das perícopes).
+  const camaIntro = intro
+    ? intro.testamento === 'vt' || intro.testamento === 'antigo'
+      ? 'introducao-vt'
+      : 'introducao-nt'
+    : null
+  const pontosCama: Ponto[] = useMemo(
+    () => {
+      if (!manifesto) return []
+      // Adapta o manifesto da introdução ao formato que a pista da trilha espera.
+      const m = {
+        ordem: 0,
+        unidades: manifesto.unidades.map((u) => ({
+          ...u,
+          palavras: u.palavras?.map((w) => ({ ...w, d: w.d ?? w.dur ?? 0.35 })),
+        })),
+      } as unknown as Parameters<typeof intervalosDeFala>[0]
+      return envoltoria(intervalosDeFala(m))
+    },
+    [manifesto],
+  )
+  useEffect(() => {
+    if (!trilha || !camaIntro || !audioDisponivel) return
+    if (!tocando) {
+      if (audioRef.current?.ended) encerrar()
+      else silenciar()
+      return
+    }
+    let vivo = true
+    void tocar(PREFIXO_CAMA_INTRO, camaIntro, pontosCama, audioRef.current?.currentTime ?? 0).then(() => {
+      if (!vivo) silenciar()
+    })
+    return () => {
+      vivo = false
+    }
+  }, [trilha, camaIntro, audioDisponivel, tocando, pontosCama])
+  useEffect(() => {
+    if (!trilha) parar()
+  }, [trilha])
+  useEffect(() => () => parar(), [slug])
+  // Seek: reancora o ducking da cama no novo ponto da narração.
+  useEffect(() => {
+    if (trilha && tocando) reagendar(pontosCama, tempo)
+    // só no seek/salto: `tempo` anda sozinho, mas reagendar é barato e idempotente
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [arrastando])
+
+  // Navegação por teclado: Seta Direita inicia leitura do livro, Seta Esquerda volta
+  const irParaComeco = useCallback(() => {
+    if (primeiraOrdem !== null) {
+      navigate(`/leitura/${primeiraOrdem}`)
+    }
+  }, [navigate, primeiraOrdem])
+
+  const voltar = useCallback(() => {
+    navigate(-1)
+  }, [navigate])
+
+  useKeyboardNav({
+    onPrev: voltar,
+    onNext: irParaComeco,
+    enabled: !carregando && intro !== null,
+  })
+
+  // Auto-play quando acessado com ?ouvir=1
+  useEffect(() => {
+    if (autoOuvir && audioDisponivel && audioRef.current && !tocando) {
+      audioRef.current
+        .play()
+        .then(() => setTocando(true))
+        .catch(() => {
+          // Autoplay pode exigir interação do usuário em certos navegadores
+        })
+    }
+  }, [autoOuvir, audioDisponivel, tocando])
+
+  // Loop de alta fidelidade (60 FPS) sincronizado com o áudio enquanto estiver tocando
+  useEffect(() => {
+    if (!tocando) return
+    let animId: number
+    const frame = () => {
+      const audio = audioRef.current
+      if (audio && !arrastando) {
+        const cur = audio.currentTime
+        atualizarPosicao(cur)
+        setTempo(cur)
+      }
+      animId = requestAnimationFrame(frame)
+    }
+    animId = requestAnimationFrame(frame)
+    return () => cancelAnimationFrame(animId)
+  }, [tocando, arrastando, atualizarPosicao])
 
   if (carregando) {
     return (
@@ -276,6 +438,9 @@ export default function IntroducaoLivro() {
     )
   }
 
+  const cabecalhoAtivo = secaoAtivaId === 'cabecalho'
+  const cabecalhoCanonicoFalando = cabecalhoAtivo && (palavraAtiva === null || palavraAtiva < tksCanonico.length)
+  const cabecalhoSubtituloFalando = cabecalhoAtivo && palavraAtiva !== null && palavraAtiva >= tksCanonico.length
   const rotaExplorar = `/explorar?livro=${encodeURIComponent(intro.livro)}`
   const linkCap1 = primeiraOrdem !== null ? `/leitura/${primeiraOrdem}` : '/explorar'
   const tempoExibido = arrastando ? tempoArrasto : tempo
@@ -287,7 +452,7 @@ export default function IntroducaoLivro() {
       {audioDisponivel && slug && (
         <audio
           ref={audioRef}
-          src={urlAudioIntroducao(slug)}
+          src={audioSrc || urlAudioIntroducao(slug)}
           preload="metadata"
           onPlay={() => setTocando(true)}
           onPause={() => setTocando(false)}
@@ -325,7 +490,7 @@ export default function IntroducaoLivro() {
       </div>
 
       {/* Cabeçalho Canônico Nobre */}
-      <header className="introducao-header">
+      <header className="introducao-header" data-fala-id="cabecalho">
         <div className="introducao-meta">
           <span className="introducao-testamento">
             {intro.testamento === 'vt' || intro.testamento === 'antigo'
@@ -335,8 +500,14 @@ export default function IntroducaoLivro() {
           <span className="introducao-meta-sep" aria-hidden="true">·</span>
           <span className="introducao-abbrev">{intro.abbrev}</span>
         </div>
-        <h1 className="introducao-titulo-canonico">{intro.titulo_canonico}</h1>
-        <p className="introducao-subtitulo-obra">{intro.titulo_introducao}</p>
+        {/* A narração abre com "título canônico. título da introdução." — cada título
+            acende com brilho dourado e leve aumento quando falado (sem sublinhado de palavra). */}
+        <h1 className={`introducao-titulo-canonico${cabecalhoCanonicoFalando ? ' heading-speaking' : ''}`}>
+          {intro.titulo_canonico}
+        </h1>
+        <p className={`introducao-subtitulo-obra${cabecalhoSubtituloFalando ? ' heading-speaking' : ''}`}>
+          {intro.titulo_introducao}
+        </p>
       </header>
 
       {/* Player de Narração em Áudio */}
@@ -407,6 +578,21 @@ export default function IntroducaoLivro() {
               >
                 <IconeSalto direcao="frente" />
               </button>
+
+              <button
+                type="button"
+                className="narracao-doca-btn narracao-doca-trilha"
+                aria-pressed={trilha}
+                aria-label={trilha ? 'Desligar música de fundo' : 'Ligar música de fundo'}
+                title={trilha ? 'Música de fundo ligada' : 'Música de fundo desligada'}
+                onClick={() => {
+                  const novo = !trilha
+                  setTrilha(novo)
+                  setTrilhaLigada(novo)
+                }}
+              >
+                <IconeMusica ligada={trilha} />
+              </button>
             </div>
           </div>
         )}
@@ -423,49 +609,45 @@ export default function IntroducaoLivro() {
 
       {/* Os 4 Blocos da Introdução */}
       <main className="introducao-corpo">
-        {intro.secoes.map((secao: SecaoIntroducao, idx: number) => {
+        {intro.secoes.map((secao: SecaoIntroducao) => {
           const ativa = secaoAtivaId === secao.id
-          const tks = tokens(secao.texto)
-
+          const tksTitulo = tokens(secao.subtitulo)
+          const tksTexto = tokens(secao.texto)
+          const nTitulo = tksTitulo.length
+          // O título ganha brilho dourado e leve aumento enquanto falado; depois a luz passa para o corpo.
+          const tituloFalando = ativa && (palavraAtiva === null || palavraAtiva < nTitulo)
+          const textoFalando = ativa && palavraAtiva !== null && palavraAtiva >= nTitulo
+          const palavraAtivaCorpo = textoFalando ? palavraAtiva - nTitulo : null
           return (
             <section
               key={secao.id}
               id={`secao-${secao.id}`}
-              className={`introducao-bloco ${ativa ? 'secao-ativa' : ''}`}
+              className={`introducao-estrofe${ativa ? ' secao-ativa' : ''}`}
               data-secao-id={secao.id}
+              data-fala-id={secao.id}
             >
-              <header className="introducao-bloco-cabecalho">
-                <span className="introducao-bloco-numero">Pilar {idx + 1}</span>
+              <h2 className={`introducao-estrofe-titulo${tituloFalando ? ' heading-speaking' : ''}`}>
                 <button
                   type="button"
-                  className={`introducao-bloco-titulo-btn ${ativa ? 'heading-speaking' : ''}`}
+                  className="introducao-estrofe-titulo-btn"
                   onClick={() => pularParaSecao(secao.id)}
-                  title="Ouvir a partir desta seção"
+                  title="Ouvir a partir daqui"
                 >
-                  <h2 className="introducao-bloco-titulo">{secao.subtitulo}</h2>
+                  {secao.subtitulo}
                 </button>
-              </header>
-
-              <div className={`prose introducao-bloco-texto ${ativa ? 'prose-speaking' : ''}`}>
-                <p>
-                  {!ativa ? (
-                    secao.texto
-                  ) : (
-                    <>
-                      {tks.map((tk, k) => (
-                        <span
-                          key={k}
-                          data-w={k}
-                          className={palavraAtiva === k ? 'word-speaking' : undefined}
-                        >
-                          {tk}
-                          {k < tks.length - 1 ? ' ' : ''}
-                        </span>
-                      ))}
-                    </>
-                  )}
-                </p>
-              </div>
+              </h2>
+              <p className={`prose introducao-estrofe-texto${textoFalando ? ' prose-speaking' : ''}`}>
+                {tksTexto.map((tk, k) => (
+                  <span
+                    key={k}
+                    data-w={k}
+                    className={textoFalando && palavraAtivaCorpo === k ? 'word-speaking' : undefined}
+                  >
+                    {tk}
+                    {k < tksTexto.length - 1 ? ' ' : ''}
+                  </span>
+                ))}
+              </p>
             </section>
           )
         })}

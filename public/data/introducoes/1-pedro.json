@@ -26,5 +26,2079 @@
       "subtitulo": "Mensagem Central",
       "texto": "A Primeira Epístola de Pedro nos assegura que a esperança cristã não é uma ilusão incerta, mas uma âncora viva e inabalável alicerçada na vitória do Cristo ressurreto."
     }
-  ]
+  ],
+  "audio": {
+    "arquivo": "1-pedro.m4a",
+    "duracao_segundos": 190.84,
+    "duracao_minutos": 4,
+    "voz": "Algenib",
+    "modelo": "gemini-3.8-flash-tts",
+    "unidades": [
+      {
+        "i": 0,
+        "id": "cabecalho",
+        "subtitulo": "Primeira Epístola Universal do Apóstolo Pedro",
+        "texto": "Primeira Epístola Universal do Apóstolo Pedro. Introdução à Primeira Epístola de Pedro.",
+        "inicio": 0,
+        "dur": 7.4,
+        "palavras": [
+          {
+            "t": "Primeira",
+            "i": 0.221,
+            "d": 0.541
+          },
+          {
+            "t": "Epístola",
+            "i": 0.842,
+            "d": 0.682
+          },
+          {
+            "t": "Universal",
+            "i": 1.584,
+            "d": 0.602
+          },
+          {
+            "t": "do",
+            "i": 2.427,
+            "d": 0.08
+          },
+          {
+            "t": "Apóstolo",
+            "i": 2.587,
+            "d": 0.662
+          },
+          {
+            "t": "Pedro.",
+            "i": 3.309,
+            "d": 0.321
+          },
+          {
+            "t": "Introdução",
+            "i": 4.572,
+            "d": 0.702
+          },
+          {
+            "t": "à",
+            "i": 5.375,
+            "d": 0.02
+          },
+          {
+            "t": "Primeira",
+            "i": 5.495,
+            "d": 0.421
+          },
+          {
+            "t": "Epístola",
+            "i": 5.976,
+            "d": 0.522
+          },
+          {
+            "t": "de",
+            "i": 6.538,
+            "d": 0.08
+          },
+          {
+            "t": "Pedro.",
+            "i": 6.658,
+            "d": 0.301
+          }
+        ]
+      },
+      {
+        "i": 1,
+        "id": "etimologia",
+        "subtitulo": "O Título Canônico e Significado Etimológico",
+        "texto": "O Título Canônico e Significado Etimológico. O título canônico consagra o nome grego Petros, termo equivalente ao aramaico Kefa, que significa “pedra” ou “rocha” — o nome profético conferido pelo próprio Senhor Jesus ao discípulo Simão no momento de sua confissão messiânica. A designação de epístola universal reflete seu alcance pastoral abrangente, destinada originalmente às comunidades espalhadas pelas províncias da Ásia Menor, a quem o apóstolo chama afetuosamente de peregrinos da dispersão e herdeiros eleitos da graça de Deus.",
+        "inicio": 8,
+        "dur": 36.24,
+        "palavras": [
+          {
+            "t": "O",
+            "i": 8.26,
+            "d": 0.02
+          },
+          {
+            "t": "Título",
+            "i": 8.38,
+            "d": 0.32
+          },
+          {
+            "t": "Canônico",
+            "i": 8.74,
+            "d": 0.561
+          },
+          {
+            "t": "e",
+            "i": 9.521,
+            "d": 0.02
+          },
+          {
+            "t": "Significado",
+            "i": 9.641,
+            "d": 0.68
+          },
+          {
+            "t": "Etimológico.",
+            "i": 10.361,
+            "d": 0.761
+          },
+          {
+            "t": "O",
+            "i": 12.042,
+            "d": 0.02
+          },
+          {
+            "t": "título",
+            "i": 12.122,
+            "d": 0.28
+          },
+          {
+            "t": "canônico",
+            "i": 12.442,
+            "d": 0.521
+          },
+          {
+            "t": "consagra",
+            "i": 13.043,
+            "d": 0.54
+          },
+          {
+            "t": "o",
+            "i": 13.643,
+            "d": 0.02
+          },
+          {
+            "t": "nome",
+            "i": 13.723,
+            "d": 0.18
+          },
+          {
+            "t": "grego",
+            "i": 13.963,
+            "d": 0.3
+          },
+          {
+            "t": "Petros,",
+            "i": 14.404,
+            "d": 0.42
+          },
+          {
+            "t": "termo",
+            "i": 15.184,
+            "d": 0.22
+          },
+          {
+            "t": "equivalente",
+            "i": 15.464,
+            "d": 0.54
+          },
+          {
+            "t": "ao",
+            "i": 16.044,
+            "d": 0.06
+          },
+          {
+            "t": "aramaico",
+            "i": 16.144,
+            "d": 0.501
+          },
+          {
+            "t": "Kefa,",
+            "i": 16.885,
+            "d": 0.28
+          },
+          {
+            "t": "que",
+            "i": 17.785,
+            "d": 0.08
+          },
+          {
+            "t": "significa",
+            "i": 17.925,
+            "d": 0.521
+          },
+          {
+            "t": "“pedra”",
+            "i": 18.706,
+            "d": 0.34
+          },
+          {
+            "t": "ou",
+            "i": 19.326,
+            "d": 0.06
+          },
+          {
+            "t": "“rocha”",
+            "i": 19.486,
+            "d": 0.321
+          },
+          {
+            "t": "—",
+            "i": 19.807,
+            "d": 0.0
+          },
+          {
+            "t": "o",
+            "i": 20.467,
+            "d": 0.02
+          },
+          {
+            "t": "nome",
+            "i": 20.527,
+            "d": 0.16
+          },
+          {
+            "t": "profético",
+            "i": 20.727,
+            "d": 0.62
+          },
+          {
+            "t": "conferido",
+            "i": 21.387,
+            "d": 0.461
+          },
+          {
+            "t": "pelo",
+            "i": 21.888,
+            "d": 0.16
+          },
+          {
+            "t": "próprio",
+            "i": 22.208,
+            "d": 0.38
+          },
+          {
+            "t": "Senhor",
+            "i": 22.628,
+            "d": 0.28
+          },
+          {
+            "t": "Jesus",
+            "i": 22.968,
+            "d": 0.38
+          },
+          {
+            "t": "ao",
+            "i": 23.509,
+            "d": 0.08
+          },
+          {
+            "t": "discípulo",
+            "i": 23.649,
+            "d": 0.46
+          },
+          {
+            "t": "Simão",
+            "i": 24.189,
+            "d": 0.3
+          },
+          {
+            "t": "no",
+            "i": 24.829,
+            "d": 0.08
+          },
+          {
+            "t": "momento",
+            "i": 24.949,
+            "d": 0.421
+          },
+          {
+            "t": "de",
+            "i": 25.39,
+            "d": 0.08
+          },
+          {
+            "t": "sua",
+            "i": 25.53,
+            "d": 0.12
+          },
+          {
+            "t": "confissão",
+            "i": 25.71,
+            "d": 0.52
+          },
+          {
+            "t": "messiânica.",
+            "i": 26.27,
+            "d": 0.58
+          },
+          {
+            "t": "A",
+            "i": 27.751,
+            "d": 0.02
+          },
+          {
+            "t": "designação",
+            "i": 27.831,
+            "d": 0.62
+          },
+          {
+            "t": "de",
+            "i": 28.531,
+            "d": 0.1
+          },
+          {
+            "t": "epístola",
+            "i": 28.811,
+            "d": 0.501
+          },
+          {
+            "t": "universal",
+            "i": 29.372,
+            "d": 0.54
+          },
+          {
+            "t": "reflete",
+            "i": 30.252,
+            "d": 0.461
+          },
+          {
+            "t": "seu",
+            "i": 30.773,
+            "d": 0.14
+          },
+          {
+            "t": "alcance",
+            "i": 30.933,
+            "d": 0.38
+          },
+          {
+            "t": "pastoral",
+            "i": 31.373,
+            "d": 0.4
+          },
+          {
+            "t": "abrangente,",
+            "i": 31.813,
+            "d": 0.56
+          },
+          {
+            "t": "destinada",
+            "i": 32.754,
+            "d": 0.52
+          },
+          {
+            "t": "originalmente",
+            "i": 33.394,
+            "d": 0.66
+          },
+          {
+            "t": "às",
+            "i": 34.094,
+            "d": 0.08
+          },
+          {
+            "t": "comunidades",
+            "i": 34.214,
+            "d": 0.601
+          },
+          {
+            "t": "espalhadas",
+            "i": 34.855,
+            "d": 0.58
+          },
+          {
+            "t": "pelas",
+            "i": 35.495,
+            "d": 0.22
+          },
+          {
+            "t": "províncias",
+            "i": 35.735,
+            "d": 0.481
+          },
+          {
+            "t": "da",
+            "i": 36.256,
+            "d": 0.06
+          },
+          {
+            "t": "Ásia",
+            "i": 36.396,
+            "d": 0.2
+          },
+          {
+            "t": "Menor,",
+            "i": 36.616,
+            "d": 0.3
+          },
+          {
+            "t": "a",
+            "i": 37.436,
+            "d": 0.02
+          },
+          {
+            "t": "quem",
+            "i": 37.536,
+            "d": 0.16
+          },
+          {
+            "t": "o",
+            "i": 37.736,
+            "d": 0.02
+          },
+          {
+            "t": "apóstolo",
+            "i": 37.816,
+            "d": 0.481
+          },
+          {
+            "t": "chama",
+            "i": 38.357,
+            "d": 0.22
+          },
+          {
+            "t": "afetuosamente",
+            "i": 38.737,
+            "d": 0.84
+          },
+          {
+            "t": "de",
+            "i": 39.657,
+            "d": 0.101
+          },
+          {
+            "t": "peregrinos",
+            "i": 40.138,
+            "d": 0.64
+          },
+          {
+            "t": "da",
+            "i": 40.818,
+            "d": 0.06
+          },
+          {
+            "t": "dispersão",
+            "i": 40.938,
+            "d": 0.56
+          },
+          {
+            "t": "e",
+            "i": 41.899,
+            "d": 0.02
+          },
+          {
+            "t": "herdeiros",
+            "i": 41.979,
+            "d": 0.56
+          },
+          {
+            "t": "eleitos",
+            "i": 42.619,
+            "d": 0.46
+          },
+          {
+            "t": "da",
+            "i": 43.119,
+            "d": 0.06
+          },
+          {
+            "t": "graça",
+            "i": 43.239,
+            "d": 0.281
+          },
+          {
+            "t": "de",
+            "i": 43.56,
+            "d": 0.06
+          },
+          {
+            "t": "Deus.",
+            "i": 43.66,
+            "d": 0.24
+          }
+        ]
+      },
+      {
+        "i": 2,
+        "id": "contexto",
+        "subtitulo": "Autoria e Propósito Teológico",
+        "texto": "Autoria e Propósito Teológico. Composta pelo apóstolo Pedro com a cooperação de Silvano por volta dos anos 63 a 64 da nossa era, a carta foi remetida a partir de “Babilônia”, designação simbólica utilizada pelos primeiros cristãos para identificar a capital do Império Romano. Os destinatários enfrentavam zombaria pública, calúnias e a hostilidade social de um império idólatra. O propósito teológico da epístola é infundir nos corações uma viva esperança fundamentada na ressurreição de Cristo. Pedro ensina que as provações presentes, longe de significarem abandono, funcionam como fornalha purificadora para demonstrar o valor inestimável da fé, exortando os crentes a viverem com santidade irrepreensível como nação santa e povo de propriedade exclusiva de Deus.",
+        "inicio": 44.84,
+        "dur": 53.56,
+        "palavras": [
+          {
+            "t": "Autoria",
+            "i": 45.16,
+            "d": 0.58
+          },
+          {
+            "t": "e",
+            "i": 45.8,
+            "d": 0.02
+          },
+          {
+            "t": "Propósito",
+            "i": 45.9,
+            "d": 0.681
+          },
+          {
+            "t": "Teológico.",
+            "i": 46.621,
+            "d": 0.6
+          },
+          {
+            "t": "Composta",
+            "i": 48.341,
+            "d": 0.541
+          },
+          {
+            "t": "pelo",
+            "i": 48.922,
+            "d": 0.14
+          },
+          {
+            "t": "apóstolo",
+            "i": 49.102,
+            "d": 0.44
+          },
+          {
+            "t": "Pedro",
+            "i": 49.602,
+            "d": 0.32
+          },
+          {
+            "t": "com",
+            "i": 50.162,
+            "d": 0.1
+          },
+          {
+            "t": "a",
+            "i": 50.282,
+            "d": 0.04
+          },
+          {
+            "t": "cooperação",
+            "i": 50.382,
+            "d": 0.68
+          },
+          {
+            "t": "de",
+            "i": 51.122,
+            "d": 0.08
+          },
+          {
+            "t": "Silvano",
+            "i": 51.282,
+            "d": 0.501
+          },
+          {
+            "t": "por",
+            "i": 52.003,
+            "d": 0.12
+          },
+          {
+            "t": "volta",
+            "i": 52.163,
+            "d": 0.24
+          },
+          {
+            "t": "dos",
+            "i": 52.443,
+            "d": 0.12
+          },
+          {
+            "t": "anos",
+            "i": 52.603,
+            "d": 0.16
+          },
+          {
+            "t": "63",
+            "i": 52.803,
+            "d": 0.76
+          },
+          {
+            "t": "a",
+            "i": 53.623,
+            "d": 0.02
+          },
+          {
+            "t": "64",
+            "i": 53.683,
+            "d": 0.801
+          },
+          {
+            "t": "da",
+            "i": 54.524,
+            "d": 0.06
+          },
+          {
+            "t": "nossa",
+            "i": 54.644,
+            "d": 0.22
+          },
+          {
+            "t": "era,",
+            "i": 54.944,
+            "d": 0.16
+          },
+          {
+            "t": "a",
+            "i": 55.644,
+            "d": 0.02
+          },
+          {
+            "t": "carta",
+            "i": 55.744,
+            "d": 0.26
+          },
+          {
+            "t": "foi",
+            "i": 56.044,
+            "d": 0.14
+          },
+          {
+            "t": "remetida",
+            "i": 56.224,
+            "d": 0.56
+          },
+          {
+            "t": "a",
+            "i": 56.844,
+            "d": 0.04
+          },
+          {
+            "t": "partir",
+            "i": 56.925,
+            "d": 0.34
+          },
+          {
+            "t": "de",
+            "i": 57.325,
+            "d": 0.1
+          },
+          {
+            "t": "“Babilônia”,",
+            "i": 57.605,
+            "d": 0.58
+          },
+          {
+            "t": "designação",
+            "i": 58.685,
+            "d": 0.62
+          },
+          {
+            "t": "simbólica",
+            "i": 59.385,
+            "d": 0.601
+          },
+          {
+            "t": "utilizada",
+            "i": 60.046,
+            "d": 0.52
+          },
+          {
+            "t": "pelos",
+            "i": 60.626,
+            "d": 0.24
+          },
+          {
+            "t": "primeiros",
+            "i": 60.906,
+            "d": 0.38
+          },
+          {
+            "t": "cristãos",
+            "i": 61.306,
+            "d": 0.48
+          },
+          {
+            "t": "para",
+            "i": 62.126,
+            "d": 0.141
+          },
+          {
+            "t": "identificar",
+            "i": 62.307,
+            "d": 0.56
+          },
+          {
+            "t": "a",
+            "i": 62.887,
+            "d": 0.02
+          },
+          {
+            "t": "capital",
+            "i": 62.947,
+            "d": 0.48
+          },
+          {
+            "t": "do",
+            "i": 63.467,
+            "d": 0.06
+          },
+          {
+            "t": "Império",
+            "i": 63.587,
+            "d": 0.36
+          },
+          {
+            "t": "Romano.",
+            "i": 63.987,
+            "d": 0.34
+          },
+          {
+            "t": "Os",
+            "i": 65.448,
+            "d": 0.1
+          },
+          {
+            "t": "destinatários",
+            "i": 65.588,
+            "d": 0.66
+          },
+          {
+            "t": "enfrentavam",
+            "i": 66.288,
+            "d": 0.62
+          },
+          {
+            "t": "zombaria",
+            "i": 67.028,
+            "d": 0.44
+          },
+          {
+            "t": "pública,",
+            "i": 67.528,
+            "d": 0.461
+          },
+          {
+            "t": "calúnias",
+            "i": 68.249,
+            "d": 0.64
+          },
+          {
+            "t": "e",
+            "i": 69.249,
+            "d": 0.02
+          },
+          {
+            "t": "a",
+            "i": 69.329,
+            "d": 0.02
+          },
+          {
+            "t": "hostilidade",
+            "i": 69.409,
+            "d": 0.64
+          },
+          {
+            "t": "social",
+            "i": 70.109,
+            "d": 0.421
+          },
+          {
+            "t": "de",
+            "i": 70.59,
+            "d": 0.08
+          },
+          {
+            "t": "um",
+            "i": 70.69,
+            "d": 0.06
+          },
+          {
+            "t": "império",
+            "i": 70.77,
+            "d": 0.34
+          },
+          {
+            "t": "idólatra.",
+            "i": 71.13,
+            "d": 0.46
+          },
+          {
+            "t": "O",
+            "i": 72.77,
+            "d": 0.02
+          },
+          {
+            "t": "propósito",
+            "i": 72.85,
+            "d": 0.621
+          },
+          {
+            "t": "teológico",
+            "i": 73.531,
+            "d": 0.52
+          },
+          {
+            "t": "da",
+            "i": 74.091,
+            "d": 0.04
+          },
+          {
+            "t": "epístola",
+            "i": 74.191,
+            "d": 0.52
+          },
+          {
+            "t": "é",
+            "i": 75.011,
+            "d": 0.02
+          },
+          {
+            "t": "infundir",
+            "i": 75.091,
+            "d": 0.5
+          },
+          {
+            "t": "nos",
+            "i": 75.631,
+            "d": 0.121
+          },
+          {
+            "t": "corações",
+            "i": 75.772,
+            "d": 0.54
+          },
+          {
+            "t": "uma",
+            "i": 76.472,
+            "d": 0.14
+          },
+          {
+            "t": "viva",
+            "i": 76.792,
+            "d": 0.34
+          },
+          {
+            "t": "esperança",
+            "i": 77.212,
+            "d": 0.58
+          },
+          {
+            "t": "fundamentada",
+            "i": 77.852,
+            "d": 0.821
+          },
+          {
+            "t": "na",
+            "i": 78.733,
+            "d": 0.06
+          },
+          {
+            "t": "ressurreição",
+            "i": 78.833,
+            "d": 0.48
+          },
+          {
+            "t": "de",
+            "i": 79.353,
+            "d": 0.06
+          },
+          {
+            "t": "Cristo.",
+            "i": 79.473,
+            "d": 0.34
+          },
+          {
+            "t": "Pedro",
+            "i": 80.653,
+            "d": 0.26
+          },
+          {
+            "t": "ensina",
+            "i": 80.953,
+            "d": 0.381
+          },
+          {
+            "t": "que",
+            "i": 81.434,
+            "d": 0.08
+          },
+          {
+            "t": "as",
+            "i": 81.554,
+            "d": 0.1
+          },
+          {
+            "t": "provações",
+            "i": 81.694,
+            "d": 0.46
+          },
+          {
+            "t": "presentes,",
+            "i": 82.174,
+            "d": 0.54
+          },
+          {
+            "t": "longe",
+            "i": 83.054,
+            "d": 0.32
+          },
+          {
+            "t": "de",
+            "i": 83.414,
+            "d": 0.06
+          },
+          {
+            "t": "significarem",
+            "i": 83.534,
+            "d": 0.641
+          },
+          {
+            "t": "abandono,",
+            "i": 84.255,
+            "d": 0.52
+          },
+          {
+            "t": "funcionam",
+            "i": 85.115,
+            "d": 0.48
+          },
+          {
+            "t": "como",
+            "i": 85.675,
+            "d": 0.18
+          },
+          {
+            "t": "fornalha",
+            "i": 85.955,
+            "d": 0.541
+          },
+          {
+            "t": "purificadora",
+            "i": 86.556,
+            "d": 0.68
+          },
+          {
+            "t": "para",
+            "i": 87.516,
+            "d": 0.14
+          },
+          {
+            "t": "demonstrar",
+            "i": 87.696,
+            "d": 0.62
+          },
+          {
+            "t": "o",
+            "i": 88.376,
+            "d": 0.02
+          },
+          {
+            "t": "valor",
+            "i": 88.436,
+            "d": 0.28
+          },
+          {
+            "t": "inestimável",
+            "i": 88.896,
+            "d": 0.821
+          },
+          {
+            "t": "da",
+            "i": 89.757,
+            "d": 0.06
+          },
+          {
+            "t": "fé,",
+            "i": 89.897,
+            "d": 0.1
+          },
+          {
+            "t": "exortando",
+            "i": 90.617,
+            "d": 0.46
+          },
+          {
+            "t": "os",
+            "i": 91.117,
+            "d": 0.06
+          },
+          {
+            "t": "crentes",
+            "i": 91.237,
+            "d": 0.44
+          },
+          {
+            "t": "a",
+            "i": 91.738,
+            "d": 0.02
+          },
+          {
+            "t": "viverem",
+            "i": 91.798,
+            "d": 0.32
+          },
+          {
+            "t": "com",
+            "i": 92.158,
+            "d": 0.16
+          },
+          {
+            "t": "santidade",
+            "i": 92.358,
+            "d": 0.6
+          },
+          {
+            "t": "irrepreensível",
+            "i": 93.078,
+            "d": 1.04
+          },
+          {
+            "t": "como",
+            "i": 94.459,
+            "d": 0.18
+          },
+          {
+            "t": "nação",
+            "i": 94.759,
+            "d": 0.28
+          },
+          {
+            "t": "santa",
+            "i": 95.139,
+            "d": 0.34
+          },
+          {
+            "t": "e",
+            "i": 95.719,
+            "d": 0.02
+          },
+          {
+            "t": "povo",
+            "i": 95.879,
+            "d": 0.3
+          },
+          {
+            "t": "de",
+            "i": 96.219,
+            "d": 0.06
+          },
+          {
+            "t": "propriedade",
+            "i": 96.319,
+            "d": 0.66
+          },
+          {
+            "t": "exclusiva",
+            "i": 97.059,
+            "d": 0.621
+          },
+          {
+            "t": "de",
+            "i": 97.72,
+            "d": 0.08
+          },
+          {
+            "t": "Deus.",
+            "i": 97.84,
+            "d": 0.26
+          }
+        ]
+      },
+      {
+        "i": 3,
+        "id": "estrutura",
+        "subtitulo": "Estrutura e Grandes Movimentos",
+        "texto": "Estrutura e Grandes Movimentos. A carta se desenvolve em três movimentos de profunda consolação e discipulado. O primeiro movimento, do capítulo 1 ao capítulo 2 até o versículo 10, celebra a grandeza da salvação eterna — guardada nos céus pelo poder divino — e convoca a comunidade à sobriedade e reverência, lembrando que fomos resgatados pelo precioso sangue de Cristo para sermos sacerdócio real. O segundo movimento, do versículo 11 do capítulo 2 até o final do capítulo 3, orienta os cristãos sobre o testemunho público na sociedade: ensina a conduta digna diante das autoridades, a integridade nas relações de trabalho e a nobreza no lar, mostrando que suportar a aflição com mansidão é seguir as pegadas do Salvador. O terceiro movimento, nos capítulos 4 e 5, instrui os fiéis sobre o uso generoso dos dons espirituais em tempos de crise, renova o ânimo diante do fogo da provação e exorta os pastores ao cuidado humilde do rebanho, resistindo vigilantes ao adversário sob a mão soberana de Deus.",
+        "inicio": 99,
+        "dur": 76.84,
+        "palavras": [
+          {
+            "t": "Estrutura",
+            "i": 99.3,
+            "d": 0.62
+          },
+          {
+            "t": "e",
+            "i": 100.42,
+            "d": 0.02
+          },
+          {
+            "t": "Grandes",
+            "i": 100.58,
+            "d": 0.381
+          },
+          {
+            "t": "Movimentos.",
+            "i": 101.021,
+            "d": 0.6
+          },
+          {
+            "t": "A",
+            "i": 102.481,
+            "d": 0.02
+          },
+          {
+            "t": "carta",
+            "i": 102.561,
+            "d": 0.26
+          },
+          {
+            "t": "se",
+            "i": 102.901,
+            "d": 0.08
+          },
+          {
+            "t": "desenvolve",
+            "i": 103.021,
+            "d": 0.56
+          },
+          {
+            "t": "em",
+            "i": 103.621,
+            "d": 0.06
+          },
+          {
+            "t": "três",
+            "i": 103.841,
+            "d": 0.26
+          },
+          {
+            "t": "movimentos",
+            "i": 104.161,
+            "d": 0.661
+          },
+          {
+            "t": "de",
+            "i": 105.022,
+            "d": 0.12
+          },
+          {
+            "t": "profunda",
+            "i": 105.242,
+            "d": 0.66
+          },
+          {
+            "t": "consolação",
+            "i": 105.962,
+            "d": 0.7
+          },
+          {
+            "t": "e",
+            "i": 106.682,
+            "d": 0.02
+          },
+          {
+            "t": "discipulado.",
+            "i": 106.762,
+            "d": 0.6
+          },
+          {
+            "t": "O",
+            "i": 108.683,
+            "d": 0.02
+          },
+          {
+            "t": "primeiro",
+            "i": 108.743,
+            "d": 0.28
+          },
+          {
+            "t": "movimento,",
+            "i": 109.063,
+            "d": 0.46
+          },
+          {
+            "t": "do",
+            "i": 109.903,
+            "d": 0.08
+          },
+          {
+            "t": "capítulo",
+            "i": 110.083,
+            "d": 0.42
+          },
+          {
+            "t": "1",
+            "i": 110.683,
+            "d": 0.44
+          },
+          {
+            "t": "ao",
+            "i": 111.183,
+            "d": 0.08
+          },
+          {
+            "t": "capítulo",
+            "i": 111.343,
+            "d": 0.42
+          },
+          {
+            "t": "2",
+            "i": 111.823,
+            "d": 0.36
+          },
+          {
+            "t": "até",
+            "i": 112.363,
+            "d": 0.141
+          },
+          {
+            "t": "o",
+            "i": 112.584,
+            "d": 0.02
+          },
+          {
+            "t": "versículo",
+            "i": 112.644,
+            "d": 0.5
+          },
+          {
+            "t": "10,",
+            "i": 113.184,
+            "d": 0.22
+          },
+          {
+            "t": "celebra",
+            "i": 114.084,
+            "d": 0.34
+          },
+          {
+            "t": "a",
+            "i": 114.524,
+            "d": 0.02
+          },
+          {
+            "t": "grandeza",
+            "i": 114.624,
+            "d": 0.6
+          },
+          {
+            "t": "da",
+            "i": 115.284,
+            "d": 0.06
+          },
+          {
+            "t": "salvação",
+            "i": 115.424,
+            "d": 0.42
+          },
+          {
+            "t": "eterna",
+            "i": 115.884,
+            "d": 0.36
+          },
+          {
+            "t": "—",
+            "i": 116.244,
+            "d": 0.0
+          },
+          {
+            "t": "guardada",
+            "i": 116.765,
+            "d": 0.48
+          },
+          {
+            "t": "nos",
+            "i": 117.285,
+            "d": 0.12
+          },
+          {
+            "t": "céus",
+            "i": 117.485,
+            "d": 0.32
+          },
+          {
+            "t": "pelo",
+            "i": 117.865,
+            "d": 0.18
+          },
+          {
+            "t": "poder",
+            "i": 118.125,
+            "d": 0.4
+          },
+          {
+            "t": "divino",
+            "i": 118.565,
+            "d": 0.42
+          },
+          {
+            "t": "—",
+            "i": 118.985,
+            "d": 0.0
+          },
+          {
+            "t": "e",
+            "i": 119.465,
+            "d": 0.02
+          },
+          {
+            "t": "convoca",
+            "i": 119.525,
+            "d": 0.48
+          },
+          {
+            "t": "a",
+            "i": 120.045,
+            "d": 0.02
+          },
+          {
+            "t": "comunidade",
+            "i": 120.085,
+            "d": 0.621
+          },
+          {
+            "t": "à",
+            "i": 120.866,
+            "d": 0.02
+          },
+          {
+            "t": "sobriedade",
+            "i": 121.066,
+            "d": 0.8
+          },
+          {
+            "t": "e",
+            "i": 122.026,
+            "d": 0.02
+          },
+          {
+            "t": "reverência,",
+            "i": 122.126,
+            "d": 0.62
+          },
+          {
+            "t": "lembrando",
+            "i": 123.286,
+            "d": 0.4
+          },
+          {
+            "t": "que",
+            "i": 123.766,
+            "d": 0.1
+          },
+          {
+            "t": "fomos",
+            "i": 123.966,
+            "d": 0.301
+          },
+          {
+            "t": "resgatados",
+            "i": 124.307,
+            "d": 0.7
+          },
+          {
+            "t": "pelo",
+            "i": 125.047,
+            "d": 0.16
+          },
+          {
+            "t": "precioso",
+            "i": 125.287,
+            "d": 0.78
+          },
+          {
+            "t": "sangue",
+            "i": 126.227,
+            "d": 0.3
+          },
+          {
+            "t": "de",
+            "i": 126.567,
+            "d": 0.06
+          },
+          {
+            "t": "Cristo",
+            "i": 126.707,
+            "d": 0.38
+          },
+          {
+            "t": "para",
+            "i": 127.567,
+            "d": 0.14
+          },
+          {
+            "t": "sermos",
+            "i": 127.807,
+            "d": 0.321
+          },
+          {
+            "t": "sacerdócio",
+            "i": 128.348,
+            "d": 0.82
+          },
+          {
+            "t": "real.",
+            "i": 129.208,
+            "d": 0.26
+          },
+          {
+            "t": "O",
+            "i": 130.448,
+            "d": 0.02
+          },
+          {
+            "t": "segundo",
+            "i": 130.548,
+            "d": 0.44
+          },
+          {
+            "t": "movimento,",
+            "i": 131.028,
+            "d": 0.52
+          },
+          {
+            "t": "do",
+            "i": 131.949,
+            "d": 0.08
+          },
+          {
+            "t": "versículo",
+            "i": 132.129,
+            "d": 0.5
+          },
+          {
+            "t": "11",
+            "i": 132.649,
+            "d": 0.48
+          },
+          {
+            "t": "do",
+            "i": 133.249,
+            "d": 0.06
+          },
+          {
+            "t": "capítulo",
+            "i": 133.349,
+            "d": 0.42
+          },
+          {
+            "t": "2",
+            "i": 133.829,
+            "d": 0.26
+          },
+          {
+            "t": "até",
+            "i": 134.429,
+            "d": 0.3
+          },
+          {
+            "t": "o",
+            "i": 134.809,
+            "d": 0.02
+          },
+          {
+            "t": "final",
+            "i": 134.889,
+            "d": 0.24
+          },
+          {
+            "t": "do",
+            "i": 135.169,
+            "d": 0.04
+          },
+          {
+            "t": "capítulo",
+            "i": 135.229,
+            "d": 0.421
+          },
+          {
+            "t": "3,",
+            "i": 135.73,
+            "d": 0.26
+          },
+          {
+            "t": "orienta",
+            "i": 136.61,
+            "d": 0.44
+          },
+          {
+            "t": "os",
+            "i": 137.11,
+            "d": 0.08
+          },
+          {
+            "t": "cristãos",
+            "i": 137.23,
+            "d": 0.46
+          },
+          {
+            "t": "sobre",
+            "i": 137.83,
+            "d": 0.24
+          },
+          {
+            "t": "o",
+            "i": 138.13,
+            "d": 0.02
+          },
+          {
+            "t": "testemunho",
+            "i": 138.21,
+            "d": 0.44
+          },
+          {
+            "t": "público",
+            "i": 138.73,
+            "d": 0.36
+          },
+          {
+            "t": "na",
+            "i": 139.13,
+            "d": 0.06
+          },
+          {
+            "t": "sociedade:",
+            "i": 139.27,
+            "d": 0.561
+          },
+          {
+            "t": "ensina",
+            "i": 140.551,
+            "d": 0.4
+          },
+          {
+            "t": "a",
+            "i": 141.171,
+            "d": 0.02
+          },
+          {
+            "t": "conduta",
+            "i": 141.331,
+            "d": 0.38
+          },
+          {
+            "t": "digna",
+            "i": 141.811,
+            "d": 0.38
+          },
+          {
+            "t": "diante",
+            "i": 142.291,
+            "d": 0.32
+          },
+          {
+            "t": "das",
+            "i": 142.651,
+            "d": 0.14
+          },
+          {
+            "t": "autoridades,",
+            "i": 142.831,
+            "d": 0.761
+          },
+          {
+            "t": "a",
+            "i": 144.092,
+            "d": 0.02
+          },
+          {
+            "t": "integridade",
+            "i": 144.172,
+            "d": 0.7
+          },
+          {
+            "t": "nas",
+            "i": 144.952,
+            "d": 0.16
+          },
+          {
+            "t": "relações",
+            "i": 145.152,
+            "d": 0.44
+          },
+          {
+            "t": "de",
+            "i": 145.612,
+            "d": 0.08
+          },
+          {
+            "t": "trabalho",
+            "i": 145.732,
+            "d": 0.52
+          },
+          {
+            "t": "e",
+            "i": 146.552,
+            "d": 0.02
+          },
+          {
+            "t": "a",
+            "i": 146.712,
+            "d": 0.02
+          },
+          {
+            "t": "nobreza",
+            "i": 146.772,
+            "d": 0.501
+          },
+          {
+            "t": "no",
+            "i": 147.313,
+            "d": 0.08
+          },
+          {
+            "t": "lar,",
+            "i": 147.433,
+            "d": 0.16
+          },
+          {
+            "t": "mostrando",
+            "i": 148.133,
+            "d": 0.5
+          },
+          {
+            "t": "que",
+            "i": 149.033,
+            "d": 0.1
+          },
+          {
+            "t": "suportar",
+            "i": 149.193,
+            "d": 0.66
+          },
+          {
+            "t": "a",
+            "i": 149.893,
+            "d": 0.02
+          },
+          {
+            "t": "aflição",
+            "i": 149.973,
+            "d": 0.52
+          },
+          {
+            "t": "com",
+            "i": 150.573,
+            "d": 0.14
+          },
+          {
+            "t": "mansidão",
+            "i": 150.813,
+            "d": 0.601
+          },
+          {
+            "t": "é",
+            "i": 151.814,
+            "d": 0.04
+          },
+          {
+            "t": "seguir",
+            "i": 151.974,
+            "d": 0.38
+          },
+          {
+            "t": "as",
+            "i": 152.414,
+            "d": 0.1
+          },
+          {
+            "t": "pegadas",
+            "i": 152.614,
+            "d": 0.54
+          },
+          {
+            "t": "do",
+            "i": 153.194,
+            "d": 0.08
+          },
+          {
+            "t": "Salvador.",
+            "i": 153.334,
+            "d": 0.46
+          },
+          {
+            "t": "O",
+            "i": 155.335,
+            "d": 0.02
+          },
+          {
+            "t": "terceiro",
+            "i": 155.415,
+            "d": 0.48
+          },
+          {
+            "t": "movimento,",
+            "i": 155.955,
+            "d": 0.5
+          },
+          {
+            "t": "nos",
+            "i": 156.675,
+            "d": 0.14
+          },
+          {
+            "t": "capítulos",
+            "i": 156.875,
+            "d": 0.52
+          },
+          {
+            "t": "4",
+            "i": 157.495,
+            "d": 0.42
+          },
+          {
+            "t": "e",
+            "i": 157.975,
+            "d": 0.02
+          },
+          {
+            "t": "5,",
+            "i": 158.135,
+            "d": 0.26
+          },
+          {
+            "t": "instrui",
+            "i": 158.976,
+            "d": 0.46
+          },
+          {
+            "t": "os",
+            "i": 159.496,
+            "d": 0.08
+          },
+          {
+            "t": "fiéis",
+            "i": 159.656,
+            "d": 0.36
+          },
+          {
+            "t": "sobre",
+            "i": 160.176,
+            "d": 0.24
+          },
+          {
+            "t": "o",
+            "i": 160.456,
+            "d": 0.02
+          },
+          {
+            "t": "uso",
+            "i": 160.576,
+            "d": 0.2
+          },
+          {
+            "t": "generoso",
+            "i": 160.816,
+            "d": 0.58
+          },
+          {
+            "t": "dos",
+            "i": 161.436,
+            "d": 0.14
+          },
+          {
+            "t": "dons",
+            "i": 161.616,
+            "d": 0.18
+          },
+          {
+            "t": "espirituais",
+            "i": 161.836,
+            "d": 0.701
+          },
+          {
+            "t": "em",
+            "i": 162.597,
+            "d": 0.06
+          },
+          {
+            "t": "tempos",
+            "i": 162.757,
+            "d": 0.32
+          },
+          {
+            "t": "de",
+            "i": 163.137,
+            "d": 0.08
+          },
+          {
+            "t": "crise,",
+            "i": 163.337,
+            "d": 0.36
+          },
+          {
+            "t": "renova",
+            "i": 164.377,
+            "d": 0.52
+          },
+          {
+            "t": "o",
+            "i": 164.997,
+            "d": 0.02
+          },
+          {
+            "t": "ânimo",
+            "i": 165.137,
+            "d": 0.26
+          },
+          {
+            "t": "diante",
+            "i": 165.497,
+            "d": 0.32
+          },
+          {
+            "t": "do",
+            "i": 165.837,
+            "d": 0.08
+          },
+          {
+            "t": "fogo",
+            "i": 166.077,
+            "d": 0.281
+          },
+          {
+            "t": "da",
+            "i": 166.378,
+            "d": 0.08
+          },
+          {
+            "t": "provação",
+            "i": 166.498,
+            "d": 0.52
+          },
+          {
+            "t": "e",
+            "i": 167.578,
+            "d": 0.02
+          },
+          {
+            "t": "exorta",
+            "i": 167.678,
+            "d": 0.48
+          },
+          {
+            "t": "os",
+            "i": 168.198,
+            "d": 0.08
+          },
+          {
+            "t": "pastores",
+            "i": 168.338,
+            "d": 0.52
+          },
+          {
+            "t": "ao",
+            "i": 169.258,
+            "d": 0.1
+          },
+          {
+            "t": "cuidado",
+            "i": 169.418,
+            "d": 0.34
+          },
+          {
+            "t": "humilde",
+            "i": 169.798,
+            "d": 0.381
+          },
+          {
+            "t": "do",
+            "i": 170.219,
+            "d": 0.06
+          },
+          {
+            "t": "rebanho,",
+            "i": 170.339,
+            "d": 0.36
+          },
+          {
+            "t": "resistindo",
+            "i": 171.259,
+            "d": 0.64
+          },
+          {
+            "t": "vigilantes",
+            "i": 171.959,
+            "d": 0.68
+          },
+          {
+            "t": "ao",
+            "i": 172.679,
+            "d": 0.06
+          },
+          {
+            "t": "adversário",
+            "i": 172.779,
+            "d": 0.62
+          },
+          {
+            "t": "sob",
+            "i": 173.94,
+            "d": 0.18
+          },
+          {
+            "t": "a",
+            "i": 174.2,
+            "d": 0.02
+          },
+          {
+            "t": "mão",
+            "i": 174.3,
+            "d": 0.16
+          },
+          {
+            "t": "soberana",
+            "i": 174.56,
+            "d": 0.52
+          },
+          {
+            "t": "de",
+            "i": 175.14,
+            "d": 0.08
+          },
+          {
+            "t": "Deus.",
+            "i": 175.26,
+            "d": 0.24
+          }
+        ]
+      },
+      {
+        "i": 4,
+        "id": "mensagem",
+        "subtitulo": "Mensagem Central",
+        "texto": "Mensagem Central. A Primeira Epístola de Pedro nos assegura que a esperança cristã não é uma ilusão incerta, mas uma âncora viva e inabalável alicerçada na vitória do Cristo ressurreto.",
+        "inicio": 176.44,
+        "dur": 14.4,
+        "palavras": [
+          {
+            "t": "Mensagem",
+            "i": 176.7,
+            "d": 0.641
+          },
+          {
+            "t": "Central.",
+            "i": 177.421,
+            "d": 0.381
+          },
+          {
+            "t": "A",
+            "i": 178.643,
+            "d": 0.02
+          },
+          {
+            "t": "Primeira",
+            "i": 178.763,
+            "d": 0.461
+          },
+          {
+            "t": "Epístola",
+            "i": 179.244,
+            "d": 0.441
+          },
+          {
+            "t": "de",
+            "i": 179.725,
+            "d": 0.06
+          },
+          {
+            "t": "Pedro",
+            "i": 179.865,
+            "d": 0.34
+          },
+          {
+            "t": "nos",
+            "i": 180.385,
+            "d": 0.141
+          },
+          {
+            "t": "assegura",
+            "i": 180.566,
+            "d": 0.48
+          },
+          {
+            "t": "que",
+            "i": 181.086,
+            "d": 0.061
+          },
+          {
+            "t": "a",
+            "i": 181.187,
+            "d": 0.02
+          },
+          {
+            "t": "esperança",
+            "i": 181.227,
+            "d": 0.52
+          },
+          {
+            "t": "cristã",
+            "i": 181.807,
+            "d": 0.321
+          },
+          {
+            "t": "não",
+            "i": 182.448,
+            "d": 0.121
+          },
+          {
+            "t": "é",
+            "i": 182.629,
+            "d": 0.02
+          },
+          {
+            "t": "uma",
+            "i": 182.729,
+            "d": 0.14
+          },
+          {
+            "t": "ilusão",
+            "i": 182.929,
+            "d": 0.501
+          },
+          {
+            "t": "incerta,",
+            "i": 183.51,
+            "d": 0.521
+          },
+          {
+            "t": "mas",
+            "i": 184.511,
+            "d": 0.301
+          },
+          {
+            "t": "uma",
+            "i": 184.992,
+            "d": 0.16
+          },
+          {
+            "t": "âncora",
+            "i": 185.272,
+            "d": 0.381
+          },
+          {
+            "t": "viva",
+            "i": 185.873,
+            "d": 0.421
+          },
+          {
+            "t": "e",
+            "i": 186.494,
+            "d": 0.02
+          },
+          {
+            "t": "inabalável",
+            "i": 186.614,
+            "d": 0.841
+          },
+          {
+            "t": "alicerçada",
+            "i": 187.876,
+            "d": 0.661
+          },
+          {
+            "t": "na",
+            "i": 188.597,
+            "d": 0.06
+          },
+          {
+            "t": "vitória",
+            "i": 188.717,
+            "d": 0.581
+          },
+          {
+            "t": "do",
+            "i": 189.458,
+            "d": 0.08
+          },
+          {
+            "t": "Cristo",
+            "i": 189.658,
+            "d": 0.301
+          },
+          {
+            "t": "ressurreto.",
+            "i": 190.019,
+            "d": 0.541
+          }
+        ]
+      }
+    ]
+  }
 }

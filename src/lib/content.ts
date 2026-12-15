@@ -122,6 +122,44 @@ export function posicaoNoLivro(
   return { n: i + 1, m: doLivro.length }
 }
 
+export type ProximoPasso =
+  | { tipo: 'pericope'; ordem: number }
+  | { tipo: 'introducao'; livro: string; slug: string; primeiraOrdem: number }
+  | null
+
+/**
+ * Determina o próximo passo canônico na esteira de leitura.
+ * Se a perícope atual for a última do seu livro, o próximo passo aponta
+ * para a introdução histórica e teológica do próximo livro da Bíblia.
+ * Ao final do último livro da Bíblia (Apocalipse), devolve `null`.
+ */
+export function proximoPassoDeLeitura(
+  all: PericopeIndex[],
+  ordem: number,
+): ProximoPasso {
+  const peri = all.find((p) => p.ordem === ordem)
+  if (!peri) return null
+  const pos = posicaoNoLivro(all, peri.livro, ordem)
+  if (pos && pos.n === pos.m) {
+    const livros = Array.from(new Set(all.map((p) => p.livro)))
+    const idx = livros.indexOf(peri.livro)
+    if (idx >= 0 && idx < livros.length - 1) {
+      const proxLivro = livros[idx + 1]
+      const primeiraDoProx = all.find((p) => p.livro === proxLivro)
+      return {
+        tipo: 'introducao',
+        livro: proxLivro,
+        slug: livroSlug(proxLivro),
+        primeiraOrdem: primeiraDoProx?.ordem ?? 0,
+      }
+    }
+    // Fim da Bíblia (última perícope de Apocalipse)
+    return null
+  }
+  const prox = proximaNoTestamento(all, ordem)
+  return prox != null ? { tipo: 'pericope', ordem: prox } : null
+}
+
 function matchesBook(p: PericopeIndex, livroOrAbbrev: string): boolean {
   return p.livro === livroOrAbbrev || p.abbrev === livroOrAbbrev
 }
