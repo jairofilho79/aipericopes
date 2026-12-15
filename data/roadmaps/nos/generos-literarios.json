@@ -1,0 +1,28 @@
+{
+  "slug": "generos-literarios",
+  "trilhaSlug": "fundamentos",
+  "estagio": 0,
+  "perguntaGuia": "Um salmo, um provérbio e uma carta se leem do mesmo jeito?",
+  "tituloMapa": "Gêneros Literários da Bíblia",
+  "eixo": "metodo",
+  "triageTier": "habilidade",
+  "eraIds": [],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: três textos, três contratos de leitura", "texto": "O Salmo 1 abre com uma imagem de árvore plantada junto a ribeiros: é poesia orante, feita para ser rezada e cantada, não um relatório botânico nem uma promessa automática a ser cobrada. Provérbios abre com um pai ensinando um filho: \"o temor do Senhor é o princípio do conhecimento\" — é sabedoria prática, regra geral sobre como a vida costuma funcionar, não garantia matemática. Marcos abre como um mensageiro correndo: \"Eis que envio o meu anjo diante de ti\" — narrativa urgente, com pressa no verbo. Três aberturas, três gêneros, três jeitos legítimos de ler. Quem lê um provérbio como se fosse promessa, ou um salmo como se fosse lei, escuta o texto errado mesmo com a Bíblia na mão." },
+    { "id": "ler", "subtitulo": "Ler: o que cada gênero pede de você", "texto": "Narrativa (Gênesis, Evangelhos, Atos) pede que você acompanhe a cena: quem age, o que muda, onde o narrador elogia ou critica. Lei pede atenção à aliança: para quem foi dada, em que situação, o que protege. Poesia e salmos pedem que você deixe a imagem trabalhar — e ore o texto, inclusive quando ele reclama. Sabedoria (Provérbios, Eclesiastes) pede prudência: são conselhos testados pela vida, não contratos assinados. Cartas pedem que se localizem o remetente, os destinatários e o problema concreto daquela igreja — muito do que Paulo manda faz sentido como resposta a uma confusão específica. Profecia pede que se volte ao tempo do profeta antes de pensar no nosso. Apocalíptica pede símbolos lidos com calma, sem pressa de decifrar datas." },
+    { "id": "pesar", "subtitulo": "Pesar: respeitar o gênero é respeitar o autor", "texto": "Ignorar o gênero é a forma mais comum de fazer a Bíblia dizer o que ela não disse. Um provérbio transformado em promessa vira culpa quando a vida não coopera; uma hipérbole poética lida como relatório vira ciência forçada; um salmo de lamento ignorado como \"falta de fé\" silencia metade do saltério. A pergunta prática é sempre: que tipo de texto é este, e que tipo de resposta ele pede de mim — obediência, oração, prudência, confiança, arrependimento? Quando você sabe em que gênero está pisando, a Bíblia fica mais clara, não mais difícil." }
+  ],
+  "notasOriginais": [
+    { "idioma": "hebraico", "termoOriginal": "מָשָׁל", "transliteracao": "mashal", "traducaoLiteral": "provérbio, comparação, sentença", "esclarecimento": "Provérbios 1:1 apresenta o livro como mishlei — sentenças comparativas de sabedoria. Um mashal é uma regra da vida observada com atenção, não uma garantia solene: ele ensina o caminho típico, e o próprio livro (Eclesiastes) lembra que a vida real é mais tortuosa.", "mitoComum": "Ler todo provérbio como promessa pessoal de Deus. A maior parte é instrução de pai sábio sobre tendências da vida.", "fonteLexica": "STEPBible TBESH H4912" },
+    { "idioma": "hebraico", "termoOriginal": "תְּהִלָּה", "transliteracao": "tehillah", "traducaoLiteral": "louvor, salmo", "esclarecimento": "O livro dos Salmos se chama Tehillim, \"louvores\", no hebraico — mas um terço dele é lamento e súplica. Louvor, na Bíblia, inclui reclamar com Deus em oração; o saltério ensina os dois movimentos.", "fonteLexica": "STEPBible TBESH H8416" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 3047, "papel": "ancora", "porQueLer": "Salmo 1: poesia orante em imagem de árvore e palha — leia como oração meditada, não como relatório." },
+    { "ordem": 1105, "papel": "ancora", "porQueLer": "Provérbios 1: a abertura declara o gênero: instrução de sabedoria, com o temor do Senhor como fundamento." },
+    { "ordem": 1748, "papel": "ancora", "porQueLer": "Marcos 1: narrativa veloz, verbo no presente corrido — o gênero Evangelho por dentro, sem rodeios." }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "Das suas leituras recentes, qual texto talvez você tenha lido com o gênero errado? O que muda quando o lê do jeito que ele pede?",
+  "proximoNoSlug": "ponte-entre-mundos"
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "alianca-e-fidelidade",
+  "trilhaSlug": "fundamentos",
+  "estagio": 1,
+  "perguntaGuia": "O que é uma \"aliança\" na Bíblia — e por que ela é diferente de um contrato comercial?",
+  "tituloMapa": "Aliança e Amor Fiel (Chesed)",
+  "eixo": "diacronico",
+  "triageTier": "essencial",
+  "eraIds": ["era-02-patriarcas", "era-03-exodo-deserto"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: Deus passa sozinho entre os animais partidos", "texto": "Em Gênesis 15, no mundo antigo, uma aliança solene era selada partindo animais ao meio e os dois lados passando entre as metades — como quem diz: \"que me aconteça o mesmo se eu quebrar isto\". O espanto da cena é que só Deus passa: a tocha fumegante e o forno aceso entre os pedaços, enquanto Abrão dorme. A promessa não depende da força do parceiro humano para se manter; Deus se compromete consigo mesmo. Aliança bíblica não é negócio entre iguais que trocam vantagens: é Deus se ligando a um povo que não pode garantir nada, e assumindo o peso da fidelidade." },
+    { "id": "ler", "subtitulo": "Ler: amor fiel que não é sentimento, é compromisso teimoso", "texto": "A palavra que volta sem parar nas alianças é chesed: amor fiel, lealdade que permanece. Quando Israel sai do Egito e chega ao Sinai, Deus se apresenta como o Deus que \"guarda a aliança e a misericórdia até mil gerações\" (Dt 7:9). Chesed não é um arrebol de sentimento nem barganha: é a decisão teimosa de continuar ligado, guardando a promessa mesmo quando o outro quebra. Por isso Jeremias, séculos depois, pode prometer uma nova aliança em que Deus escreve a sua lei no coração — não porque o povo ficou mais forte, mas porque a fidelidade de Deus continua a mesma, agora aplicada por dentro." },
+    { "id": "pesar", "subtitulo": "Pesar: mais que contrato, menos que posse", "texto": "Um contrato comercial protege as duas partes; se um lado falha, o contrato se dissolve. A aliança bíblica funciona ao contrário: o lado forte se compromete a não dissolver, e o lado fraco é chamado a confiar e corresponder — não a pagar para merecer a permanência. Isso explica por que a Bíblia pode falar de juízo dentro da aliança sem que ela acabe: o castigo de Deus é disciplina de um aliado fiel, não despejo de um sócio. E é por isso que, no centro da fé cristã, a última ceia é chamada de \"nova aliança no meu sangue\": a mesma fidelidade teimosa de Gênesis 15, agora selada de forma definitiva." }
+  ],
+  "notasOriginais": [
+    { "idioma": "hebraico", "termoOriginal": "בְּרִית", "transliteracao": "berit", "traducaoLiteral": "aliança, pacto", "esclarecimento": "A palavra para aliança — a mesma usada quando Deus \"corta\" uma berit com Abraão. Cortar aliança era ritual solene com animais partidos; Deus assume sobre si a sanção do juramento, o que faz da promessa algo que nem a infidelidade humana pode desfazer.", "fonteLexica": "STEPBible TBESH H1285" },
+    { "idioma": "hebraico", "termoOriginal": "חֶסֶד", "transliteracao": "chesed", "traducaoLiteral": "amor fiel, lealdade, misericórdia", "esclarecimento": "Chesed é o amor que não desiste: aparece centenas de vezes (\"a tua misericórdia dura para sempre\" nos salmos). Não é sentimento passageiro nem cálculo: é a fidelidade de quem se ligou e permanece ligado. Quando a Bíblia diz que Deus é cheio de chesed, está dizendo que ele não larga o seu povo.", "mitoComum": "Ler chesed como mera emoção ou como \"perdão automático\". É compromisso ativo e teimoso de permanecer — que inclui disciplinar, resgatar e recomeçar.", "fonteLexica": "STEPBible TBESH H2617" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 17, "papel": "fundamento_at", "porQueLer": "Gênesis 15: Deus sozinho passa entre os animais partidos — a aliança garantida pelo próprio Deus." },
+    { "ordem": 118, "papel": "fundamento_at", "porQueLer": "Êxodo 19: a aliança do Sinai, com Deus se apresentando como quem já libertou antes de pedir obediência." },
+    { "ordem": 1285, "papel": "cumprimento_nt", "porQueLer": "Jeremias 31: a promessa da nova aliança, lei escrita no coração — releitura que o NT assumirá para si." }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "Você tem vivido com Deus mais como contrato (\"se eu cumprir, ele cumpre\") ou como aliança? O que muda entre os dois modos?",
+  "proximoNoSlug": "exodo-e-sentido-da-lei"
+}

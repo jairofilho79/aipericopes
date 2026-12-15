@@ -1,0 +1,28 @@
+{
+  "slug": "etica-do-reino-e-fruto",
+  "trilhaSlug": "fundamentos",
+  "estagio": 4,
+  "perguntaGuia": "Como vive no dia a dia quem segue Jesus — entre a culpa legalista e o \"vale tudo\"?",
+  "tituloMapa": "Sermão do Monte e Fruto do Espírito",
+  "eixo": "sincronico",
+  "triageTier": "essencial",
+  "eraIds": ["era-10-jesus", "era-11-igreja-primitiva"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: o sermão começa com bem-aventuranças, não com ameaças", "texto": "O Sermão do Monte abre com nove ditos de felicidade: \"bem-aventurados os pobres de espírito, os que choram, os mansos, os que têm fome e sede de justiça\" (Mt 5:3-6). Só depois vêm sal e luz, o aprofundamento da Lei (não só não matar, mas não irar-se sem causa; não só não adulterar, mas não cobiçar), e o contraste com a justiça dos escribas e fariseus — uma justiça de aparência. A estrutura ensina sozinha: o Reino não é um novo código penal mais apertado, mas uma vida transformada a partir de dentro, onde a obediência brota daquela felicidade de quem já pertence ao Rei." },
+    { "id": "ler", "subtitulo": "Ler: o fruto lista o caráter, não os feitos", "texto": "Gálatas 5 faz o par: \"as obras da carne\" são manifestas — impureza, idolatria, inimizades, ira, discórdias — produtos fabricáveis; \"o fruto do Espírito\" é um só, com nove rostos: amor, alegria, paz, longanimidade, benignidade, bondade, fé, mansidão, temperança (Gl 5:19-23). Repare no que a lista não contém: não são atos heroicos nem realizações, são qualidades de pessoa. E termina com a frase que amarra as duas metades do sermão e da carta: \"contra estas não há lei\". A ética do Reino não dispensa a obediência — ela a desloca da conformidade externa para o caráter renovado pelo Espírito." },
+    { "id": "pesar", "subtitulo": "Pesar: entre o legalismo que adoece e o \"vale tudo\" que dissolve", "texto": "O legalismo mede a fé por regras visíveis e produz culpa sem transformação: a justiça dos fariseus que Jesus critica. O \"vale tudo\" usa a liberdade para soltar o desejo: a carne que Paulo lista como obra. O caminho do Reino recusa os dois: sal e luz no mundo (Mt 5:13-16) — presença que preserva e ilumina, não fiscalização nem ausência. Quem segue Jesus vive as bem-aventuranças como identidade recebida e, a partir dela, ama inimigos, ora em segredo, perdoa dívidas e busca primeiro o Reino. A ética cristã não é um fardo a mais: é a forma que a liberdade dos filhos de Deus assume no dia a dia." }
+  ],
+  "notasOriginais": [
+    { "idioma": "grego", "termoOriginal": "μακάριος", "transliteracao": "makarios", "traducaoLiteral": "bem-aventurado, feliz, afortunado", "esclarecimento": "A palavra repetida nove vezes nas bem-aventuranças. Makarios descreve a condição de quem está na relação certa com Deus — abençoado onde está, não por sentir-se bem. Jesus declara felizes justamente os que o mundo chamaria de perdidos: pobres, chorosos, mansos, perseguidos.", "fonteLexica": "STEPBible TBESG G3107" },
+    { "idioma": "grego", "termoOriginal": "ἐγκράτεια", "transliteracao": "enkrateia", "traducaoLiteral": "domínio próprio, temperança", "esclarecimento": "A última qualidade do fruto (Gl 5:23). Enkrateia é força contida: quem a tem governa os próprios impulsos. Traduzida às vezes como \"temperança\", a palavra grega não é abstinência de tudo, mas autogoverno — o oposto do \"vale tudo\" e do legalismo igualmente.", "fonteLexica": "STEPBible TBESG G1466" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 1610, "papel": "ancora", "porQueLer": "Mateus 5:1-12: as bem-aventuranças — a identidade do povo do Reino antes de qualquer imperativo." },
+    { "ordem": 1611, "papel": "ancora", "porQueLer": "Mateus 5:13-16: sal da terra e luz do mundo — a presença pública de quem pertence ao Reino." },
+    { "ordem": 2334, "papel": "aplicacao", "porQueLer": "Gálatas 5:16-26: andar no Espírito produz o fruto em vez das obras da carne — a mecânica diária da ética do Reino." }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "Qual bem-aventurança parece mais difícil de declarar verdadeira sobre a sua vida hoje — e o que o fruto do Espírito diria sobre ela?",
+  "proximoNoSlug": "sofrimento-justica-oracao"
+}

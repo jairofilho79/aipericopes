@@ -1,0 +1,34 @@
+{
+  "slug": "o-que-e-a-igreja",
+  "trilhaSlug": "fundamentos",
+  "estagio": 4,
+  "perguntaGuia": "A igreja é um prédio, um evento de domingo ou um povo — e por que caminhar sozinho não funciona?",
+  "tituloMapa": "O Povo da Nova Aliança (Igreja)",
+  "eixo": "sincronico",
+  "triageTier": "secundario",
+  "eraIds": ["era-11-igreja-primitiva"],
+  "minutosEstimados": 6,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: em Pentecostes nasce um povo, não um auditório", "texto": "Atos 2 termina com uma descrição que nenhum manual de eventos capturaria: perseveravam na doutrina dos apóstolos, na comunhão, no partir do pão e nas orações; vendiam bens e repartiam conforme a necessidade; de casa em casa partiam o pão com alegria. O prédio não aparece — porque a igreja, no NT, não é o lugar onde o culto acontece, mas as pessoas em quem o Espírito habita. Paulo chama os próprios crentes de \"templo do Deus vivo\" (2Co 6:16) e de corpo, com membros diferentes e indispensáveis uns aos outros (1Co 12). Um povo, não um evento: o domingo é a reunião do povo, não a definição dele." },
+    { "id": "ler", "subtitulo": "Ler: reconciliados uns com os outros porque reconciliados com Deus", "texto": "Efésios 2:11-18 usa uma imagem política forte: judeus e gentios eram \"estrangeiros\", sem cidadania, \"sem Deus no mundo\"; em Cristo, os dois foram reconciliados com Deus \"em um só corpo\" pela cruz — a parede de inimizade derrubada. E Efésios 4 tira a consequência: \"um só corpo e um só Espírito... um só Senhor, uma só fé, um só batismo\" — e cada membro recebe um dom para edificar os demais. Caminhar sozinho não funciona porque a fé cristã foi desenhada como corpo: ninguém se vê inteiro de fora, ninguém tem todos os dons, ninguém cresce sem ser confrontado e sustentado por irmãos. O isolamento espiritual adoece justamente o que a igreja foi feita para curar." },
+    { "id": "pesar", "subtitulo": "Pesar: onde cristãos fiéis divergem — e onde não divergem", "texto": "Sobre o essência da igreja há convergência histórica ampla: povo chamado e reconciliado em Cristo, edificando-se mutuamente, sob a Palavra e os sacramentos/ordenanças do evangelho. Sobre formas de governo (episcopal, presbiteriano, congregacional) e sobre o batismo (sujeitos e modo), tradições fiéis às Escrituras chegam a conclusões distintas a partir dos mesmos textos — o bloco \"Leituras lado a lado\" abaixo resume cada lado com respeito. O que nenhum lado sustenta é a igreja como plateia de consumidores: onde o povo não se edifica, não se corrige e não se reparte, falta o que Atos 2 descreve como o sinal do nascimento." }
+  ],
+  "notasOriginais": [
+    { "idioma": "grego", "termoOriginal": "ἐκκλησία", "transliteracao": "ekklēsia", "traducaoLiteral": "assembleia, chamada para fora", "esclarecimento": "O termo para igreja. Ekklesia era, no grego comum, a assembleia de cidadãos convocada — e na Septuaginta, a congregação de Israel convocada por Deus. A igreja é um povo convocado: existe porque foi chamado, não porque se reuniu por afinidade.", "fonteLexica": "STEPBible TBESG G1577" },
+    { "idioma": "grego", "termoOriginal": "βάπτισμα", "transliteracao": "baptisma", "traducaoLiteral": "batismo, imersão", "esclarecimento": "A palavra do \"um só batismo\" de Ef 4:5. Baptisma, do grego baptizō (mergulhar), nomeia o rito de entrada no povo de Deus. As tradições divergem sobre sujeitos e modo (ver Leituras lado a lado) — o NT mantém a unidade do rito como marca do corpo.", "fonteLexica": "STEPBible TBESG G908" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 2091, "papel": "ancora", "porQueLer": "Atos 2:14-36: Pedro de pé, o povo nasce na praça — e o sermão funda a igreja sobre Cristo crucificado e ressurreto." },
+    { "ordem": 2341, "papel": "ancora", "porQueLer": "Efésios 2:11-18: de estrangeiros a um só corpo — a parede de inimizade derrubada pela cruz é a definição prática da igreja." },
+    { "ordem": 2345, "papel": "aplicacao", "porQueLer": "Efésios 4:1-16: um corpo, um batismo, dons para edificar — por que caminhar sozinho não funciona." }
+  ],
+  "leiturasLadoALado": [
+    { "tradicao": "Governo episcopal / presbiteriano / congregacional", "resumoBiblico": "Tradições históricas distintas leem os mesmos textos (At 14:23; 20:28; Tt 1:5; Fp 1:1) e divergem: bispos com autoridade sobre assembleias locais; presbíteros em concílios representativos; ou autonomia da congregação local sob os oficiais que ela mesmo reconhece. Todas sustentam, em comum, liderança pastoral, disciplina liberal nas Escrituras e a unidade do corpo (Ef 4:11-16). O roadmap não decreta vencedor: recomenda ler cada tradição na sua fonte e reconhecer irmãos fiéis onde Cristo é confessado como Senhor.", "pericopesOrdem": [2091, 2345] },
+    { "tradicao": "Batismo de crentes / batismo de filhos de crentes", "resumoBiblico": "Igrejas credobatistas argumentam que o NT liga o batismo à fé professada e ao arrependimento (At 2:38; 8:12), batizando por imersão quem crê. Igrejas pedobatistas argumentam à luz da aliança: filhos de crentes são santos e herdeiros da promessa (1Co 7:14; Gn 17), e batizá-los corresponde à circuncisão como sinal da aliança. Ambas reconhecem um só batismo como marca de entrada no povo de Cristo (Ef 4:5) e divergem sobre sujeitos e modo — tema Nível 2 da triagem, onde a caridade manda.", "pericopesOrdem": [2345] }
+  ],
+  "vozesFieis": [
+    { "autor": "João Crisóstomo", "era": "séc. IV", "obra": "Homilias sobre Atos", "excerto": "Onde dois ou três estão reunidos, ali está a igreja — não pelo lugar, mas pelo povo que o Espírito une.", "ressalva": "Paráfrase do argumento homilético de Crisóstomo sobre Atos: a igreja é definida pelo povo reunido pelo Espírito, não pelo edifício." }
+  ],
+  "perguntaReflexaoOpcional": "Em que medida você tem vivido a igreja como povo (edificar, repartir, ser corrigido) e não só como evento a que assiste?",
+  "proximoNoSlug": "etica-do-reino-e-fruto"
+}

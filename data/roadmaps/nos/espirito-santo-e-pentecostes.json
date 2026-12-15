@@ -1,0 +1,28 @@
+{
+  "slug": "espirito-santo-e-pentecostes",
+  "trilhaSlug": "fundamentos",
+  "estagio": 3,
+  "perguntaGuia": "Quem é o Espírito Santo — uma força impessoal ou Deus habitando no seu povo?",
+  "tituloMapa": "Espírito Santo e Pentecostes",
+  "eixo": "sincronico",
+  "triageTier": "essencial",
+  "eraIds": ["era-11-igreja-primitiva"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: vento, línguas e uma multidão que entende", "texto": "Atos 2 descreve o Pentecostes com ruído de vento, línguas como de fogo repartidas sobre cada um — e gente de todas as nações ouvindo \"nas suas próprias línguas as grandezas de Deus\". O detalhe derruba a acusação de bebedeira que Pedro rebate de pé: \"não estão embriagados, como pensais\". O milagre central não é barulho: línguas estrangeiras que pessoas não estudaram saindo da boca de galileus simples. E o conteúdo é teológico, não espetáculo: as grandezas de Deus anunciadas. O Espírito que desce não produz confusão para impressionar; produz compreensão do evangelho em línguas do mundo inteiro." },
+    { "id": "ler", "subtitulo": "Ler: a promessa de Ezequiel cumprida na praça", "texto": "Pedro, de pé diante da multidão, lê Joel — \"nos últimos dias derramarei do meu Espírito sobre toda a carne\" — e declara: isto é aquilo. Quem estuda o AT reconhece o fio: Ezequiel 36 prometia Espírito novo dentro, coração de carne em lugar de pedra; Jeremias 31, a lei no coração. Em Pentecostes, o Deus que habitava a tenda e o templo passa a habitar pessoas. Jesus tinha prometido o Consolador que ensinaria e guiaria; o \"outro Consolador\" não é uma força abstrata, mas o próprio Deus trabalhando: ele convence, ensina, distribui dons, produz fruto. A igreja nasce não como clube de interessados, mas como gente habitada." },
+    { "id": "pesar", "subtitulo": "Pesar: pessoa, não força — e por que a distinção importa", "texto": "A Bíblia trata o Espírito como alguém: ele ensina (Jo 14:26), intercede (Rm 8:26), pode ser contristado (Ef 4:30) e mentido para ele é mentir para Deus (At 5:3-4). Forças não se entristecem nem são enganadas. O Espírito Santo é Deus habitando no seu povo: na vida cristã, ele é quem aplica a salvação, produz o fruto que a Lei exigia e podia não cumprir, e faz de cada crente morada. Romanos 8 junta as duas pontas: quem é guiado pelo Espírito é filho de Deus — e clama \"Aba, Pai\", a mesma intimidade de Jesus. Pentecostes não é um capítulo estranho da história: é o coração novo de Ezequiel funcionando em tempo real." }
+  ],
+  "notasOriginais": [
+    { "idioma": "hebraico", "termoOriginal": "רוּחַ", "transliteracao": "ruach", "traducaoLiteral": "vento, respiração, Espírito", "esclarecimento": "Ruach é a mesma palavra para vento, respiração e Espírito de Deus em Gênesis 1:2 — o sopro que paira sobre as águas e anima Adão. A polissemia é proposital: o Espírito é o Deus vivo soprando vida, não um fluido impessoal. Em Pentecostes, o ruach chega como vento audível — a mesma palavra, a assinatura continua.", "fonteLexica": "STEPBible TBESH H7307" },
+    { "idioma": "grego", "termoOriginal": "παράκλητος", "transliteracao": "paraklētos", "traducaoLiteral": "consolador, ajudador, advogado", "esclarecimento": "O título que Jesus dá ao Espírito em João 14-16. Paraklētos é quem é chamado para o lado de alguém: advogado de defesa, encorajador, o que sustenta na acusação e na fraqueza. Não é um \"poder\" que se usa; é alguém que permanece ao lado — \"outro Consolador\", da mesma natureza que o próprio Jesus.", "fonteLexica": "STEPBible TBESG G3875" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 1395, "papel": "fundamento_at", "porQueLer": "Ezequiel 36:16-38: a promessa do Espírito que dá coração novo — o roteiro que Pentecostes cumpre." },
+    { "ordem": 2090, "papel": "ancora", "porQueLer": "Atos 2:1-13: vento, línguas de fogo e grandezas de Deus em todas as línguas — a promessa cumprida na praça." },
+    { "ordem": 2218, "papel": "aplicacao", "porQueLer": "Romanos 8:12-17: filhos guiados pelo Espírito que clamam Aba, Pai — a intimidade produzida por ele hoje." }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "Você tem tratado o Espírito como força a usar ou como Deus habitando em você? O que muda quando ele é \"alguém ao lado\"?",
+  "proximoNoSlug": "como-ler-as-cartas"
+}

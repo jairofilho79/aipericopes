@@ -24,6 +24,9 @@ import {
   getPosicao,
   getPosicaoMaisRecente,
   getProgresso,
+  getRoadmapProgresso,
+  listRoadmapProgressoPorTrilha,
+  upsertRoadmapProgresso,
   listAllPosicoes,
   listAnotacoes,
   listDestaques,
@@ -1057,5 +1060,44 @@ describe('applyRemoteProgresso: merge híbrido', () => {
     expect(p?.historico).toHaveLength(MAX_HISTORICO)
     expect(p?.historico[0]).toBe(nova)
     expect(p?.historico).not.toContain('2020-01-01T00:00:00.000Z')
+  })
+})
+
+describe('user-db v7 (roadmap_progresso)', () => {
+  it('upsert cria, preserva status ao salvar reflexão e vice-versa, carimba concluidoEm', async () => {
+    const criado = await upsertRoadmapProgresso('no-teste-a', 'fundamentos', { status: 'em_andamento' })
+    expect(criado.status).toBe('em_andamento')
+    expect(criado.concluidoEm).toBeNull()
+    expect(criado.reflexaoNota).toBe('')
+
+    const comNota = await upsertRoadmapProgresso('no-teste-a', 'fundamentos', { reflexaoNota: 'minha resposta' })
+    expect(comNota.status).toBe('em_andamento')
+    expect(comNota.reflexaoNota).toBe('minha resposta')
+
+    const concluido = await upsertRoadmapProgresso('no-teste-a', 'fundamentos', { status: 'concluido' })
+    expect(concluido.reflexaoNota).toBe('minha resposta')
+    expect(concluido.concluidoEm).not.toBeNull()
+
+    // Re-salvar concluído NÃO move o carimbo.
+    const deNovo = await upsertRoadmapProgresso('no-teste-a', 'fundamentos', { status: 'concluido' })
+    expect(deNovo.concluidoEm).toBe(concluido.concluidoEm)
+
+    // Sair de concluído limpa o carimbo.
+    const pulado = await upsertRoadmapProgresso('no-teste-a', 'fundamentos', { status: 'pulado' })
+    expect(pulado.concluidoEm).toBeNull()
+
+    expect(await getRoadmapProgresso('no-teste-a')).toEqual(pulado)
+  })
+
+  it('listRoadmapProgressoPorTrilha filtra pela trilha e clearAllUserData limpa a store', async () => {
+    await upsertRoadmapProgresso('no-teste-b', 'fundamentos', { status: 'em_andamento' })
+    await upsertRoadmapProgresso('no-teste-c', 'outra-trilha', { status: 'em_andamento' })
+    const lista = await listRoadmapProgressoPorTrilha('fundamentos')
+    expect(lista.map((r) => r.noSlug)).toContain('no-teste-b')
+    expect(lista.map((r) => r.noSlug)).not.toContain('no-teste-c')
+
+    await clearAllUserData()
+    expect(await getRoadmapProgresso('no-teste-b')).toBeUndefined()
+    expect(await listRoadmapProgressoPorTrilha('fundamentos')).toEqual([])
   })
 })

@@ -52,6 +52,22 @@ export function urlDaOrigem(origem: OrigemRef): string {
   return `/leitura/${origem.ordem}${origem.versiculoId ? `?v=${encodeURIComponent(origem.versiculoId)}` : ''}`
 }
 
+export type OrigemRoadmap = { trilhaSlug: string; noSlug: string }
+
+/**
+ * `?de=roadmap&trilha=…&no=…` válido: a perícope-âncora foi aberta a partir
+ * de um nó do Roadmap, e a leitura mostra a barra discreta de retorno à
+ * pergunta. Null fora desse contexto (o pager não o carrega adiante de
+ * propósito: voltar deve ser à pergunta de origem, não a qualquer outra).
+ */
+export function origemRoadmap(sp: URLSearchParams): OrigemRoadmap | null {
+  if (sp.get('de') !== 'roadmap') return null
+  const trilhaSlug = sp.get('trilha')?.trim()
+  const noSlug = sp.get('no')?.trim()
+  if (!trilhaSlug || !noSlug) return null
+  return { trilhaSlug, noSlug }
+}
+
 /** Jornada a nomear no botão de voltar: a da própria leitura ou, vindo por referência, a da origem. */
 export function jornadaDoContexto(sp: URLSearchParams): string | null {
   return sp.get('jornadaId') ?? sp.get('jid')

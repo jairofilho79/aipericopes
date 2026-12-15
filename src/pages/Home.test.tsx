@@ -54,6 +54,7 @@ vi.mock('../lib/user-db', () => ({
   listJornadasAtivas: () => listJornadasAtivas(),
   listAllProgresso: () => listAllProgresso(),
   listAllPosicoes: () => listAllPosicoes(),
+  listRoadmapProgressoPorTrilha: () => Promise.resolve([]),
   atualizarJornada: (id: string, patch: Partial<JornadaType>) => atualizarJornada(id, patch),
 }))
 

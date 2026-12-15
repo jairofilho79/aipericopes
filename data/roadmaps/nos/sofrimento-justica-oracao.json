@@ -1,0 +1,30 @@
+{
+  "slug": "sofrimento-justica-oracao",
+  "trilhaSlug": "fundamentos",
+  "estagio": 4,
+  "perguntaGuia": "Se Deus é bom e poderoso, por que cristãos sofrem e a Bíblia tem tantos lamentos?",
+  "tituloMapa": "Sofrimento, Justiça e Oração",
+  "eixo": "sincronico",
+  "triageTier": "essencial",
+  "eraIds": ["era-01-criacao-queda", "era-11-igreja-primitiva"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: a Bíblia não esconde o vale da sombra", "texto": "\"Ainda que eu ande pelo vale da sombra da morte, não temerei mal algum, porque tu estás comigo\" (Sl 23:4). O salmo não diz que o vale não existe; diz quem caminha nele conosco. A Bíblia inteira atravessa sofrimento sem anestesia: Jó sentado no pó respondendo aos amigos teólogos que explicavam demais; o salmo que começa \"Meu Deus, meu Deus, por que me desamparaste?\"; Paulo com um espinho que Deus recusou remover por completo. A pergunta \"por que sofrem os justos?\" não é respondida com um sistema fechado em nenhum lugar da Escritura. Ela é habitada — com lamento, com presença e com esperança." },
+    { "id": "ler", "subtitulo": "Ler: lamento é oração, e Deus recebeu orações assim", "texto": "Cerca de um terço dos salmos são lamentos — queixa, pedido de socorro, protesto contra a aparente ausência de Deus. Isso não é falta de fé; é a fé falando de dentro do vale. Jesus mesmo orou palavras de lamento: do salmo 22 na cruz (\"Deus meu, Deus meu, por que me desamparaste?\") ao \"meu Pai, se for possível, passe de mim este cálice\" no Getsêmani. E a oração que ele ensinou tem uma gaveta para o sofrimento: \"o pão nosso de cada dia nos dá hoje; perdoa-nos... não nos deixes cair em tentação, mas livra-nos do mal\" (Mt 6:11-13). O Pai Nosso não pede perfeição de circunstâncias: pede provisão diária, perdão mútuo e livramento — os pedidos exatos de quem sofre." },
+    { "id": "pesar", "subtitulo": "Pesar: nem explicação total, nem silêncio de Deus", "texto": "Diante do sofrimento, a Bíblia recusa os atalhos dos amigos de Jó: nem \"sofreu porque pecou\" (a teologia da retribuição mecânica), nem \"Deus não se importa\" (o abandono), nem \"tudo tem uma razão que você entenderá\". O que ela sustenta junto é mais difícil e mais fundo: Deus é bom e poderoso; o mal é real e não foi criado por ele como brinquedo; o sofrimento não é, na maior parte das páginas, um castigo decodificável; e a resposta de Deus ao sofrimento, no centro da história, é entrar nele — um Deus que chora com Lázaro, sua amargura no Getsêmani, sua morte na cruz. Romanos 8 fecha o círculo sem apagar o vale: nada pode nos separar do amor de Deus em Cristo. O vale continua; a solidão, não." }
+  ],
+  "notasOriginais": [
+    { "idioma": "hebraico", "termoOriginal": "צַלְמָוֶת", "transliteracao": "tsalmavet", "traducaoLiteral": "sombra da morte", "esclarecimento": "A palavra do vale em Sl 23:4 — tsalmavet, sombra espessa de morte. O salmo não promete atalho para fora do vale; promete companhia dentro dele: \"tu estás comigo\". A confiança não é na ausência do vale, mas na presença do Pastor nele.", "fonteLexica": "STEPBible TBESH H6757" },
+    { "idioma": "grego", "termoOriginal": "θλῖψις", "transliteracao": "thlipsis", "traducaoLiteral": "tribulação, pressão, sofrimento", "esclarecimento": "A palavra que o NT usa para a tribulação dos crentes (Rm 5:3; 8:35). Thlipsis evoca espremer/prensar — a pressão que vem de fora. Paulo diz que a tribulação produz perseverança, caráter e esperança: a pressão não é desperdiçada quando atravessada em Cristo, embora continue sendo pressão de verdade.", "fonteLexica": "STEPBible TBESG G2347" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 3068, "papel": "ancora", "porQueLer": "Salmo 23 inteiro: o Pastor no vale da sombra — confiança que não nega o vale, mas não caminha sozinha." },
+    { "ordem": 2218, "papel": "ancora", "porQueLer": "Romanos 8:12-17: nem tribulação separa do amor de Deus — e o Espírito intercede quando as palavras acabam." },
+    { "ordem": 1619, "papel": "aplicacao", "porQueLer": "Mateus 6:5-15: o Pai Nosso — a oração diária de quem pede provisão, perdão e livramento no meio do sofrimento real." }
+  ],
+  "vozesFieis": [
+    { "autor": "João Calvino", "era": "séc. XVI", "obra": "Institutas da Religião Cristã", "excerto": "A cruz de cada um é a escola onde se aprende que a vontade de Deus governa mesmo quando não a entendemos.", "ressalva": "Paráfrase do argumento de Calvino (Inst. 3.8): aprender a sujeição na cruz é parte central do discipulado, sem transformar sofrimento em explicação mecânica." }
+  ],
+  "perguntaReflexaoOpcional": "O que você tem feito com o seu lamento — engolido, despejado em pessoas ou levado em oração? Qual salmo de lamento daria voz ao seu vale hoje?",
+  "proximoNoSlug": "esperanca-e-nova-criacao"
+}

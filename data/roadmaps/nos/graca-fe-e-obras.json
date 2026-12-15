@@ -1,0 +1,28 @@
+{
+  "slug": "graca-fe-e-obras",
+  "trilhaSlug": "fundamentos",
+  "estagio": 4,
+  "perguntaGuia": "Se somos salvos pela graça e não por mérito, então fazer o bem não importa?",
+  "tituloMapa": "Graça, Fé e Boas Obras",
+  "eixo": "sincronico",
+  "triageTier": "essencial",
+  "eraIds": ["era-11-igreja-primitiva"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: Paulo e Tiago parecem brigar — e não brigam", "texto": "Paulo escreve: \"pela graça sois salvos, mediante a fé; e isto não vem de vós, é dom de Deus; não de obras\" (Ef 2:8-9). Tiago escreve: \"a fé sem obras é morta\" (Tg 2:26), e Abraão foi justificado por obras quando ofereceu Isaque. Leitores apressados põem os dois apóstolos em lados opostos. Mas repare: Efésios 2 não termina no verso 9 — o verso 10 diz que somos \"feitura dele, criados em Cristo Jesus para boas obras, as quais Deus de antemão preparou para que andássemos nelas\". E Tiago não está falando de merecer a salvação: está falando de uma fé que, se nunca frutifica, era só declaração vazia. Obras não compram a salvação; fé viva as produz." },
+    { "id": "ler", "subtitulo": "Ler: sermos salvos pela graça é o que torna as obras possíveis", "texto": "A ordem de Efésios 2 é a chave de tudo: mortos em ofensas (v.1) → Deus rico em misericórdia nos vivificou (v.4-5) → salvos pela graça (v.8) → criados para boas obras (v.10). As obras não são o pedágio antes do céu; são o caminho preparado dentro dele. Gálatas 5 fecha o círculo com a metáfora agrícola: quem anda no Espírito não cumpre \"as obras da carne\" (licenciosas, egoístas) mas produz \"o fruto do Espírito\" — amor, alegria, paz, longanimidade. Note: fruto não se fabrica, cresce de uma árvore viva. Tiago, por sua vez, examina a árvore pela fruta: fé que só diz \"apartai-vos em paz\" ao irmão necessitado, sem dar o que comer, é fé de palavras. Os dois apóstolos estão dizendo a mesma coisa pela porta oposta." },
+    { "id": "pesar", "subtitulo": "Pesar: nem mérito, nem indiferença", "texto": "Há dois erros simétricos ao redor desta pergunta. O primeiro é o mérito: como se Deus avaliasse um currículo de boas ações para conceder a salvação — exatamente o que Efésios 2:9 nega. O segundo é a indiferença: como se a graça dispensasse a obediência — exatamente o que Efésios 2:10 e Tiago 2 negam. A posição bíblica segura as duas mãos juntas: salvação é dom totalmente não merecido; vida nova é totalmente obediente. Quem confunde as duas cai num dos lados; quem as separa perde a tensão que sustenta a fé cristã há dois mil anos. Fazer o bem importa enormemente — não como moeda, mas como fruto." }
+  ],
+  "notasOriginais": [
+    { "idioma": "grego", "termoOriginal": "χάρις", "transliteracao": "charis", "traducaoLiteral": "graça, favor imerecido", "esclarecimento": "O termo central de Ef 2:5-8. Charis é favor dado sem mérito do receptor — não é uma força mística nem \"boa vontade distante\": é Deus agindo a favor de quem estava morto. Daí virar, no NT, quase sinônimo de salvação e de toda dádiva de Deus.", "fonteLexica": "STEPBible TBESG G5485" },
+    { "idioma": "grego", "termoOriginal": "καρπός", "transliteracao": "karpos", "traducaoLiteral": "fruto", "esclarecimento": "A palavra de Gl 5:22 — \"o fruto do Espírito\" (singular). Paulo contrasta \"as obras da carne\" (plural, fabricadas pelo esforço) com o fruto (singular, o caráter de Cristo crescendo). A metáfora agrícola ensina sozinha: fruto é resultado de vida, não produto de montagem.", "fonteLexica": "STEPBible TBESG G2590" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 2340, "papel": "ancora", "porQueLer": "Efésios 2:1-10: mortos → vivificados pela graça → criados para as boas obras preparadas. Os três versículos, juntos, resolvem a tensão." },
+    { "ordem": 2334, "papel": "ancora", "porQueLer": "Gálatas 5:16-26: andar no Espírito produz fruto em vez das obras da carne — a mecânica da vida nova." },
+    { "ordem": 2484, "papel": "ancora", "porQueLer": "Tiago 2:14-26: fé sem obras é morta — o exame que Paulo e Tiago fazem concordando, de lados complementares." }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "Em qual dos dois erros você está mais tentado a cair — buscar mérito ou dispensar obediência? Como Efésios 2:8-10 corrige cada um?",
+  "proximoNoSlug": "o-que-e-a-igreja"
+}

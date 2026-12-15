@@ -1,0 +1,28 @@
+{
+  "slug": "exodo-e-sentido-da-lei",
+  "trilhaSlug": "fundamentos",
+  "estagio": 1,
+  "perguntaGuia": "Deus libertou primeiro ou deu a Lei primeiro? Para que servem os Dez Mandamentos?",
+  "tituloMapa": "Êxodo, Libertação e Lei",
+  "eixo": "diacronico",
+  "triageTier": "essencial",
+  "eraIds": ["era-03-exodo-deserto"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: a ordem dos capítulos não é detalhe", "texto": "Êxodo dedica onze capítulos à libertação (a Páscoa, a travessia do mar, o maná) antes de chegar ao Sinai no capítulo 19-20. E quando os Dez Mandamentos finalmente aparecem, o primeiro versículo não é um mandamento: é uma declaração — \"Eu sou o Senhor teu Deus, que te tirei da terra do Egito, da casa da servidão\". A Lei vem depois do resgate porque ela não é o preço da liberdade; é o manual de quem já foi libertado. Quem inverte a ordem transforma os mandamentos em pedágio para merecer Deus — exatamente o que o texto recusa na primeira frase." },
+    { "id": "ler", "subtitulo": "Ler: os Dez Mandamentos como constituição de um povo livre", "texto": "Lidos na ordem, os mandamentos descem do altar para a casa: só Deus como Deus (nada de outros deuses), o nome dele não ser usado como talismã, honrar o pai e a mãe, não matar, não adulterar, não furtar, não mentir, não cobiçar. Note o último antes do sábado: \"não cobiçarás\" — Deus regula até o desejo que ninguém vê, porque a servidão de verdade começa por dentro. O sábado, no meio, institui descanso para todos, inclusive servos e animais: um povo que foi escravo aprende a não escravizar. A Lei do Sinai não é um código abstrato: é a forma de uma liberdade que não vira tirania." },
+    { "id": "pesar", "subtitulo": "Pesar: nem religião de regras, nem liberdade sem forma", "texto": "Paulo, escrevendo aos gálatas, luta contra quem queria transformar a Lei em caminho de salvação — \"Cristo nos libertou para que permaneçamos livres\" (Gl 5:1). Mas o mesmo Paulo termina o capítulo mandando andar no Espírito e produzindo fruto. A posição bíblica é as duas metades: a Lei não salva (ninguém sobe ao céu por cumprir mandamentos), e a liberdade em Cristo não é ausência de forma — é a forma de quem já foi resgatado e aprendeu, no Espírito, o que a Lei apontava. Quem lê Êxodo com a ordem certa descobre que os Dez Mandamentos são uma grande notícia: Deus primeiro tira você da escravidão, depois ensina como viver livre." }
+  ],
+  "notasOriginais": [
+    { "idioma": "hebraico", "termoOriginal": "תּוֹרָה", "transliteracao": "torah", "traducaoLiteral": "ensino, instrução", "esclarecimento": "Torah é traduzida usualmente \"lei\", mas o termo hebraico é mais amplo: é instrução de um pai. Os cinco livros de Moisés são Torah — narrativa, promessas e ensino juntos. Chamar tudo de \"lei\" achata um termo que significa, antes de tudo, \"Deus ensinando o seu povo a viver\".", "mitoComum": "Que torah quer dizer um código penal frio. Para Israel era, antes, o ensino do Pai que liberta.", "fonteLexica": "STEPBible TBESH H8451" },
+    { "idioma": "hebraico", "termoOriginal": "חָמַד", "transliteracao": "chamad", "traducaoLiteral": "cobiçar, desejar com cobiça", "esclarecimento": "O verbo do décimo mandamento (Ex 20:17). Chamád não é qualquer desejo — é o querer que ambiciona o que é do outro. Deus regula o desejo porque sabia que a escravidão moderna dispensa correntes: basta ensinar o coração a cobiçar sem parar.", "fonteLexica": "STEPBible TBESH H2530" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 102, "papel": "fundamento_at", "porQueLer": "Êxodo 12: a noite da Páscoa — a libertação que vem antes de qualquer mandamento, o fundamento da ordem da Lei." },
+    { "ordem": 119, "papel": "fundamento_at", "porQueLer": "Êxodo 20: os Dez Mandamentos abertos pela declaração \"Eu sou o Senhor que te tirei do Egito\"." },
+    { "ordem": 2333, "papel": "cumprimento_nt", "porQueLer": "Gálatas 5:1-15: Paulo defende a liberdade comprada por Cristo contra transformar a Lei em pedágio." }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "Na sua experiência, a religião tem sido mais \"Deus libertou, então vivo\" ou \"vivo direito para Deus me aceitar\"? O que a ordem de Êxodo diz sobre isso?",
+  "proximoNoSlug": "sacrificio-e-expiacao"
+}

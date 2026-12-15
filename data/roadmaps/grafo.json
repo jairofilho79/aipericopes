@@ -1,0 +1,568 @@
+{
+  "nos": [
+    {
+      "id": "conceito:abraao-e-a-promessa",
+      "tipo": "conceito",
+      "titulo": "Abraão e a Promessa às Nações",
+      "eraIds": [
+        "era-02-patriarcas"
+      ],
+      "pericopesOrdem": [
+        12,
+        17,
+        2326
+      ],
+      "roadmapNoSlug": "abraao-e-a-promessa"
+    },
+    {
+      "id": "conceito:alianca-e-fidelidade",
+      "tipo": "conceito",
+      "titulo": "Aliança e Amor Fiel (Chesed)",
+      "eraIds": [
+        "era-02-patriarcas",
+        "era-03-exodo-deserto"
+      ],
+      "pericopesOrdem": [
+        17,
+        118,
+        1285
+      ],
+      "roadmapNoSlug": "alianca-e-fidelidade"
+    },
+    {
+      "id": "conceito:biblioteca-e-unidade",
+      "tipo": "conceito",
+      "titulo": "Uma Biblioteca, Uma História",
+      "eraIds": [],
+      "pericopesOrdem": [
+        1999,
+        2429,
+        2446
+      ],
+      "roadmapNoSlug": "biblioteca-e-unidade"
+    },
+    {
+      "id": "conceito:como-ler-as-cartas",
+      "tipo": "conceito",
+      "titulo": "Como Ler as Cartas Apostólicas",
+      "eraIds": [
+        "era-11-igreja-primitiva"
+      ],
+      "pericopesOrdem": [
+        2341,
+        2360,
+        2429
+      ],
+      "roadmapNoSlug": "como-ler-as-cartas"
+    },
+    {
+      "id": "conceito:criacao-e-imagem-de-deus",
+      "tipo": "conceito",
+      "titulo": "Criação e Imagem de Deus",
+      "eraIds": [
+        "era-01-criacao-queda"
+      ],
+      "pericopesOrdem": [
+        0,
+        3054,
+        2002
+      ],
+      "roadmapNoSlug": "criacao-e-imagem-de-deus"
+    },
+    {
+      "id": "conceito:cruz-e-justificacao",
+      "tipo": "conceito",
+      "titulo": "A Cruz e a Justificação",
+      "eraIds": [
+        "era-10-jesus"
+      ],
+      "pericopesOrdem": [
+        1240,
+        2208,
+        2340
+      ],
+      "roadmapNoSlug": "cruz-e-justificacao"
+    },
+    {
+      "id": "conceito:discernimento-contra-distorcoes",
+      "tipo": "conceito",
+      "titulo": "Discernimento Hermenêutico",
+      "eraIds": [
+        "era-03-exodo-deserto",
+        "era-11-igreja-primitiva"
+      ],
+      "pericopesOrdem": [
+        103,
+        2161,
+        2428
+      ],
+      "roadmapNoSlug": "discernimento-contra-distorcoes"
+    },
+    {
+      "id": "conceito:esperanca-e-nova-criacao",
+      "tipo": "conceito",
+      "titulo": "Volta de Cristo e Nova Criação",
+      "eraIds": [
+        "era-12-nova-criacao"
+      ],
+      "pericopesOrdem": [
+        2283,
+        2642,
+        2643
+      ],
+      "roadmapNoSlug": "esperanca-e-nova-criacao"
+    },
+    {
+      "id": "conceito:espirito-santo-e-pentecostes",
+      "tipo": "conceito",
+      "titulo": "Espírito Santo e Pentecostes",
+      "eraIds": [
+        "era-11-igreja-primitiva"
+      ],
+      "pericopesOrdem": [
+        1395,
+        2090,
+        2218
+      ],
+      "roadmapNoSlug": "espirito-santo-e-pentecostes"
+    },
+    {
+      "id": "conceito:etica-do-reino-e-fruto",
+      "tipo": "conceito",
+      "titulo": "Sermão do Monte e Fruto do Espírito",
+      "eraIds": [
+        "era-10-jesus",
+        "era-11-igreja-primitiva"
+      ],
+      "pericopesOrdem": [
+        1610,
+        1611,
+        2334
+      ],
+      "roadmapNoSlug": "etica-do-reino-e-fruto"
+    },
+    {
+      "id": "conceito:exilio-e-novo-coracao",
+      "tipo": "conceito",
+      "titulo": "Exílio e Nova Aliança",
+      "eraIds": [
+        "era-07-exilio",
+        "era-08-retorno",
+        "era-09-silencio-intertestamentario"
+      ],
+      "pericopesOrdem": [
+        1285,
+        1395,
+        2297
+      ],
+      "roadmapNoSlug": "exilio-e-novo-coracao"
+    },
+    {
+      "id": "conceito:exodo-e-sentido-da-lei",
+      "tipo": "conceito",
+      "titulo": "Êxodo, Libertação e Lei",
+      "eraIds": [
+        "era-03-exodo-deserto"
+      ],
+      "pericopesOrdem": [
+        102,
+        119,
+        2333
+      ],
+      "roadmapNoSlug": "exodo-e-sentido-da-lei"
+    },
+    {
+      "id": "conceito:generos-literarios",
+      "tipo": "conceito",
+      "titulo": "Gêneros Literários da Bíblia",
+      "eraIds": [],
+      "pericopesOrdem": [
+        3047,
+        1105,
+        1748
+      ],
+      "roadmapNoSlug": "generos-literarios"
+    },
+    {
+      "id": "conceito:graca-fe-e-obras",
+      "tipo": "conceito",
+      "titulo": "Graça, Fé e Boas Obras",
+      "eraIds": [
+        "era-11-igreja-primitiva"
+      ],
+      "pericopesOrdem": [
+        2340,
+        2334,
+        2484
+      ],
+      "roadmapNoSlug": "graca-fe-e-obras"
+    },
+    {
+      "id": "conceito:manuscritos-traducoes-originais",
+      "tipo": "conceito",
+      "titulo": "Manuscritos, Traduções e Originais",
+      "eraIds": [],
+      "pericopesOrdem": [
+        1847,
+        2161,
+        2429
+      ],
+      "roadmapNoSlug": "manuscritos-traducoes-originais"
+    },
+    {
+      "id": "conceito:o-que-e-a-igreja",
+      "tipo": "conceito",
+      "titulo": "O Povo da Nova Aliança (Igreja)",
+      "eraIds": [
+        "era-11-igreja-primitiva"
+      ],
+      "pericopesOrdem": [
+        2091,
+        2341,
+        2345
+      ],
+      "roadmapNoSlug": "o-que-e-a-igreja"
+    },
+    {
+      "id": "conceito:pericopes-nao-versiculos",
+      "tipo": "conceito",
+      "titulo": "Ler Cenas Inteiras (Perícopes)",
+      "eraIds": [],
+      "pericopesOrdem": [
+        1847,
+        2161,
+        2368
+      ],
+      "roadmapNoSlug": "pericopes-nao-versiculos"
+    },
+    {
+      "id": "conceito:ponte-entre-mundos",
+      "tipo": "conceito",
+      "titulo": "A Ponte Entre Mundos",
+      "eraIds": [],
+      "pericopesOrdem": [
+        118,
+        2428,
+        2346
+      ],
+      "roadmapNoSlug": "ponte-entre-mundos"
+    },
+    {
+      "id": "conceito:profetas-alem-do-futuro",
+      "tipo": "conceito",
+      "titulo": "Como Ler os Profetas",
+      "eraIds": [
+        "era-06-reino-dividido",
+        "era-07-exilio",
+        "era-08-retorno"
+      ],
+      "pericopesOrdem": [
+        1240,
+        1505,
+        1865
+      ],
+      "roadmapNoSlug": "profetas-alem-do-futuro"
+    },
+    {
+      "id": "conceito:quatro-evangelhos-um-jesus",
+      "tipo": "conceito",
+      "titulo": "Os Quatro Evangelhos e Jesus",
+      "eraIds": [
+        "era-10-jesus"
+      ],
+      "pericopesOrdem": [
+        1847,
+        2002,
+        2361
+      ],
+      "roadmapNoSlug": "quatro-evangelhos-um-jesus"
+    },
+    {
+      "id": "conceito:queda-e-pecado",
+      "tipo": "conceito",
+      "titulo": "A Ruptura e o Pecado",
+      "eraIds": [
+        "era-01-criacao-queda"
+      ],
+      "pericopesOrdem": [
+        2,
+        2207
+      ],
+      "roadmapNoSlug": "queda-e-pecado"
+    },
+    {
+      "id": "conceito:reino-de-davi-e-messias",
+      "tipo": "conceito",
+      "titulo": "A Promessa a Davi e o Messias",
+      "eraIds": [
+        "era-05-reino-unido",
+        "era-06-reino-dividido"
+      ],
+      "pericopesOrdem": [
+        582,
+        583,
+        1849
+      ],
+      "roadmapNoSlug": "reino-de-davi-e-messias"
+    },
+    {
+      "id": "conceito:reino-de-deus-em-jesus",
+      "tipo": "conceito",
+      "titulo": "O Reino de Deus Já e Ainda Não",
+      "eraIds": [
+        "era-10-jesus"
+      ],
+      "pericopesOrdem": [
+        1748,
+        1865,
+        1610
+      ],
+      "roadmapNoSlug": "reino-de-deus-em-jesus"
+    },
+    {
+      "id": "conceito:ressurreicao-e-esperanca",
+      "tipo": "conceito",
+      "titulo": "A Ressurreição Física de Jesus",
+      "eraIds": [
+        "era-10-jesus"
+      ],
+      "pericopesOrdem": [
+        2282,
+        2283,
+        2217
+      ],
+      "roadmapNoSlug": "ressurreicao-e-esperanca"
+    },
+    {
+      "id": "conceito:sacrificio-e-expiacao",
+      "tipo": "conceito",
+      "titulo": "Sacrifício, Expiação e Perdão",
+      "eraIds": [
+        "era-03-exodo-deserto"
+      ],
+      "pericopesOrdem": [
+        197,
+        198,
+        2462
+      ],
+      "roadmapNoSlug": "sacrificio-e-expiacao"
+    },
+    {
+      "id": "conceito:salmos-e-sabedoria",
+      "tipo": "conceito",
+      "titulo": "Oração Honesta e Sabedoria",
+      "eraIds": [
+        "era-05-reino-unido",
+        "era-06-reino-dividido"
+      ],
+      "pericopesOrdem": [
+        3047,
+        3068,
+        1105
+      ],
+      "roadmapNoSlug": "salmos-e-sabedoria"
+    },
+    {
+      "id": "conceito:sofrimento-justica-oracao",
+      "tipo": "conceito",
+      "titulo": "Sofrimento, Justiça e Oração",
+      "eraIds": [
+        "era-01-criacao-queda",
+        "era-11-igreja-primitiva"
+      ],
+      "pericopesOrdem": [
+        3068,
+        2218,
+        1619
+      ],
+      "roadmapNoSlug": "sofrimento-justica-oracao"
+    },
+    {
+      "id": "conceito:tabernaculo-e-templo",
+      "tipo": "conceito",
+      "titulo": "Presença de Deus e Templo",
+      "eraIds": [
+        "era-03-exodo-deserto",
+        "era-05-reino-unido"
+      ],
+      "pericopesOrdem": [
+        131,
+        2004,
+        2643
+      ],
+      "roadmapNoSlug": "tabernaculo-e-templo"
+    }
+  ],
+  "arestas": [
+    {
+      "origemId": "conceito:biblioteca-e-unidade",
+      "destinoId": "conceito:pericopes-nao-versiculos",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:pericopes-nao-versiculos",
+      "destinoId": "conceito:generos-literarios",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:generos-literarios",
+      "destinoId": "conceito:ponte-entre-mundos",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:ponte-entre-mundos",
+      "destinoId": "conceito:manuscritos-traducoes-originais",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:manuscritos-traducoes-originais",
+      "destinoId": "conceito:criacao-e-imagem-de-deus",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:criacao-e-imagem-de-deus",
+      "destinoId": "conceito:queda-e-pecado",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:queda-e-pecado",
+      "destinoId": "conceito:abraao-e-a-promessa",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:abraao-e-a-promessa",
+      "destinoId": "conceito:alianca-e-fidelidade",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:alianca-e-fidelidade",
+      "destinoId": "conceito:exodo-e-sentido-da-lei",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:exodo-e-sentido-da-lei",
+      "destinoId": "conceito:sacrificio-e-expiacao",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:sacrificio-e-expiacao",
+      "destinoId": "conceito:tabernaculo-e-templo",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:tabernaculo-e-templo",
+      "destinoId": "conceito:reino-de-davi-e-messias",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:reino-de-davi-e-messias",
+      "destinoId": "conceito:salmos-e-sabedoria",
+      "tipo": "leitura_paralela"
+    },
+    {
+      "origemId": "conceito:reino-de-davi-e-messias",
+      "destinoId": "conceito:profetas-alem-do-futuro",
+      "tipo": "leitura_paralela"
+    },
+    {
+      "origemId": "conceito:profetas-alem-do-futuro",
+      "destinoId": "conceito:exilio-e-novo-coracao",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:exilio-e-novo-coracao",
+      "destinoId": "conceito:quatro-evangelhos-um-jesus",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:quatro-evangelhos-um-jesus",
+      "destinoId": "conceito:reino-de-deus-em-jesus",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:reino-de-deus-em-jesus",
+      "destinoId": "conceito:cruz-e-justificacao",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:cruz-e-justificacao",
+      "destinoId": "conceito:ressurreicao-e-esperanca",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:ressurreicao-e-esperanca",
+      "destinoId": "conceito:espirito-santo-e-pentecostes",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:espirito-santo-e-pentecostes",
+      "destinoId": "conceito:como-ler-as-cartas",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:como-ler-as-cartas",
+      "destinoId": "conceito:graca-fe-e-obras",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:graca-fe-e-obras",
+      "destinoId": "conceito:o-que-e-a-igreja",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:o-que-e-a-igreja",
+      "destinoId": "conceito:etica-do-reino-e-fruto",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:etica-do-reino-e-fruto",
+      "destinoId": "conceito:sofrimento-justica-oracao",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:sofrimento-justica-oracao",
+      "destinoId": "conceito:esperanca-e-nova-criacao",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:esperanca-e-nova-criacao",
+      "destinoId": "conceito:discernimento-contra-distorcoes",
+      "tipo": "pre_requisito"
+    },
+    {
+      "origemId": "conceito:sacrificio-e-expiacao",
+      "destinoId": "conceito:cruz-e-justificacao",
+      "tipo": "cumprimento_at_nt"
+    },
+    {
+      "origemId": "conceito:reino-de-davi-e-messias",
+      "destinoId": "conceito:reino-de-deus-em-jesus",
+      "tipo": "cumprimento_at_nt"
+    },
+    {
+      "origemId": "conceito:exilio-e-novo-coracao",
+      "destinoId": "conceito:espirito-santo-e-pentecostes",
+      "tipo": "cumprimento_at_nt"
+    },
+    {
+      "origemId": "conceito:criacao-e-imagem-de-deus",
+      "destinoId": "conceito:esperanca-e-nova-criacao",
+      "tipo": "cumprimento_at_nt"
+    },
+    {
+      "origemId": "conceito:tabernaculo-e-templo",
+      "destinoId": "conceito:esperanca-e-nova-criacao",
+      "tipo": "cumprimento_at_nt"
+    },
+    {
+      "origemId": "conceito:salmos-e-sabedoria",
+      "destinoId": "conceito:profetas-alem-do-futuro",
+      "tipo": "leitura_paralela"
+    },
+    {
+      "origemId": "conceito:graca-fe-e-obras",
+      "destinoId": "conceito:etica-do-reino-e-fruto",
+      "tipo": "leitura_paralela"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "biblioteca-e-unidade",
+  "trilhaSlug": "fundamentos",
+  "estagio": 0,
+  "perguntaGuia": "A Bíblia é um livro único ou uma biblioteca de dezenas de livros escritos em séculos diferentes?",
+  "tituloMapa": "Uma Biblioteca, Uma História",
+  "eixo": "metodo",
+  "triageTier": "habilidade",
+  "eraIds": [],
+  "minutosEstimados": 4,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: muitos livros, muitas mãos, muitos séculos", "texto": "A Bíblia não nasceu de uma vez, num só lugar. São 66 livros escritos ao longo de mais de mil anos: narrativas, poesias, leis, cartas, profecias e visões. Alguns autores são nomeados — Davi nos salmos, Paulo nas cartas, Lucas no seu Evangelho. Outros nem sequer conhecemos pelo nome. Foram escritos em hebraico, aramaico e grego, em desertos, palácios, prisões e cidades do império romano. Reconhecer isso não diminui a Bíblia; é o primeiro passo para lê-la com honestidade, porque cada livro precisa ser lido primeiro no seu próprio mundo antes de conversarmos com ele." },
+    { "id": "ler", "subtitulo": "Ler: uma história que atravessa a biblioteca inteira", "texto": "Apesar de tanta diversidade, a biblioteca conta uma só grande história: Deus cria um mundo bom, o ser humano se afasta, e Deus então chama um povo, faz aliança com ele, tolera suas falhas por séculos, julga e restaura — até que, em Jesus, essa história chega ao centro. Hebreus abre dizendo que Deus falou \"muitas vezes e de muitas maneiras, outrora, aos pais, pelos profetas\", e agora falou pelo Filho. Lucas, no caminho de Emaús, mostra Jesus relendo com dois discípulos \"em todas as Escrituras o que dEle se dizia\": como se os livros distantes conversassem entre si desde o início." },
+    { "id": "pesar", "subtitulo": "Pesar: unidade sem apagar as diferenças", "texto": "Unidade não significa que todo versículo diga a mesma coisa do mesmo jeito. Um salmo de lamento e uma ordem da Lei não são o mesmo tipo de texto, e tratá-los como se fossem produz confusão. A regra de ouro deste roadmap é simples: primeiro entenda cada perícope no seu contexto — quem escreveu, para quem, em que situação — e só depois pergunte como ela conversa com o restante da biblioteca. Paulo recomenda exatamente esse exame diário aos bereanos de Atos 17: eles ouviam o ensino com atenção e conferiam as Escrituras dia após dia. Ler a Bíblia como biblioteca é o contrário de recortar frases soltas: é escutar cada autor na sua voz, percebendo que todos apontam, por fim, para a mesma história." }
+  ],
+  "notasOriginais": [
+    { "idioma": "hebraico", "termoOriginal": "בְּרֵאשִׁית", "transliteracao": "bereshit", "traducaoLiteral": "No princípio", "esclarecimento": "É a primeira palavra de Gênesis e da Bíblia hebraica inteira. O livro se abre com Deus criando — antes de qualquer regra ou rito, o fundamento é um Deus que age e faz o mundo bom.", "fonteLexica": "STEPBible TBESH H7225" },
+    { "idioma": "grego", "termoOriginal": "βίβλος / βιβλία", "transliteracao": "biblos / biblia", "traducaoLiteral": "livro / livros", "esclarecimento": "A palavra \"Bíblia\" vem do grego biblia, plural de biblion: \"livrinhos\". O próprio nome já diz a verdade — não é um livro único, é uma pequena biblioteca reunida sob uma mesma fé.", "fonteLexica": "STEPBible TBESG G975" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 1999, "papel": "ancora", "porQueLer": "Jesus ressurreto relê toda a Escritura com dois discípulos frustrados no caminho de Emaús: o modelo de ler a biblioteca como uma história só." },
+    { "ordem": 2429, "papel": "ancora", "porQueLer": "Paulo lembra a Timóteo de quem ele aprendeu as Escrituras desde a infância — transmissão de geração em geração, dentro da história do povo de Deus." },
+    { "ordem": 2446, "papel": "cumprimento_nt", "porQueLer": "A abertura de Hebreus resume a biblioteca: Deus falou de muitas maneiras pelos profetas e, por fim, pelo Filho." }
+  ],
+  "vozesFieis": [
+    { "autor": "Irineu de Lião", "era": "séc. II", "obra": "Contra as Heresias", "excerto": "A glória de Deus é o ser humano vivo; e a vida do homem é a visão de Deus.", "ressalva": "Tradução livre de uma frase célebre (Adv. Haer. 4.20.7), muito citada pelos Pais: Deus se glorifica dando vida ao ser humano." }
+  ],
+  "perguntaReflexaoOpcional": "Em que momento da sua leitura você já tratou a Bíblia como um livro de frases soltas? O que muda se cada texto for lido primeiro no seu próprio contexto?",
+  "proximoNoSlug": "pericopes-nao-versiculos"
+}

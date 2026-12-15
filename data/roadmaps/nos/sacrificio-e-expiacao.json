@@ -1,0 +1,28 @@
+{
+  "slug": "sacrificio-e-expiacao",
+  "trilhaSlug": "fundamentos",
+  "estagio": 2,
+  "perguntaGuia": "Por que o Antigo Testamento tem tantos sacrifícios de sangue — e como isso ilumina a cruz?",
+  "tituloMapa": "Sacrifício, Expiação e Perdão",
+  "eixo": "diacronico",
+  "triageTier": "essencial",
+  "eraIds": ["era-03-exodo-deserto"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: sangue no altar, não espetáculo de violência", "texto": "Para o leitor moderno, o sistema de sacrifícios parece estranho: animais levados ao tabernáculo, mãos sobre a cabeça do animal, sangue aspergido. Mas no mundo deles, a lógica é outra. Pecado, na Bíblia, mancha — a impureza e a culpa são descritas como sujeira que se acumula no santuário onde Deus habita (Lv 16 diz que o próprio santuário precisa ser purificado). O sacrifício não é Deus precisando de sangue para ficar calmo; é o gesto com que a devastação do pecado é levada para longe e o povo pode continuar morando perto de um Deus santo sem ser consumido por ele." },
+    { "id": "ler", "subtitulo": "Ler: o Dia da Expiação, ano após ano", "texto": "Levítico 16 descreve o Yom Kippur, o Dia da Expiação: Arão entra uma vez por ano no lugar santíssimo — o único dia e a única pessoa autorizada — com o sangue do bode oferecido por si e pelo povo. Depois impõe as mãos sobre o segundo bode, confessa sobre ele todos os pecados de Israel e o solta no deserto, para longe: o bode emissário \"carrega\" as iniquidades para uma terra desabitada. A cena ensina três coisas de uma vez: pecado tem custo real, Deus mesmo provê o caminho de volta, e a aproximação é segura porque foi preparada. E repete todo ano — lembrando que a solução provisória aponta para além de si." },
+    { "id": "pesar", "subtitulo": "Pesar: Hebreus lê o ritual e aponta o cumprimento", "texto": "A carta aos Hebreus faz exatamente essa travessia: os sacrifícios antigos \"não podem aperfeiçoar\" quem os oferece (Hb 10:1), eram sombra; mas Cristo, entrando \"uma vez por todas\" no santuário com o próprio sangue, obteve redenção eterna (Hb 9:12). O animal inocente sobre quem se punham as mãos prenuncia o Cordeiro sobre quem se pôs o pecado do mundo; o bode emissário desenha o exílio definitivo do mal. Ler a cruz com Levítico 16 ao lado não a torna mais violenta — torna-a mais inteligível: ela é o Dia da Expiação cumprido, de uma vez, pelo Deus que o instituiu." }
+  ],
+  "notasOriginais": [
+    { "idioma": "hebraico", "termoOriginal": "כִּפֶּר", "transliteracao": "kipper", "traducaoLiteral": "fazer expiação, cobrir, expiar", "esclarecimento": "O verbo do Yom Kippur — dia do kippur, expiação. Kipper é aparentar com \"cobrir\": o pecado é coberto, quitado, para que culpado e Deus santo possam coexistir. Daí a palavra portuguesa \"expiação\": pagar para reconciliar.", "fonteLexica": "STEPBible TBESH H3722" },
+    { "idioma": "hebraico", "termoOriginal": "עֲזָאזֵל", "transliteracao": "azazel", "traducaoLiteral": "bode emissário (para Azazel)", "esclarecimento": "O bode sobre quem Arão confessa os pecados e que é solto no deserto (Lv 16:8-10). Não é uma oferta a um demônio: é o ritual de remoção — o pecado é transferido e levado para longe do acampamento, onde morre sem testemunhas, imagem viva do que Cristo, segundo Hebreus, carrega para fora.", "fonteLexica": "STEPBible TBESH H5799" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 197, "papel": "fundamento_at", "porQueLer": "Levítico 16:1-15: Arão de linho branco entra no santíssimo com sangue — a lógica do Dia da Expiação por dentro." },
+    { "ordem": 198, "papel": "fundamento_at", "porQueLer": "Levítico 16:16-19: até o santuário precisava ser purificado — a mancha do pecado tratada na fonte." },
+    { "ordem": 2462, "papel": "cumprimento_nt", "porQueLer": "Hebreus 9:11-28: a carta lê o ritual antigo e declara o cumprimento único de Cristo, uma vez por todas." }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "O que muda no seu entendimento da cruz quando você a lê com o Dia da Expiação de Levítico 16 ao lado?",
+  "proximoNoSlug": "tabernaculo-e-templo"
+}

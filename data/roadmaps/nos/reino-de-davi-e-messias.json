@@ -1,0 +1,28 @@
+{
+  "slug": "reino-de-davi-e-messias",
+  "trilhaSlug": "fundamentos",
+  "estagio": 2,
+  "perguntaGuia": "Por que os reis de Israel decepcionaram tanto — e de onde veio a esperança de um Rei perfeito?",
+  "tituloMapa": "A Promessa a Davi e o Messias",
+  "eixo": "diacronico",
+  "triageTier": "essencial",
+  "eraIds": ["era-05-reino-unido", "era-06-reino-dividido"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: um rei de cedro, um profeta com um recado maior", "texto": "Davi está instalado numa casa de cedro, enquanto a arca de Deus ainda está sob cortinas (2Sm 7:1-3). Ele quer construir uma casa para Deus. O profeta Natã interrompe com um recado que inverte a direção da obra: não é Davi quem constrói uma casa para Deus; é Deus quem vai construir uma casa — uma dinastia — para Davi. \"A tua casa e o teu reino serão firmados para sempre\" (2Sm 7:16). A promessa não é sobre o palácio: é sobre um trono que nem a morte, nem o exílio, nem reis medíocres poderão encerrar de uma vez." },
+    { "id": "ler", "subtitulo": "Ler: reis que decepcionam, promessa que não decepciona", "texto": "A história subsequente é uma sequência de reis que falham: Salomão sábio e depois idólatra, Roboão impetuoso partindo o reino, e uma longa fila de reis de Israel e Judá que \"fizeram o que era mau aos olhos do Senhor\". A esperança não morre porque não dependia deles: ela se concentra na promessa feita a Davi de que Deus mesmo sustentaria um descendente justo. Por isso os profetas falam de um \"Renovo\" de Davi, um Rei que reinará com justiça (Jr 23), e por isso a genealogia de Jesus em Mateus abre ligando-o a Davi — filho de Davi é título messiânico. Gabriel diz a Maria exatamente na linguagem de 2Sm 7: o filho dela receberá \"o trono de seu pai Davi\" e seu reino não terá fim (Lc 1:32-33)." },
+    { "id": "pesar", "subtitulo": "Pesar: a decepção com reis é parte do argumento", "texto": "A Bíblia não esconde a mediocridade dos reis de Israel; ela a expõe como lição. Se a esperança dependesse de um descendente perfeito de Davi em linha contínua de boas escolhas, ela teria morrido há muito. Ela sobrevive justamente porque a promessa é de Deus: o Messias prometido não é o produto final de uma dinastia impecável, mas o cumprimento dado por Deus apesar dela. Quando você lê os Evangelhos, \"filho de Davi\" não é sobrenome decorativo: é a promessa de 2 Samuel 7 sendo reconhecida em Jesus — o Rei que, diferente de todos os outros, não decepciona." }
+  ],
+  "notasOriginais": [
+    { "idioma": "hebraico", "termoOriginal": "בַּיִת", "transliteracao": "bayit", "traducaoLiteral": "casa", "esclarecimento": "Em 2Sm 7, bayit muda de significado na conversa: Davi quer construir uma bayit (templo) para Deus; Deus promete construir uma bayit (dinastia) para Davi. O jogo de palavras é o coração da cena — Deus quem constrói, sempre.", "fonteLexica": "STEPBible TBESH H1004" },
+    { "idioma": "hebraico", "termoOriginal": "מָשִׁיחַ", "transliteracao": "mashiach", "traducaoLiteral": "ungido", "esclarecimento": "Mashiach — de onde vem \"Messias\" — é o ungido com óleo, separado para uma função: rei, sacerdote ou (raramente) profeta. Não é um título de super-herói: é o homem escolhido e capacitado por Deus para a missão. Jesus é confessado como esse ungido definitivo.", "fonteLexica": "STEPBible TBESH H4899" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 582, "papel": "fundamento_at", "porQueLer": "2 Samuel 7:1-3: Davi em casa de cedro querendo construir para Deus — o palco da promessa invertida." },
+    { "ordem": 583, "papel": "fundamento_at", "porQueLer": "2 Samuel 7:4-17: Natã traz o recado maior — Deus construirá a casa (dinastia) de Davi para sempre." },
+    { "ordem": 1849, "papel": "cumprimento_nt", "porQueLer": "Lucas 1:26-38: a anunciação retoma 2Sm 7 palavra por palavra — trono de Davi, reino sem fim, agora em Maria." }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "Onde você já depositou em pessoas (líderes, reis modernos) uma esperança que só a promessa de Deus pode sustentar? O que muda quando a esperança se apoia nele?",
+  "proximoNoSlug": "salmos-e-sabedoria"
+}

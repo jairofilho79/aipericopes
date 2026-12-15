@@ -1,0 +1,28 @@
+{
+  "slug": "profetas-alem-do-futuro",
+  "trilhaSlug": "fundamentos",
+  "estagio": 2,
+  "perguntaGuia": "Os profetas serviam apenas para prever o fim do mundo — ou eram cobradores da aliança no seu tempo?",
+  "tituloMapa": "Como Ler os Profetas",
+  "eixo": "diacronico",
+  "triageTier": "habilidade",
+  "eraIds": ["era-06-reino-dividido", "era-07-exilio", "era-08-retorno"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: primeiro o juízo sobre o presente, depois a promessa", "texto": "A maior parte da profecia bíblica não é sobre o século XXI: é sobre o próprio século do profeta. Amós, pastor de Tecoa enviado a Israel no auge próspero do reino do norte, abre denunciando as potências vizinhas — e então vira o dedo para o próprio povo: justiça vendida \"por um par de sapatos\", pobres esmagados no portão da cidade (Am 2:6; 5:12). A ordem é proposital: quando um profeta anunciava juízo às nações, servia de contrapeso para dizer \"e agora vocês\". Miqueias resume a cobrança em uma frase que atravessa os séculos: praticar a justiça, amar a misericórdia e andar humildemente com Deus (Mq 6:8)." },
+    { "id": "ler", "subtitulo": "Ler: porta-vozes da aliança, não videntes de plantão", "texto": "\"Profeta\" não é, no hebraico, alguém que prevê o futuro como um horóscopo: navi é porta-voz, quem fala em nome de outro. O trabalho deles era cobrar a aliança no presente — idolatria, injustiça, culto vazio — e, a partir daí, anunciar o que Deus faria: juízo sobre a infidelidade e, além dele, restauração. Isaías 53 é o exemplo supremo de leitura em duas camadas: no seu contexto, o Servo sofredor carrega a culpa do povo de Deus; lido à luz do Novo Testamento, a igreja reconhece nele Jesus crucificado (At 8). A profecia funciona como a perícope: primeiro se escuta o que ela disse na sua hora — só então se percebe até onde ela aponta." },
+    { "id": "pesar", "subtitulo": "Pesar: a pergunta que o profeta faz a nós hoje", "texto": "Quando lemos profecia só como previsão de datas, perdemos o cerne: Deus cobrando de fiéis as práticas da aliança. A linha de Amós a Jesus ensinando nas sinagogas da Galileia é contínua — ele lê Isaías na sinagoga de Nazaré e declara o texto cumprido pela sua presença (Lc 4). Aplicar os profetas hoje não é montar cronogramas do fim: é deixar a cobrança chegar onde ela sempre chegou primeiro: culto sem justiça, fé sem misericórdia, religião que oprime. O profeta que só produz medo do futuro falhou na metade mais simples do ofício — falar ao presente do seu povo." }
+  ],
+  "notasOriginais": [
+    { "idioma": "hebraico", "termoOriginal": "נָבִיא", "transliteracao": "navi", "traducaoLiteral": "porta-voz, profeta", "esclarecimento": "Navi vem da raiz de \"chamar/anunciar\": é quem foi chamado para falar em nome de Deus ao povo. Prever pode fazer parte ocasionalmente, mas o núcleo do ofício é cobrar a aliança no presente — não decifrar o futuro distante.", "fonteLexica": "STEPBible TBESH H5030" },
+    { "idioma": "hebraico", "termoOriginal": "מִשְׁפָּט", "transliteracao": "mishpat", "traducaoLiteral": "justiça, direito, juízo", "esclarecimento": "A palavra que Amós repete: \"corra o juízo como as águas, e a justiça como um rio caudaloso\" (Am 5:24). Mishpat é a ordem certa das relações — o pobre não esmagado, o peso justo na balança. Para os profetas, culto sem mishpat é oferta recusada.", "fonteLexica": "STEPBible TBESH H4941" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 1240, "papel": "fundamento_at", "porQueLer": "Isaías 53: o Servo ferido no lugar de muitos — profecia lida primeiro no seu tempo, relida depois à luz de Cristo." },
+    { "ordem": 1505, "papel": "ancora", "porQueLer": "Amós 5:12-15: justiça no portão da cidade vendida por sapatos — a cobrança da aliança no presente do profeta." },
+    { "ordem": 1865, "papel": "cumprimento_nt", "porQueLer": "Lucas 4:14-15: Jesus ensinando nas sinagogas da Galileia — o ministério profético continua, agora com o cumprimento presente." }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "Onde a cobrança dos profetas — justiça, misericórdia, humildade — tocaria a sua semana se você a ouvisse como contemporâneo, e não como arqueólogo?",
+  "proximoNoSlug": "exilio-e-novo-coracao"
+}

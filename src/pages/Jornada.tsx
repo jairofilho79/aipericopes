@@ -10,6 +10,7 @@ import {
   IconeReiniciar,
 } from '../components/icones'
 import { TempoEstimado } from '../components/TempoEstimado'
+import RoadmapEntrada from '../components/RoadmapEntrada'
 import { loadIndex, refLabel } from '../lib/content'
 import {
   arquivarJornada,
@@ -243,6 +244,7 @@ export default function Jornada() {
     return (
       <section className="jornada">
         <h1>Jornada</h1>
+        <RoadmapEntrada compacto />
         <p className="lead">
           <Link to="/entrar">Entre</Link> para criar e acompanhar suas jornadas de leitura.
         </p>
@@ -256,6 +258,7 @@ export default function Jornada() {
   return (
     <section className="jornada">
       <h1>Jornada</h1>
+      <RoadmapEntrada compacto />
 
       {estado.ativas.length > 0 ? (
         <div className="jornadas-ativas">

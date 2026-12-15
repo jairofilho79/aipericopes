@@ -1,0 +1,30 @@
+{
+  "slug": "tabernaculo-e-templo",
+  "trilhaSlug": "fundamentos",
+  "estagio": 2,
+  "perguntaGuia": "Por que um Deus infinito mandou construir uma tenda e depois um templo para morar com gente falha?",
+  "tituloMapa": "Presença de Deus e Templo",
+  "eixo": "diacronico",
+  "triageTier": "essencial",
+  "eraIds": ["era-03-exodo-deserto", "era-05-reino-unido"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: um Deus que se muda para o acampamento", "texto": "Logo depois da libertação, Deus manda levantar o tabernáculo — uma tenda desmontável, de madeira, couros e tecidos, no meio do acampamento do deserto (Ex 25: \"fazei-me um santuário, para que eu habite no meio deles\"). Note: no meio deles. O Deus que criou céu e terra não exige peregrinação a um monte distante; ele se instala na vizinhança do povo, com a coluna de nuvem e de fogo visível para todos. A tenda não é uma gaiola para conter o infinito — é o gesto de Deus se aproximando de gente que ainda não sabe viver perto dele, com véus, distâncias e cuidados que preparam o encontro em vez de impedi-lo." },
+    { "id": "ler", "subtitulo": "Ler: do tabernáculo ao templo — e ao Verbo que \"tabernaculou\"", "texto": "Séculos depois, Salomão constrói o templo em Jerusalém (1Rs 6): pedra em vez de tecido, mas a mesma lógica — Deus habita no meio do seu povo. Quando o templo é destruído e reconstruído, a presença continua sendo o coração do culto. O Novo Testamento assume esse fio com palavras deliberadas: João escreve que o Verbo \"se fez carne e habitou entre nós\" — o verbo grego é eskenōsen, literalmente \"armou tenda entre nós\". E o Apocalipse fecha o arco: na nova Jerusalém não há templo, \"porque o Senhor Deus Todo-Poderoso e o Cordeiro são o seu templo\" (Ap 21:22) — a tenda virou cidade inteira, a presença não precisa mais de véu." },
+    { "id": "pesar", "subtitulo": "Pesar: presença é o enredo, não o cenário", "texto": "É tentador tratar tabernáculo e templo como arquitetura antiga sem relevância. Mas a Bíblia inteira pode ser lida como a história de uma presença que se aproxima: Deus caminha no jardim (Gn 3), habita na tenda e no templo, se faz carne em Jesus, habita na igreja pelo Espírito e, por fim, faz de tudo a sua morada. A pergunta que o tabernáculo faz a nós hoje não é sobre tecidos e medidas: é sobre o Deus que quer morar no meio — e sobre o que impede, em nós, essa vizinhança de ser o centro da vida, e não um compartimento na agenda." }
+  ],
+  "notasOriginais": [
+    { "idioma": "hebraico", "termoOriginal": "מִשְׁכָּן", "transliteracao": "mishkan", "traducaoLiteral": "morada, habitação", "esclarecimento": "É o nome hebraico do tabernáculo (de shakan, habitar/demorar). A mesma raiz dá shekhinah, termo posterior para a presença manifesta de Deus. O ponto do nome é o lugar: Deus demorando entre o povo, não visitando de longe.", "fonteLexica": "STEPBible TBESH H4908" },
+    { "idioma": "grego", "termoOriginal": "σκηνόω", "transliteracao": "skēnoō", "traducaoLiteral": "armar tenda, habitar em tenda", "esclarecimento": "O verbo de João 1:14 — \"o Verbo se fez carne e habitou (eskenōsen) entre nós\". João escolhe a linguagem de tenda deliberadamente, ecoando o tabernáculo do Êxodo: em Jesus, a presença que morava na tenda mora agora em carne.", "fonteLexica": "STEPBible TBESG G4637" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 131, "papel": "fundamento_at", "porQueLer": "Êxodo 25:1-9: a oferta para levantar o santuário — Deus pedindo uma morada no meio do acampamento." },
+    { "ordem": 2004, "papel": "cumprimento_nt", "porQueLer": "João 1:14-18: o Verbo \"armou tenda\" entre nós — o tabernáculo encontra seu cumprimento em pessoa." },
+    { "ordem": 2643, "papel": "cumprimento_nt", "porQueLer": "Apocalipse 21:9-27: a cidade sem templo, porque Deus e o Cordeiro são o templo — o fim do arco da presença." }
+  ],
+  "vozesFieis": [
+    { "autor": "João Crisóstomo", "era": "séc. IV", "obra": "Homilias sobre o Evangelho de João", "excerto": "Não digas que a carne é indigna de Deus: foi o Verbo que a assumiu, para habitá-la como em morada.", "ressalva": "Paráfrase fiel do argumento de Crisóstomo nas homilias sobre Jo 1: o corpo assumido pelo Verbo não é indigno, é morada." }
+  ],
+  "perguntaReflexaoOpcional": "A presença de Deus mora na sua vida como tenda no centro do acampamento ou como visita ocasional? O que o tabernáculo sugere sobre essa diferença?",
+  "proximoNoSlug": "reino-de-davi-e-messias"
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "ponte-entre-mundos",
+  "trilhaSlug": "fundamentos",
+  "estagio": 0,
+  "perguntaGuia": "O que um texto escrito há milhares de anos para outro povo tem a ver com a minha vida hoje?",
+  "tituloMapa": "A Ponte Entre Mundos",
+  "eixo": "metodo",
+  "triageTier": "habilidade",
+  "eraIds": [],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: dois mundos, um rio entre eles", "texto": "Entre você e Êxodo 19 — Israel acampado diante do Sinai que fumega — há três mil anos, outra língua, outra cultura, outra economia. Não dá para fingir que essa distância não existe, nem atravessá-la pulando direto para \"o que isso significa para mim?\". Duvall e Hays ensinam uma jornada em cinco passos que este roadmap usa em todos os nós: (1) o que o texto significou para os primeiros ouvintes; (2) o que nos separa deles — história, cultura, língua; (3) qual verdade permanente Deus revela ali sobre si mesmo e sobre nós; (4) como essa verdade conversa com o restante da Bíblia; (5) como, então, ela se vive hoje. A ponte se constrói do outro lado." },
+    { "id": "ler", "subtitulo": "Ler: primeiro com os pés no mundo deles", "texto": "Quando Israel chega ao Sinai, acabou de sair da escravidão há poucas semanas. Deus se apresenta como quem já libertou — \"Eu sou o Senhor teu Deus, que te tirei da terra do Egito\" — antes de dar qualquer mandamento. Para os primeiros ouvintes, a Lei não era um manual de regras arbitrário: era a constituição de um povo liberto, que ensinava como viver livre sem voltar a ser escravo nem virar tirano. Só depois de entender isso é que a ponte chega a nós: um Deus que resgata antes de ordenar continua sendo o Deus de Paulo, quando ele escreve a Efésios que ninguém é salvo por obras, mas criado em Cristo para as boas obras. O fundamento não muda; ele atravessa os mundos." },
+    { "id": "pesar", "subtitulo": "Pesar: aplicação não é invenção, é travessia", "texto": "Há dois erros simétricos: parar no passado (\"isso era só para Israel\") e pular direto para o presente (\"isso quer dizer o que eu preciso ouvir\"). A ponte honesta passa pelo passado com respeito e chega ao presente com responsabilidade. Pergunte sempre: o que Deus estava fazendo ali, com aquele povo? O que isso revela dele que continua verdade? Como Jesus e os apóstolos releram isso? E só então: o que muda na minha vida? Quando essa ordem é respeitada, um texto de três mil anos atrás fala com uma força que nenhum devocional apressado consegue — porque ele chega carregando o peso do que realmente disse." }
+  ],
+  "notasOriginais": [
+    { "idioma": "grego", "termoOriginal": "καιρός / χρόνος", "transliteracao": "kairos / chronos", "traducaoLiteral": "tempo oportuno / tempo cronológico", "esclarecimento": "O grego tem duas palavras para tempo. Chronos é o relógio; kairos é o momento carregado de significado. A Bíblia usa os dois: Deus age na história real (chronos), mas os momentos decisivos são kairos — ocasiões em que o céu toca a terra.", "fonteLexica": "STEPBible TBESG G2540; G5550" },
+    { "idioma": "hebraico", "termoOriginal": "אוֹת", "transliteracao": "ot", "traducaoLiteral": "sinal, marca", "esclarecimento": "A Páscoa é dada a Israel como um 'ot, um sinal que atravessa gerações — inclusive a nossa, relida por Jesus na última ceia. Sinais bíblicos não são superstição: são marcos que obrigam cada geração a perguntar \"o que Deus fez?\" em vez de esquecer.", "fonteLexica": "STEPBible TBESH H226" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 118, "papel": "fundamento_at", "porQueLer": "Êxodo 19: Israel diante do Sinai logo após a libertação — a Lei como presente de um Deus que primeiro resgatou." },
+    { "ordem": 2428, "papel": "ancora", "porQueLer": "2 Timóteo 3:1-9: Paulo descreve os últimos dias — leitura do mundo deles que atravessa o rio e alcança o nosso." },
+    { "ordem": 2346, "papel": "aplicacao", "porQueLer": "Efésios 4:17-32: a ética nova de quem deixou para trás o velho modo de viver — a ponte concluída em prática." }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "Escolha um texto antigo que você já tentou aplicar direto. Refaça a ponte: o que ele disse àqueles ouvintes? O que continua verdade para você?",
+  "proximoNoSlug": "manuscritos-traducoes-originais"
+}

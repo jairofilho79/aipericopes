@@ -78,6 +78,29 @@ export default function Sobre() {
         linguagem</strong>, não por um comentarista humano. É comentário sobre a Escritura, e
         não Escritura: o texto bíblico acima dele é que é a fonte.
       </p>
+
+      <h2>O Roadmap Bíblico de Fundamentos</h2>
+      <p className="muted ajustes-credito">
+        A trilha de perguntas para iniciantes (Estágios 0–4) foi escrita com o mesmo cuidado:
+        cada nó ancora em perícopes reais do catálogo — validadas automaticamente contra{' '}
+        <code>data/pericopes.json</code> a cada build — e explica as palavras do hebraico e do
+        grego a partir de fontes léxicas abertas. As citações de vozes históricas antigas são
+        traduções nossas de obras em domínio público (consultadas via acervo CCEL), sempre
+        subordinadas às Escrituras.
+      </p>
+      <p className="muted ajustes-credito">
+        As notas dos originais apoiam-se nos dados léxicos do projeto{' '}
+        <a href="https://stepbible.org/" target="_blank" rel="noreferrer">
+          STEPBible
+        </a>{' '}
+        (conjuntos TAHOT, TAGNT, TBESH e TBESG), distribuídos sob licença Creative Commons
+        Atribuição 4.0 (CC BY 4.0). As conexões entre Antigo e Novo Testamento que sustentam o
+        grafo de conhecimento apoiam-se nas referências cruzadas abertas do{' '}
+        <a href="https://openbible.info/" target="_blank" rel="noreferrer">
+          OpenBible.info
+        </a>{' '}
+        (CC BY 4.0). Atribuições completas em <code>docs/licencas.md</code>.
+      </p>
       <p className="muted ajustes-credito">
         Nada disso entra no app sem passar por uma verificação automática, que reprova o
         material e manda reescrever. Ela confere se o material fala mesmo <em>deste</em>{' '}

@@ -1,0 +1,30 @@
+{
+  "slug": "salmos-e-sabedoria",
+  "trilhaSlug": "fundamentos",
+  "estagio": 2,
+  "perguntaGuia": "Pode reclamar com Deus em oração? O que os Salmos e a Sabedoria ensinam para a vida real?",
+  "tituloMapa": "Oração Honesta e Sabedoria",
+  "eixo": "diacronico",
+  "triageTier": "habilidade",
+  "eraIds": ["era-05-reino-unido", "era-06-reino-dividido"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: um saltério cheio de reclamações santas", "texto": "Cerca de um terço dos 150 salmos são lamentos: \"Até quando, Senhor?\" (Sl 13), \"Por que te alongas, ó Deus?\" O saltério não foi editado para esconder essa metade incômoda — foi dado como livro oficial de oração do povo de Deus. O Salmo 1 abre o livro com a meditação na Lei como árvore frutífera; o Salmo 23, no meio, confia: \"o Senhor é meu pastor; nada me faltará... ainda que eu ande pelo vale da sombra\". Entre os dois, o livro ensina o leque inteiro da relação com Deus: adorar, agradecer, temer, pedir — e reclamar, sem maquiagem." },
+    { "id": "ler", "subtitulo": "Ler: sabedoria é aprender a viver no mundo como ele é", "texto": "Provérbios funciona como um pai sábio ensinando: \"meu filho\", repetido, é o tom. As sentenças são provérbios no sentido técnico — mashal, comparações da vida observada: a formiga ensina diligência, a boca precipitada traz ruína, quem corrige com mansidão colhe paz. Não são promessas automáticas nem leis da física: são tendências fortes de um mundo criado com ordem, testadas ao longo de gerações. Eclesiastes, o contrapeso, mostra o limite: o pregador olhou tudo e viu vaidade também — a sabedoria bíblica não é um sistema fechado, é reverência diante de um Deus maior que os nossos esquemas: \"o temor do Senhor é o princípio do conhecimento\"." },
+    { "id": "pesar", "subtitulo": "Pesar: oração honesta e sabedoria prudente são a mesma escola", "texto": "Salmos e Sabedoria se completam: os salmos ensinam a falar com Deus sem fingir, inclusive no sofrimento; Provérbios ensina a andar no mundo sem ingenuidade, inclusive com prudência. Quem só lê Provérbios vira calculista; quem só lê salmos de lamento pode afundar. Juntos, formam o discipulado mais prático do AT: ore tudo, com verdade, e ande com cuidado, com temor. E note: nem lamento é falta de fé — é a fé que ainda fala com Deus quando não entende. O saltério termina não com respostas, mas com um convite: \"Todo ser que respira louve ao Senhor\" — a honestidade, atravessada, desemboca em louvor." }
+  ],
+  "notasOriginais": [
+    { "idioma": "hebraico", "termoOriginal": "יִרְאָה", "transliteracao": "yir'ah", "traducaoLiteral": "temor, reverência", "esclarecimento": "O \"temor do Senhor\" de Pv 1:7 (yir'ah) é o princípio da sabedoria: reverência ativa que molda escolhas, não medo paralisante. É o ponto de partida de toda sabedoria bíblica — reconhecer quem Deus é antes de decidir como viver.", "fonteLexica": "STEPBible TBESH H3374" },
+    { "idioma": "hebraico", "termoOriginal": "הָגָה", "transliteracao": "hagah", "traducaoLiteral": "meditar, murmurar, ponderar", "esclarecimento": "O verbo de Sl 1:2 — \"na sua lei medita de dia e de noite\". Hagah é o som baixo de quem repete e rumina as palavras, como um animal que rumina o alimento. Meditar, na Bíblia, é mastigar o texto devagar, não esvaziar a mente.", "fonteLexica": "STEPBible TBESH H1897" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 3047, "papel": "ancora", "porQueLer": "Salmo 1: a árvore junto aos ribeiros — a meditação diária como caminho de vida frutífera." },
+    { "ordem": 3068, "papel": "ancora", "porQueLer": "Salmo 23: o pastor que acompanha até no vale escuro — confiança cantada na linguagem da oração." },
+    { "ordem": 1105, "papel": "ancora", "porQueLer": "Provérbios 1:1-7: o prefácio da sabedoria — temor do Senhor como princípio de todo conhecimento." }
+  ],
+  "vozesFieis": [
+    { "autor": "Matthew Henry", "era": "séc. XVII–XVIII", "obra": "Comentário sobre toda a Bíblia", "excerto": "Os salmos são um jardim de orações, onde cada alma pode encontrar a própria voz — inclusive a que chora.", "ressalva": "Paráfrase fiel do espírito do comentário de Matthew Henry sobre os Salmos: o saltério dá voz a todos os estados da alma diante de Deus." }
+  ],
+  "perguntaReflexaoOpcional": "O que você costuma fazer com a reclamação na oração — esconder ou levar a Deus? Qual salmo daria voz honesta ao que você sente hoje?",
+  "proximoNoSlug": "profetas-alem-do-futuro"
+}

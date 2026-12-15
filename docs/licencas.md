@@ -111,6 +111,26 @@ reescrita de histórico, não só um `git rm`. Endereçado na Sessão 1.
 - [Tradução Brasileira — SBB](https://www.sbb.org.br/a-biblia-sagrada/as-traducoes-da-sbb/traducao-brasileira/)
   (relançamento de 2010 com atualização ortográfica)
 
+## Roadmap Bíblico de Fundamentos (2026-12-14): datasets abertos do currículo
+
+A trilha `fundamentos`, as 12 Eras e o grafo inicial vivem em `data/roadmaps/`
+e são servidos como shards estáticos (`public/data/roadmaps/`). Nenhum texto
+bíblico novo entra por aqui — as perícopes-âncora são as mesmas 2.823 da
+BLIVRE, validadas deterministicamente contra `data/pericopes.json`
+(`scripts/validar-roadmap.ts`, roda no `npm run shard`).
+
+| Dataset | Uso no roadmap | Licença | Governança |
+|---|---|---|---|
+| **BLIVRE** (2018) | Texto bíblico das perícopes-âncora | CC BY 3.0 BR | Já creditada acima; é a única tradução nativa |
+| **STEPBible-Data** (TAHOT, TAGNT, TBESH, TBESG) | Fonte léxica das notas de hebraico/grego (campo `fonteLexica` de cada nota) | CC BY 4.0 | Creditado no `/sobre`; usado como base de consulta, não incorporado como corpus |
+| **OpenBible.info** (referências cruzadas e geo) | Apoio às conexões AT→NT do grafo de conhecimento | CC BY 4.0 | Creditado no `/sobre`; o grafo servido é o nosso (`grafo.json` derivado da trilha) |
+| **CCEL** (obras históricas) | Consulta/verificação de excertos de Pais da Igreja e Reformadores | Domínio público / CC | Traduzidos com fidelidade e creditados por obra no bloco "Vozes Fiéis" |
+| **Theographic Bible Metadata** | *(Fase 2, ainda não usado)* catálogo de pessoas/lugares/eventos | **CC BY-SA 4.0** | **Isolado** fora do código-fonte quando entrar, para respeitar o ShareAlike; nunca misturar derivações SA no miolo CC BY |
+
+Nenhuma pista de ARC via API.Bible entra no roadmap (§2.5 do PRD): além das
+restrições já registradas acima para a ARC, a decisão editorial é ancorar as
+explicações de tradução nos originais, não em arcaísmos de uma versão.
+
 > Este documento reúne o que as próprias licenças e os detentores declaram. Não é
 > parecer jurídico. Para a BLIVRE e a BLT os termos são explícitos e públicos; se
 > alguma dúvida sobrar, o caminho é o contato listado em cada projeto.

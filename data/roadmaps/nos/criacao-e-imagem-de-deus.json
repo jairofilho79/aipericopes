@@ -1,0 +1,30 @@
+{
+  "slug": "criacao-e-imagem-de-deus",
+  "trilhaSlug": "fundamentos",
+  "estagio": 1,
+  "perguntaGuia": "Se Deus criou tudo bom e nos fez à Sua imagem, o que isso diz sobre o valor e o propósito da vida?",
+  "tituloMapa": "Criação e Imagem de Deus",
+  "eixo": "diacronico",
+  "triageTier": "essencial",
+  "eraIds": ["era-01-criacao-queda"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: \"viu Deus que era bom\" sete vezes", "texto": "Gênesis 1 repete um refrão: Deus vê o que fez e declara que é bom — luz, firmamento, terra, plantas, astros, animais. Nada disso é acidente nem obra de guerra entre deuses rivais, como nos mitos vizinhos do antigo Oriente, onde o mundo nasce de briga sangrenta entre divindades. Aqui, um só Deus fala — \"haja luz\" — e o mundo responde com ordem e beleza. A criação é boa antes de qualquer religião: o chão da Bíblia é um mundo querido, não um erro a ser descartado." },
+    { "id": "ler", "subtitulo": "Ler: feitos à imagem, colocados para cuidar", "texto": "No clímax, Deus diz: \"Façamos o homem à nossa imagem, conforme a nossa semelhança\" (Gn 1:26). No mundo antigo, \"imagem\" era linguagem de rei: a estátua do imperador nos territórios dizia \"este representa o rei\". Dizer que todo ser humano é imagem de Deus é dizer que cada pessoa representa o Criador na criação — com dignidade que não depende de utilidade, beleza ou crença. E a imagem não é para contemplação passiva: Deus abençoa e encarrega — \"sede fecundos, multiplicai-vos, enchei a terra e sujeitai-a; cuidai do jardim\". Valor e vocação nascem juntos: somos imagem para cultivar, não para explorar nem para nos exaltar." },
+    { "id": "pesar", "subtitulo": "Pesar: por que isso muda tudo o resto", "texto": "Se a vida humana é imagem de Deus, nenhuma pessoa é descartável, e o trabalho, o corpo, a sexualidade, a arte e o cuidado da criação têm peso eterno — não são assuntos \"menores\" da fé. O Salmo 8 canta a mesma verdade com assombro: o ser humano, tão pequeno diante da lua e das estrelas, foi coroado de glória e honra. E João abre seu Evangelho ecoando Gênesis — \"No princípio era o Verbo\" — declarando que o mesmo Deus que criou se fez carne. A criação não é prólogo descartável: é o fundamento sobre o qual toda a história se apoia, e a história termina voltando a ela, renovada." }
+  ],
+  "notasOriginais": [
+    { "idioma": "hebraico", "termoOriginal": "צֶלֶם", "transliteracao": "tselem", "traducaoLiteral": "imagem, representação", "esclarecimento": "É a palavra de Gn 1:26 para a imagem de Deus. Tselem era usada para estátuas representantes de reis e deuses: dizer que o ser humano é tselem de Deus é dizer que cada pessoa o representa visivelmente no mundo — realeza delegada a todos, não a poucos.", "fonteLexica": "STEPBible TBESH H6754" },
+    { "idioma": "hebraico", "termoOriginal": "טוֹב", "transliteracao": "tov", "traducaoLiteral": "bom", "esclarecimento": "O refrão de Gênesis 1 — \"viu Deus que era bom\" — usa tov, palavra que em hebraico cobre bondade, beleza e adequação. A criação é declarada boa pelo seu Autor antes de qualquer juízo humano sobre ela.", "fonteLexica": "STEPBible TBESH H2896" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 0, "papel": "fundamento_at", "porQueLer": "Gênesis 1 inteiro: o fundamento de tudo — um Deus que cria falando, um mundo bom, humanos à imagem a quem cultivar." },
+    { "ordem": 3054, "papel": "ancora", "porQueLer": "Salmo 8: a resposta orante à criação — o ser humano pequeno e, ainda assim, coroado de glória." },
+    { "ordem": 2002, "papel": "cumprimento_nt", "porQueLer": "João 1:1-5 ecoa Gênesis deliberadamente: o Criador se faz carne — a criação e a encarnação se ligam." }
+  ],
+  "vozesFieis": [
+    { "autor": "Irineu de Lião", "era": "séc. II", "obra": "Contra as Heresias", "excerto": "A glória de Deus é o ser humano vivo; e a vida do homem é a visão de Deus.", "ressalva": "Frase célebre de IRINEU (Adv. Haer. 4.20.7), em tradução livre: a dignidade humana é gloriosa porque foi feita para Deus." }
+  ],
+  "perguntaReflexaoOpcional": "Se cada pessoa é imagem de Deus, o que muda no modo como você trata as pessoas à sua volta — e a si mesmo?",
+  "proximoNoSlug": "queda-e-pecado"
+}

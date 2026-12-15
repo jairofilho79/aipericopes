@@ -1,0 +1,28 @@
+{
+  "slug": "como-ler-as-cartas",
+  "trilhaSlug": "fundamentos",
+  "estagio": 3,
+  "perguntaGuia": "Por que as cartas do Novo Testamento começam com quem Deus é antes de dizer o que fazer?",
+  "tituloMapa": "Como Ler as Cartas Apostólicas",
+  "eixo": "metodo",
+  "triageTier": "habilidade",
+  "eraIds": ["era-11-igreja-primitiva"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: primeiro quem Deus é, depois o que fazer", "texto": "Abra Efésios no meio: o capítulo 2 inteiro fala do que Deus fez — estávamos mortos, ele nos vivificou, nos assentou nos lugares celestiais — e só no capítulo 4 Paulo muda de verbo: \"rogo-vos que andeis como é digno da vocação\". Filipenses repete a arquitetura: Cristo esvaziado e exaltado no capítulo 2, e só então os imperativos práticos. Romanos passa três capítulos declarando o evangelho antes de pedir corpos como sacrifício no capítulo 12. Não é enrolação devocional: é o método. Nas cartas, indicativo (o que Deus fez) vem antes do imperativo (o que você faz) — a identidade recebida é a energia da obediência." },
+    { "id": "ler", "subtitulo": "Ler: cada carta responde a um problema concreto", "texto": "Nenhuma carta foi escrita no vácuo. Gálatas responde à crise de quem queria impor a Lei aos convertidos gentios; Coríntios, a uma igreja dividida e imatura; Filipenses, escrita da prisão, agradece uma oferta e confessa contentamento na escassez. Quando o imperativo parece estranho ou pesado, pergunte pelo problema da igreja: o escândalo com o irmão fraco, a divisão por líderes, a confusão sobre dons. E note o que a carta não é: um manual sistemático de ética abstrata. Ela é uma conversa pastoral costurada numa situação — e lê-la assim evita transformar conselhos situados em leis universais instantâneas, e vice-versa: evita também descartar como \"só para eles\" o que é teologia permanente sobre Deus." },
+    { "id": "pesar", "subtitulo": "Pesar: uma regra de leitura para cartas inteiras", "texto": "Três movimentos protegem o leitor de cartas: (1) localize remetente, destinatários e a crise — por que esta carta, para esta igreja, agora? (2) separe indicativo de imperativo — o que Deus fez vem antes do que devemos fazer, e ler só os imperativos vira legalismo. (3) pergunte o que é princípio permanente e o que é forma situada — o princípio (generosidade, unidade do corpo) atravessa os séculos; a forma (beijo santo, véus) expressa o princípio dentro daquela cultura. Paulo mesmo ensinou Timóteo a manusear a Escritura inteira: ler a carta inteira, na ordem dela, com o indicativo empurrando o imperativo, é a ponte entre o mundo deles e o nosso." }
+  ],
+  "notasOriginais": [
+    { "idioma": "grego", "termoOriginal": "ἐπιστολή", "transliteracao": "epistolē", "traducaoLiteral": "carta, epístola", "esclarecimento": "Epistolē é o termo comum para carta no mundo grego. As cartas do NT não são tratados abstratos: seguem o formato real das cartas antigas — remetente, destinatário, saudação, ação de graças, corpo, exortações e despedida. Saber o formato ajuda a não pular direto ao verso favorito.", "fonteLexica": "STEPBible TBESG G1992" },
+    { "idioma": "grego", "termoOriginal": "παρακαλῶ", "transliteracao": "parakalō", "traducaoLiteral": "rogo, exorto, encorajo", "esclarecimento": "O verbo que abre as grandes transições imperativas (Rm 12:1; Ef 4:1). Parakalō é palavra de quem consola e convoca ao mesmo tempo — \"rogo-vos\". O imperativo paulino nasce da misericórdia declarada, não da ameaça: é pedido entre amigos, com a teologia inteira por trás.", "fonteLexica": "STEPBible TBESG G3870" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 2341, "papel": "ancora", "porQueLer": "Efésios 2:11-18: o indicativo em ação — de dois povos distantes, um só novo homem em Cristo, antes de qualquer ordem." },
+    { "ordem": 2360, "papel": "ancora", "porQueLer": "Filipenses 2:1-4: \"completai a minha alegria\" — o imperativo brotando da exortação à unidade, dentro de uma carta de gratidão." },
+    { "ordem": 2429, "papel": "aplicacao", "porQueLer": "2 Timóteo 3:10-17: Paulo perto do fim, ensinando Timóteo a permanecer nas Escrituras — o manual do leitor de cartas." }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "Na sua leitura de cartas, você costuma começar pelos imperativos que cobram? O que muda quando o indicativo de quem Deus é vem primeiro?",
+  "proximoNoSlug": "graca-fe-e-obras"
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "reino-de-deus-em-jesus",
+  "trilhaSlug": "fundamentos",
+  "estagio": 3,
+  "perguntaGuia": "O que Jesus queria dizer ao anunciar que \"o Reino de Deus está próximo\"?",
+  "tituloMapa": "O Reino de Deus Já e Ainda Não",
+  "eixo": "diacronico",
+  "triageTier": "essencial",
+  "eraIds": ["era-10-jesus"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: a primeira frase do sermão público de Jesus", "texto": "Marcos resume a estreia de Jesus numa frase: \"O tempo está cumprido, e o reino de Deus está próximo; arrependei-vos e crede no evangelho\" (Mc 1:15). Lucas mostra o mesmo Jesus nas sinagogas da Galileia, ensinando e sendo glorificado por todos (Lc 4:14-15) — e logo depois, em Nazaré, lendo Isaías e declarando: \"Hoje se cumpriu esta Escritura\". O Reino anunciado não é, no primeiro momento, um mapa de territórios nem um cronograma político: é o governo de Deus chegando na pessoa de Jesus — nas curas, no perdão, na expulsão do mal — e exigindo resposta imediata: arrependimento e fé." },
+    { "id": "ler", "subtitulo": "Ler: já aqui, ainda não completo", "texto": "O Novo Testamento sustenta duas afirmações ao mesmo tempo. Já: \"se é pelo dedo de Deus que eu expulso demônios, então é chegado a vós o reino de Deus\" (Lc 11:20) — onde Jesus age, o Reino já irrompeu. Ainda não: o mesmos Jesus ensina a orar \"venha o teu reino\" no futuro, e os discípulos em Atos 1 ainda perguntam \"restaurarás neste tempo o reino a Israel?\". A tensão não é confusão: é a estrutura da esperança cristã. O Reino já chegou no Rei e nos seus atos; ainda não chegou na consumação visível de todas as coisas. O Sermão do Monte é o retrato dessa vida já-reino: bem-aventuranças para os pobres de espírito, não para os autossuficientes." },
+    { "id": "pesar", "subtitulo": "Pesar: nem só futuro distante, nem só transformação imediata", "texto": "Dois erros esvaziam a frase de Jesus. O primeiro adia tudo para o fim: o Reino fica tão futuro que não muda nada hoje, e a fé vira espera passiva. O segundo exige tudo agora: confunde o Reino com programas humanos e se decepciona quando o mundo não vira o céu por decreto. A leitura de Marcos 1 sustenta os dois tempos juntos: o Reino está próximo porque o Rei chegou — arrependei-vos, crede — e a sua vinda completa é o que a oração do Pai Nosso continua pedindo todos os dias. Perto o bastante para mudar hoje; futuro o bastante para não termos ilusão de já termos chegado." }
+  ],
+  "notasOriginais": [
+    { "idioma": "grego", "termoOriginal": "βασιλεία", "transliteracao": "basileia", "traducaoLiteral": "reino, reinado", "esclarecimento": "Basileia, no grego bíblico, é menos \"território\" e mais \"reinado\": o governo efetivo de Deus. Quando Jesus anuncia que o reino está próximo, anuncia que Deus reina — e que esse reinado chegou na sua pessoa e nos seus atos antes da consumação final.", "fonteLexica": "STEPBible TBESG G932" },
+    { "idioma": "grego", "termoOriginal": "μετανοέω", "transliteracao": "metanoeō", "traducaoLiteral": "arrepender-se, mudar a rota da mente", "esclarecimento": "A resposta pedida ao anúncio do Reino (Mc 1:15) é metanoeō: literalmente, ir além da mente atual — reorientar o pensamento e a rota inteira. Arrependimento, na Bíblia, não é só tristeza pelo pecado: é mudança de direção rumo ao Rei que chegou.", "fonteLexica": "STEPBible TBESG G3340" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 1748, "papel": "ancora", "porQueLer": "Marcos 1:1-11: o anúncio urgente do Reino — tempo cumprido, arrependimento e fé, na primeira cena pública." },
+    { "ordem": 1865, "papel": "ancora", "porQueLer": "Lucas 4:14-15: Jesus ensinando nas sinagogas da Galileia com a fama se espalhando — o Reino em ação pública." },
+    { "ordem": 1610, "papel": "aplicacao", "porQueLer": "Mateus 5:1-12: as bem-aventuranças, o retrato de quem vive o Reino já presente — pobres de espírito e pacificadores." }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "Como a tensão \"já e ainda não\" muda a sua oração \"venha o teu reino\"? O que você já vive do Reino hoje — e o que ainda espera?",
+  "proximoNoSlug": "cruz-e-justificacao"
+}

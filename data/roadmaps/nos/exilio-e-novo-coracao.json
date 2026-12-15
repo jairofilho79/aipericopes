@@ -1,0 +1,28 @@
+{
+  "slug": "exilio-e-novo-coracao",
+  "trilhaSlug": "fundamentos",
+  "estagio": 2,
+  "perguntaGuia": "Quando tudo desmorona e o povo vai para o exílio, o plano de Deus fracassou?",
+  "tituloMapa": "Exílio e Nova Aliança",
+  "eixo": "diacronico",
+  "triageTier": "essencial",
+  "eraIds": ["era-07-exilio", "era-08-retorno", "era-09-silencio-intertestamentario"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: Jerusalém cai — e Deus não é pego de surpresa", "texto": "Em 586 a.C., a Babilônia destrói Jerusalém, queima o templo e leva o povo cativo. Para qualquer leitura superficial, esse é o fim da história: as promessas a Davi ruíram junto com os muros. Mas os profetas do exílio leem a catástrofe de outro modo. Jeremias, que viu cair, promete uma nova aliança diferente da do Sinai: \"Porei a minha lei no seu interior e a escreverei no seu coração\" (Jr 31:33). Ezequiel, já no exílio, recebe a imagem mais forte: Deus tirará o \"coração de pedra\" e dará um \"coração de carne\", e porá nele o seu Espírito para que o povo ande nos estatutos dele (Ez 36:26-27) — o problema nunca foi informação; era o coração." },
+    { "id": "ler", "subtitulo": "Ler: o exílio como disciplina dentro da aliança, não como seu fim", "texto": "A teologia do exílio é a de Deuteronômio 28-30 aplicada: a aliança previa bênção para obediência e exílio para rebelião teimosa — e previa, logo depois, a restauração. O exílio, portanto, não é Deus perdendo o controle; é Deus cobrando a própria palavra, inclusive a parte ameaçadora, para poder cumprir a parte misericordiosa. Jeremias escreve aos exilados mandando \"buscai a paz da cidade\" onde estavam (Jr 29) — a vida com Deus continua possível longe do templo. E o remanescente volta décadas depois a reconstruir, carregando as promessas do coração novo como o próximo capítulo da história, não como nota de rodapé." },
+    { "id": "pesar", "subtitulo": "Pesar: quando o plano parece falhar, a promessa se aprofunda", "texto": "O exílio ensina algo que atravessa toda a Bíblia: a fidelidade de Deus não é medida por sucessos visíveis imediatos. O cumprimento das promessas de Jeremias 31 e Ezequiel 36 não veio na reconstrução modesta do templo — veio séculos depois, quando o Espírito prometido desceu em Pentecostes e a nova aliança foi selada no sangue de Cristo. Paulo relê o véu de Moisés e o coração novo em 2 Coríntios 3 para dizer que a glória da nova aliança é superior. Para quem está no meio de um desmoronamento, o exílio diz: a queda não é o ponto final; pode ser o lugar onde Deus troca a pedra por carne." }
+  ],
+  "notasOriginais": [
+    { "idioma": "hebraico", "termoOriginal": "לֵב", "transliteracao": "lev", "traducaoLiteral": "coração (centro do ser)", "esclarecimento": "Lev, em hebraico, é mais que emoção: é a sede do pensamento, da vontade e da decisão. \"Coração de carne\" em Ez 36 não é sentimentalismo — é um centro de decisão renovado, capaz de responder a Deus. O problema do exílio não era falta de regras; era o lev de pedra.", "fonteLexica": "STEPBible TBESH H3820" },
+    { "idioma": "hebraico", "termoOriginal": "בְּרִית חֲדָשָׁה", "transliteracao": "berit chadashah", "traducaoLiteral": "nova aliança", "esclarecimento": "A expressão de Jr 31:31 — berit chadashah, literalmente \"aliança nova\" (o termo do qual vem \"Novo Testamento\"). Chadash é novo em qualidade e frescor, não uma segunda edição: Jeremias promete um tipo de relação que o Sinai não produziu, com a lei escrita por dentro.", "fonteLexica": "STEPBible TBESH H1285; H2319" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 1285, "papel": "fundamento_at", "porQueLer": "Jeremias 31: a nova aliança prometida no meio da ruína — lei no coração em vez de tábuas externas." },
+    { "ordem": 1395, "papel": "fundamento_at", "porQueLer": "Ezequiel 36: coração de pedra trocado por coração de carne, Espírito dado — o diagnóstico do problema humano." },
+    { "ordem": 2297, "papel": "cumprimento_nt", "porQueLer": "2 Coríntios 3: Paulo relê Moisés e a nova aliança — o ministério do Espírito que escreve no coração." }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "Onde você já leu uma queda como fim da história de Deus com você? O que Jeremias 31 e Ezequiel 36 dizem quando a leitura muda?",
+  "proximoNoSlug": "quatro-evangelhos-um-jesus"
+}

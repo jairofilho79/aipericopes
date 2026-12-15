@@ -16,7 +16,8 @@ import AbaLouvores from '../components/AbaLouvores'
 import ReferenciasSheet from '../components/ReferenciasSheet'
 import AbaReferencias from '../components/AbaReferencias'
 import { obterCitacoesParaVersiculos } from '../lib/louvores'
-import { estadoDeContexto, origemDaReferencia, qsDeContexto } from '../lib/contexto-leitura'
+import { estadoDeContexto, origemDaReferencia, origemRoadmap, qsDeContexto } from '../lib/contexto-leitura'
+import { carregarNo, urlDoNo } from '../lib/roadmap'
 import { chamadasPorPalavra, pontosDeChamada, type Chamada, type PontoDeChamada } from '../lib/chamadas-texto'
 import { contarReferencias, obterReferenciasDaPericope, type NotaReferencia } from '../lib/referencias'
 import { authClient } from '../lib/auth-client'
@@ -42,7 +43,7 @@ import {
   getPericope,
   loadIndex,
   posicaoNoLivro,
-  proximaNoTestamento,
+  proximoPassoDeLeitura,
   refLabel,
 } from '../lib/content'
 import { paragraphize, alvosDaResenha, MAX_PARAGRAFOS } from '../lib/paragraphize'
@@ -88,7 +89,7 @@ import { useSyncRefresh } from '../lib/use-sync-refresh'
 import { testamentLabel, testamentOf } from '../lib/testament'
 
 type NotesTab = 'anotacoes' | 'topicos' | 'conversar' | 'louvores' | 'referencias'
-type Vizinha = { ordem: number; titulo: string; narrado: boolean }
+type Vizinha = { ordem: number; titulo: string; narrado: boolean; rota?: string }
 
 function encontrarFaixasJesus(texto: string, frases?: string[]): { start: number; end: number }[] {
   if (!frases || frases.length === 0) return []
@@ -339,13 +340,14 @@ function PagerLado({
   const ariaNav = `${proxima ? 'Próxima' : 'Anterior'}: ${v.titulo}`
   const tituloAtalho = `Atalho: ${proxima ? '→' : '←'}`
   // Com narração a borda é do `.pager-lado`; sem, o link carrega ghost/cta.
+  const destinoUrl = v.rota ?? `/leitura/${v.ordem}`
   const chrome = v.narrado ? '' : primario ? ' cta' : ' ghost'
   const linkNav = (
     <Link
       className={`pager-link${proxima ? ' pager-next' : ''}${chrome}`}
       aria-label={ariaNav}
       title={tituloAtalho}
-      to={comQs(`/leitura/${v.ordem}`)}
+      to={comQs(destinoUrl)}
       state={estado}
     >
       {!proxima && !v.narrado && seta}
@@ -355,10 +357,11 @@ function PagerLado({
   )
   if (!v.narrado) return linkNav
   // Fones na borda da direção: antes no "anterior", depois no "próxima".
+  const ouvirUrl = v.rota ? `${v.rota}?ouvir=1` : `/leitura/${v.ordem}?ouvir=1`
   const ouvir = (
     <Link
       className="pager-ouvir"
-      to={comQs(`/leitura/${v.ordem}?ouvir=1`)}
+      to={comQs(ouvirUrl)}
       state={estado}
       aria-label={`Ouvir ${v.titulo}`}
       title="Ouvir"
@@ -406,6 +409,23 @@ export default function Leitura() {
   // jornada a origem estava (só para nomear o destino "Jornada", sem mexer na rota).
   const origemOrdem = origemDaReferencia(searchParams)?.ordem ?? null
   const origemVersiculo = origemDaReferencia(searchParams)?.versiculoId ?? null
+  // Chegou por uma perícope-âncora do Roadmap: barra discreta volta à pergunta.
+  const retornoRoadmap = origemRoadmap(searchParams)
+  const [perguntaRoadmap, setPerguntaRoadmap] = useState<string | null>(null)
+  useEffect(() => {
+    if (!retornoRoadmap) {
+      setPerguntaRoadmap(null)
+      return
+    }
+    let vivo = true
+    void carregarNo(retornoRoadmap.noSlug)
+      .then((no) => vivo && setPerguntaRoadmap(no?.perguntaGuia ?? null))
+      .catch(() => vivo && setPerguntaRoadmap(null))
+    return () => {
+      vivo = false
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [retornoRoadmap?.trilhaSlug, retornoRoadmap?.noSlug])
   const jid = searchParams.get('jid')
   const [origemRotulo, setOrigemRotulo] = useState<string | null>(null)
   const [jornadaDaOrigem, setJornadaDaOrigem] = useState<Jornada | null>(null)
@@ -683,6 +703,22 @@ export default function Leitura() {
           return v ? { ordem: v.ordem, titulo: v.titulo_pericope_pt, narrado: v.narrado } : null
         }
 
+        const obterProximaVizinha = (o: number): Vizinha | null => {
+          const passo = proximoPassoDeLeitura(all, o)
+          if (passo?.tipo === 'introducao') {
+            return {
+              ordem: passo.primeiraOrdem,
+              titulo: `Introdução: ${passo.livro}`,
+              narrado: false,
+              rota: `/introducao/${passo.slug}`,
+            }
+          }
+          if (passo?.tipo === 'pericope') {
+            return vizinha(passo.ordem)
+          }
+          return null
+        }
+
         if (jornadaId) {
           const j = await getJornada(jornadaId)
           if (j) {
@@ -696,12 +732,12 @@ export default function Leitura() {
           } else {
             setJornadaAtiva(null)
             setPrev(vizinha(anteriorNoTestamento(all, ordem)))
-            setNext(vizinha(proximaNoTestamento(all, ordem)))
+            setNext(obterProximaVizinha(ordem))
           }
         } else {
           setJornadaAtiva(null)
           setPrev(vizinha(anteriorNoTestamento(all, ordem)))
-          setNext(vizinha(proximaNoTestamento(all, ordem)))
+          setNext(obterProximaVizinha(ordem))
         }
 
         // Rascunho, edição e confirmação zeram por TROCA DE PERÍCOPE, não por
@@ -972,9 +1008,15 @@ export default function Leitura() {
 
   const location = useLocation()
   const irParaVizinha = useCallback(
-    (destino: number) => {
+    (v: Vizinha) => {
       const qs = qsDeContexto(searchParams)
-      navigate(`/leitura/${destino}${qs ? `?${qs}` : ''}`, {
+      const baseDestino = v.rota ?? `/leitura/${v.ordem}`
+      const url = qs
+        ? baseDestino.includes('?')
+          ? `${baseDestino}&${qs}`
+          : `${baseDestino}?${qs}`
+        : baseDestino
+      navigate(url, {
         state: estadoDeContexto(location.state, searchParams),
       })
     },
@@ -982,11 +1024,11 @@ export default function Leitura() {
   )
 
   const irAnterior = useCallback(() => {
-    if (prev) irParaVizinha(prev.ordem)
+    if (prev) irParaVizinha(prev)
   }, [prev, irParaVizinha])
 
   const irProxima = useCallback(() => {
-    if (next) irParaVizinha(next.ordem)
+    if (next) irParaVizinha(next)
   }, [next, irParaVizinha])
 
   useSwipeNav(rootRef, { onPrev: irAnterior, onNext: irProxima, enabled: p !== null })
@@ -1483,6 +1525,13 @@ export default function Leitura() {
         className={narracaoUsada ? 'leitura narracao-ativa' : 'leitura'}
         ref={rootRef}
       >
+        {retornoRoadmap && (
+          <p className="roadmap-retorno">
+            <Link to={urlDoNo(retornoRoadmap.trilhaSlug, retornoRoadmap.noSlug)}>
+              ← Voltar à pergunta{perguntaRoadmap ? `: ${perguntaRoadmap}` : ''}
+            </Link>
+          </p>
+        )}
         <h1 className={tituloClass('', 'titulo') || undefined} data-fala-id="titulo">
           {p.titulo_pericope_pt}
         </h1>

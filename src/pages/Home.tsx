@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { IconeEntrar, IconeFones, IconeLivroAberto, IconeTrilha } from '../components/icones'
 import { JornadasCarrossel, type CardJornadaItem } from '../components/JornadasCarrossel'
+import RoadmapEntrada from '../components/RoadmapEntrada'
 import { SkeletonHome } from '../components/Skeleton'
 import { TempoEstimado } from '../components/TempoEstimado'
 import { loadIndex, refLabel } from '../lib/content'
@@ -149,6 +150,7 @@ export default function Home() {
 
   return (
     <section className="home">
+      <RoadmapEntrada />
       {estado.tipo === 'jornadas' ? (
         <>
           <p className="eyebrow">Estudo de hoje</p>

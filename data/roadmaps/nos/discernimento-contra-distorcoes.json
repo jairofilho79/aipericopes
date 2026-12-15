@@ -1,0 +1,29 @@
+{
+  "slug": "discernimento-contra-distorcoes",
+  "trilhaSlug": "fundamentos",
+  "estagio": 4,
+  "perguntaGuia": "Como reconhecer quando alguém usa a Bíblia para prometer riqueza fácil, poder ou agenda partidária?",
+  "tituloMapa": "Discernimento Hermenêutico",
+  "eixo": "pratico",
+  "triageTier": "habilidade",
+  "eraIds": ["era-03-exodo-deserto", "era-11-igreja-primitiva"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: três truques que se repetem há séculos", "texto": "Distorções da Bíblia raramente nascem de má leitura inocente; elas seguem um roteiro. Primeiro, o versículo recortado: uma promessa feita a um povo específico, numa situação específica, é universalizada sem a cena — a promessa de prosperidade a Israel antigo vira garantia universal de riqueza. Segundo, o pacto particular transformado em regra geral: a aliança com Abraão ou com Davi é lida como contrato financeiro disponível a qualquer pessoa que \"semeie\" o valor certo. Terceiro, o erro de tradução virado dogma: uma palavra arcaica mal compreendida vira doutrina inteira. Reconhecer esses três movimentos é metade do discernimento — o texto está lá, inteiro, desmentindo o recorte." },
+    { "id": "ler", "subtitulo": "Ler: os bereanos são o modelo — e a Páscoa é a aula", "texto": "Atos 17:10-11 elogia os bereanos porque examinavam as Escrituras todos os dias para conferir se o ensino de Paulo era assim. Note: Paulo era apóstolo, e mesmo assim conferiam. O discernimento bíblico não é desrespeito à autoridade; é o respeito devido às Escrituras acima de qualquer pregador. A Páscoa de Êxodo 12 dá a aula de contexto: o ritual tem uma pergunta embutida — \"quando vossos filhos vos perguntarem: Que rito é este?\" (Ex 12:26) — e responde contando a história da libertação. Um rito sem a história vira superstição; uma promessa sem a cena vira propaganda. A pergunta \"o que aconteceu aqui, e para quem Deus disse isto?\" desarma quase todos os truques." },
+    { "id": "pesar", "subtitulo": "Pesar: a nota verdadeira vale mais que o grito polêmico", "texto": "Este roadmap não combate distorções transformando-se em tribunal de outras igrejas. O método é o da perícope inteira: ensinar a ler com contexto histórico, literário e canônico desarma o proof-texting por construção. Quem aprendeu a perguntar \"quem fala, para quem, em que cena, com que promessa e sob que condição?\" reconhece o versículo recortado, a promessa particular universalizada e o arcaísmo virado dogma sem precisar de polêmica. O discernimento maduro não é saber quem atacar; é saber ler. A Bíblia, lida inteira, é a sua própria defesa: cada distorção precisa que você não leia o resto — então leia." }
+  ],
+  "notasOriginais": [
+    { "idioma": "grego", "termoOriginal": "ἀνακρίνω", "transliteracao": "anakrinō", "traducaoLiteral": "examinar com cuidado, interrogar", "esclarecimento": "O verbo dos bereanos em At 17:11 — o mesmo que se usa no tribunal para interrogar provas. O discernimento que a Bíblia elogia não é suspeita automática: é exame cuidadoso, dia após dia, do que foi ensinado à luz do texto inteiro.", "fonteLexica": "STEPBible TBESG G350" },
+    { "idioma": "grego", "termoOriginal": "δοκιμάζω", "transliteracao": "dokimazō", "traducaoLiteral": "provar, testar, aprovar após exame", "esclarecimento": "A palavra dos mandamentos de provar todas as coisas (1Ts 5:21; Rm 12:2). Dokimazō é o verbo do metalúrgico que testa a liga: não rejeita sem exame, nem aceita sem prova. Discernir é exatamente esse trabalho — levar cada ensino à pedra de toque do texto completo.", "fonteLexica": "STEPBible TBESG G1381" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 103, "papel": "ancora", "porQueLer": "Êxodo 12:14-28: a Páscoa com a pergunta do filho embutida — o rito que só faz sentido dentro da história contada." },
+    { "ordem": 2161, "papel": "ancora", "porQueLer": "Atos 17:10-15: os bereanos conferindo diariamente o ensino apostólico à luz das Escrituras — o modelo do discernimento." },
+    { "ordem": 2428, "papel": "aplicacao", "porQueLer": "2 Timóteo 3:1-9: os tempos difíceis e a aparência de devoção sem poder — reconhecer a forma por onde a distorção entra." }
+  ],
+  "vozesFieis": [
+    { "autor": "Charles Spurgeon", "era": "séc. XIX", "obra": "Sermões sobre 2 Timóteo", "excerto": "Não temas a chama do exame: a verdade examinada nas Escrituras não teme a luz; teme-a o erro.", "ressalva": "Paráfrase fiel do espírito dos sermões de Spurgeon sobre 2Tm 3: o crente deve examinar todo ensino nas Escrituras, sem medo, porque a verdade não teme o exame." }
+  ],
+  "perguntaReflexaoOpcional": "Qual distorção você já ouviu funcionar — versículo recortado, promessa particular universalizada ou arcaísmo virado dogma? Que pergunta de contexto a desmontaria?"
+}

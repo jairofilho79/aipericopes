@@ -1,0 +1,28 @@
+{
+  "slug": "manuscritos-traducoes-originais",
+  "trilhaSlug": "fundamentos",
+  "estagio": 0,
+  "perguntaGuia": "Como a Bíblia chegou até nós — e por que traduções diferentes às vezes mudam uma palavra?",
+  "tituloMapa": "Manuscritos, Traduções e Originais",
+  "eixo": "metodo",
+  "triageTier": "habilidade",
+  "eraIds": [],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: cópias feitas à mão por dois mil anos", "texto": "Antes da imprensa, cada cópia da Bíblia era escrita à mão, letra por letra. Os copistas hebreus contavam cada palavra; os cristãos copiaram o Novo Testamento em grego por séculos, em pergaminho e papiro, até restarem milhares de manuscritos antigos — alguns de apenas poucas décadas depois dos originais. Essa abundância é uma boa notícia: onde há muitas cópias, os erros de um copista são corrigidos pelas outras. Onde as cópias divergem, os estudiosos comparam idade, região e família de manuscritos para chegar ao texto mais antigo. É assim que se constrói o Texto Crítico do Novo Testamento — não por opinião, mas por comparação de testemunhas." },
+    { "id": "ler", "subtitulo": "Ler: onde as traduções divergem, quase nunca é no essencial", "texto": "Duas diferenças aparecem sempre. Primeira: palavras que o português não tem como dizer de uma vez. O hebraico sheol e o grego hades são ambos traduzidos muitas vezes pela mesma palavra \"inferno\", mas no mundo bíblico eles nomeiam principalmente o destino dos mortos em geral, enquanto geena — do vale fora de Jerusalém — é a imagem do juízo. Uma palavra portuguesa cobrindo três realidades antigas achata distinções que os originais faziam. Segunda: trechos poucos e localizados onde os manuscritos divergem de verdade (a conclusão longa de Marcos, a história da mulher adúltera em João 7–8). Edições honestas sinalizam esses casos, e nenhuma doutrina central — quem Jesus é, sua morte e ressurreição, a graça — depende de um versículo disputado. Lucas já avisava seu método: investigar com acurácia para dar certeza." },
+    { "id": "pesar", "subtitulo": "Pesar: confiança serena, sem idolatrar um manuscrito", "texto": "O Texto Crítico (baseado nos manuscritos mais antigos) e o chamado Textus Receptus (texto grego impresso a partir de manuscritos bizantinos tardios, base de traduções tradicionais) concordam na imensa maioria do Novo Testamento. Divergem em centenas de detalhes de grafia e em poucos trechos — importantes para o estudo, insuficientes para abalar a fé. Tranquilidade aqui não é ingenuidade: é o resultado de dois milênios de cópia cuidadosa conferida por muitos olhos. Quando uma tradução muda uma palavra que você conhecia, a pergunta certa não é \"qual está errada?\", mas \"o que o original diz, e por que o tradutor escolheu assim?\". Este roadmap responde essa pergunta nos originais, nó por nó." }
+  ],
+  "notasOriginais": [
+    { "idioma": "hebraico", "termoOriginal": "שְׁאוֹל", "transliteracao": "sheol", "traducaoLiteral": "o destino dos mortos", "esclarecimento": "Sheol (AT) e hades (NT grego) nomeiam o lugar dos mortos em geral nas Escrituras — para onde descem justos e ímpios, sem a riqueza de detalhes que o português \"inferno\" sugere. Geena, imagem do juízo e da destruição final, é outra palavra. Fundir as três numa só apaga distinções que os autores fizeram.", "mitoComum": "Que \"inferno\" traduz uma única palavra bíblica. Não traduz: traduz três realidades diferentes com um vocábulo só.", "fonteLexica": "STEPBible TBESH H7585; TBESG G86 (hadēs); G1067 (geena)" },
+    { "idioma": "grego", "termoOriginal": "ἀκριβῶς", "transliteracao": "akribōs", "traducaoLiteral": "com exatidão e cuidado", "esclarecimento": "Lucas 1:3 usa akribōs — a palavra de quem confere detalhes um a um — para descrever sua pesquisa. O evangelista não pede confiança cega: pede a certeza que nasce de investigar bem.", "fonteLexica": "STEPBible TBESG G199" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 1847, "papel": "ancora", "porQueLer": "Lucas 1:1-4: o prefácio que declara o método — investigar com acurácia para transmitir certeza fundamentada." },
+    { "ordem": 2161, "papel": "ancora", "porQueLer": "Bereanos que conferem diariamente: o espírito de quem recebe o texto com atenção e o examina nas fontes." },
+    { "ordem": 2429, "papel": "ancora", "porQueLer": "2 Timóteo 3:10-17 (inclui o verso 16): a Escritura inspirada que Paulo cita é a que Timóteo conhecia desde a infância — cadeia de transmissão viva." }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "Quando duas traduções divergem numa palavra, qual é a sua primeira reação? Como \"o que o original diz\" muda a conversa?",
+  "proximoNoSlug": "criacao-e-imagem-de-deus"
+}

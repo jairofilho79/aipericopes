@@ -73,6 +73,7 @@ vi.mock('../lib/user-db', () => ({
   arquivarJornada: (id: string) => arquivarJornada(id),
   listAllProgresso: () => listAllProgresso(),
   listAllPosicoes: () => listAllPosicoes(),
+  listRoadmapProgressoPorTrilha: () => Promise.resolve([]),
   atualizarJornada: (id: string, patch: Partial<JornadaType>) => atualizarJornada(id, patch),
   criarJornada: (input: Parameters<typeof criarJornada>[0]) => criarJornada(input),
   getPosicaoMaisRecente: (ordens: number[]) => getPosicaoMaisRecente(ordens),

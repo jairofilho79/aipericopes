@@ -1,0 +1,28 @@
+{
+  "slug": "quatro-evangelhos-um-jesus",
+  "trilhaSlug": "fundamentos",
+  "estagio": 3,
+  "perguntaGuia": "Por que existem quatro Evangelhos em vez de uma única biografia oficial de Jesus?",
+  "tituloMapa": "Os Quatro Evangelhos e Jesus",
+  "eixo": "diacronico",
+  "triageTier": "essencial",
+  "eraIds": ["era-10-jesus"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: quatro começos, quatro olhares", "texto": "Os Evangelhos não começam do mesmo lugar. Mateus abre com a genealogia: Jesus, filho de Davi, filho de Abraão — o Messias prometido à história de Israel. Marcos abre correndo: \"Princípio do evangelho de Jesus Cristo\" e já estamos no Jordão com João Batista. Lucas abre com um prefácio de historiador, prometendo ordem e certeza a Teófilo. João abre no céu, antes de tudo: \"No princípio era o Verbo\". Não é burrice de copista nem contradição atrapalhada: cada evangelista escolhe a porta que combina com o retrato que vai pintar — e os quatro retratos ficam de pé juntos." },
+    { "id": "ler", "subtitulo": "Ler: ângulos que se completam, não cópias que brigam", "texto": "Mateus escreve para judeus e sublinha Jesus como o Messias que cumpre as Escrituras — dezenas de \"para que se cumprisse\". Marcos escreve curto e urgente, provavelmente para o mundo romano acostumado à ação. Lucas, o médico historiador, dá espaço aos pobres, às mulheres e ao Espírito Santo. João mergulha no significado: quem Jesus é, o que suas palavras revelam sobre Deus. As diferenças de seleção — Mateus guarda o Sermão do Monte, João guarda longos discursos e sinais — são escolhas de ênfase, não depoimentos conflitantes. Como quatro jornalistas no mesmo acontecimento, contam a mesma morte e ressurreição olhando de quatro lados; nenhum sozinho esgota o homem." },
+    { "id": "pesar", "subtitulo": "Pesar: um Jesus enfim maior que um só retrato", "texto": "Se a igreja quisesse um Jesus domesticado, um único evangelho oficial bastaria. Quatro retratos guardam algo mais parecido com a verdade de uma pessoa real: ninguém se reduz a um ângulo. Filipenses dá o retrato-condensação: o que era forma de Deus esvaziou-se, tomou forma de servo, humilhou-se até a cruz — e Deus o exaltou. Ler os quatro Evangelhos nessa ordem de quatro testemunhas é a prática que a igreja adotou desde o início: as diferenças não enfraquecem o testemunho; é a assinatura dele. Um só retrato seria suspeito de propaganda; quatro, convergentes no centro e distintos nas bordas, são história." }
+  ],
+  "notasOriginais": [
+    { "idioma": "grego", "termoOriginal": "εὐαγγέλιον", "transliteracao": "euangelion", "traducaoLiteral": "boa notícia, evangelho", "esclarecimento": "Euangelion, no mundo romano, era a notícia oficial da vitória do imperador ou do seu nascimento — a palavra de Marcos 1:1 e de todos os títulos. Chamá-la de \"boa notícia\" é já uma afirmação política: há outro Rei, e a notícia sobre ele muda tudo.", "fonteLexica": "STEPBible TBESG G2098" },
+    { "idioma": "grego", "termoOriginal": "μαρτυρία", "transliteracao": "martyria", "traducaoLiteral": "testemunho", "esclarecimento": "João usa marturia dezenas de vezes: os Evangelhos se apresentam como testemunho, linguagem de tribunal — pessoas que viram e contam. Mateus diz \"o que ouvimos... os nossos olhos viram\" em linguagem equivalente. Testemunho não é fantasia: é relato de quem esteve lá, sujeito a conferência.", "fonteLexica": "STEPBible TBESG G3141" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 1847, "papel": "ancora", "porQueLer": "Lucas 1:1-4: o prefácio de historiador — ordem e certeza prometidas, o ângulo lucano declarado na porta." },
+    { "ordem": 2002, "papel": "ancora", "porQueLer": "João 1:1-5: o ângulo joanino desde a primeira linha — não genealogia, mas o Verbo eterno feito carne." },
+    { "ordem": 2361, "papel": "aplicacao", "porQueLer": "Filipenses 2:5-11: o retrato condensado dos quatro — esvaziou-se, humilhou-se, foi exaltado." }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "Qual dos quatro retratos de Jesus você conhece melhor — e qual ângulo talvez esteja faltando na sua leitura?",
+  "proximoNoSlug": "reino-de-deus-em-jesus"
+}

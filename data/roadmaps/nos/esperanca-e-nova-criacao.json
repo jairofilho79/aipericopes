@@ -1,0 +1,33 @@
+{
+  "slug": "esperanca-e-nova-criacao",
+  "trilhaSlug": "fundamentos",
+  "estagio": 4,
+  "perguntaGuia": "O destino final do cristão é flutuar nas nuvens ou Deus vai renovar céus e terra?",
+  "tituloMapa": "Volta de Cristo e Nova Criação",
+  "eixo": "sincronico",
+  "triageTier": "aberto",
+  "eraIds": ["era-12-nova-criacao"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: o livro termina onde o primeiro capítulo começou", "texto": "Apocalipse 21 abre com uma frase que ecoa Gênesis diretamente: \"vi um novo céu e uma nova terra\" — e logo depois, \"eis aqui o tabernáculo de Deus com os homens\" (Ap 21:3). Não há mar (a imagem do caos domado), não há templo (a presença é total), não há noite, morte, pranto ou dor. A Bíblia não termina com almas escapando de um mundo mau para um céu desencarnado: ela termina com o mundo refeito e Deus morando nele. O arco é completo: criado bom, caído, redimido, renovado. O destino cristão não é fugir da criação; é vê-la finalmente como Deus a desenhou no princípio." },
+    { "id": "ler", "subtitulo": "Ler: a volta visível de Cristo é o centro convergente", "texto": "Todas as leituras históricas fiéis à Escritura convergem em três afirmações: Cristo voltará visivelmente; os mortos ressuscitarão; haverá juízo e nova criação, com Deus habitando com o seu povo. 1 Coríntios 15:23-28 dá a ordem central: Cristo, as primícias; depois, os que são de Cristo na sua vinda; por fim, o reino entregue ao Pai, tendo ele destruído todo principado e potestade — \"o último inimigo a ser destruído é a morte\". A sequência de Apocalipse 20 (o milênio e o juízo final) é lida de maneiras distintas pelas tradições — pré-milenismo, pós-milenismo, amilenismo — mas a convergência é anterior às divergências: um Rei ressurreto, um povo ressurreto, um mundo novo sem morte." },
+    { "id": "pesar", "subtitulo": "Pesar: esperança que renova o presente, não cronologia que o substitui", "texto": "A nova criação não é um prêmio para ignorar o mundo atual: ela é a razão de cuidar dele agora. Quem crê que Deus renovará céus e terra não trata o corpo, o trabalho, a justiça e a criação como lixos descartáveis — trata-os como projetos da renovação de Deus, antecipados em cada ato de misericórdia e de cuidado fiel. As divergências sobre o milênio pertencem ao nível pedagógico aberto do roadmap: devem ser estudadas com reverência e sem acusar irmãos, porque a convergência central — a volta visível de Cristo e a nova criação — é a esperança que todos confessam. Terminar aqui é voltar ao início: uma Bíblia que começou com Deus dizendo \"haja luz\" termina com a cidade que não precisa dela." }
+  ],
+  "notasOriginais": [
+    { "idioma": "grego", "termoOriginal": "καινός", "transliteracao": "kainos", "traducaoLiteral": "novo (em qualidade)", "esclarecimento": "O \"novo\" de \"novo céu e nova terra\" (Ap 21:1; 2Pe 3:13). Kainos indica novidade de qualidade, não apenas de idade — o mundo não é substituído por um modelo estranho, mas renovado com uma qualidade que o pecado não conheceu. A nova criação é a velha criação curada e glorificada.", "fonteLexica": "STEPBible TBESG G2537" },
+    { "idioma": "hebraico", "termoOriginal": "בָּרָא", "transliteracao": "bara", "traducaoLiteral": "criar (atividade divina)", "esclarecimento": "O verbo de Gn 1:1 para o criar de Deus. O mesmo verbo que abre a Bíblia ronda o seu fim: o Deus que criou do nada a primeira criação é o único que pode fazer \"todas as coisas novas\" (Ap 21:5). A renovação não é reforma humana; é ato criador de Deus.", "fonteLexica": "STEPBible TBESH H1254" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 2283, "papel": "ancora", "porQueLer": "1 Coríntios 15:12-19: a ressurreição como fundação da esperança final — sem ela, nem os mortos têm futuro." },
+    { "ordem": 2642, "papel": "cumprimento_nt", "porQueLer": "Apocalipse 21:1-8: novo céu e nova terra, enxugando as lágrimas — o arco de Gênesis fechado pela promessa." },
+    { "ordem": 2643, "papel": "cumprimento_nt", "porQueLer": "Apocalipse 21:9-27: a cidade sem templo e sem noite — a presença de Deus como a luz de tudo." }
+  ],
+  "leiturasLadoALado": [
+    { "tradicao": "Pré-milenismo", "resumoBiblico": "Lê Apocalipse 20 como reinado terreno futuro de Cristo após a sua volta visível e antes do juízo final e da nova criação. Argumenta a partir da ordem dos eventos no texto (satanás preso, santos reinando mil anos, depois o juízo) e da promessa de um reino messiânico sobre a terra. Esta é uma das leituras históricas majoritárias da igreja antiga e permanece a posição de muitas tradições evangelicais contemporâneas.", "pericopesOrdem": [2642, 2643] },
+    { "tradicao": "Pós-milenismo", "resumoBiblico": "Entende o milênio como o período atual da história, em que o evangelho avança e transforma as nações antes da volta de Cristo; Apocalipse 20 leria simbolicamente esse reinado presente da igreja com Cristo ressurreto. Apoia-se no caráter simbólico do Apocalipse e em passagens como Mt 28:18 e 1Co 15:25 sobre o reinado já em curso. Tradição histórica reformada — diverge do pré-milenismo sobre a sequência futura, convergindo sobre a volta e a nova criação.", "pericopesOrdem": [2642] },
+    { "tradicao": "Amilenismo", "resumoBiblico": "Lê o \"milênio\" de Apoc 20 como símbolo do reinado presente de Cristo no céu com os santos (a igreja triunfante), não como um período terreno literal de mil anos; a volta de Cristo é seguida imediatamente pela ressurreição geral, o juízo e a nova criação. Argumenta a partir do gênero apocalíptico e da leitura de passagens como Rm 8 e 1Co 15 como sequência única e final. Convergência mantida: volta visível, ressurreição, juízo e nova criação.", "pericopesOrdem": [2283, 2642] }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "A sua esperança final tem forma de fuga (sair da criação) ou de renovação (Deus refazendo céus e terra)? Como isso muda o modo de cuidar do mundo hoje?",
+  "proximoNoSlug": "discernimento-contra-distorcoes"
+}

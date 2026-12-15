@@ -1,0 +1,29 @@
+{
+  "slug": "queda-e-pecado",
+  "trilhaSlug": "fundamentos",
+  "estagio": 1,
+  "perguntaGuia": "De onde vem o mal no mundo — e o que a Bíblia realmente quer dizer com \"pecado\"?",
+  "tituloMapa": "A Ruptura e o Pecado",
+  "eixo": "diacronico",
+  "triageTier": "essencial",
+  "eraIds": ["era-01-criacao-queda"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: uma serpente, uma palavra torta, um passo além", "texto": "A Bíblia não explica o mal criando um segundo deus mau. Em Gênesis 3, o mal entra como voz: a serpente não nega Deus de frente; ela entorta a palavra dele — \"Foi assim que Deus disse: Não comereis de nenhuma árvore do jardim?\" Deus não tinha dito isso (a proibição era de uma só árvore). Depois promete: \"sereis como Deus, conhecendo o bem e o mal\". O pecado dos primeiros humanos não é um erro de informação: é desconfiar da palavra de Deus, querer o fruto como atalho à sabedoria e decidir por conta própria o que é bom e mal. Daí em diante, a narrativa acelera: vergonha, medo, culpa um ao outro, violência com Caim, até um mundo \"cheio de violência\"." },
+    { "id": "ler", "subtitulo": "Ler: pecado é errar o alvo, rebelar-se e precisar de resgate", "texto": "As palavras hebraicas e gregas para pecado pintam quadros diferentes e complementares. Chata' é \"errar o alvo\": como flecha que não acerta o alvo para que foi feita — a vida humana foi desenhada para Deus e desvia. Pesha' é rebelião deliberada: revolta contra o Rei legítimo. Hamartia, em grego, volta à ideia de errar o alvo. Não é acidente que o Novo Testamento junte as duas coisas: Romanos 3 conclui que \"todos pecaram e destituídos estão da glória de Deus\" — erraram todos o alvo da glória para a qual foram feitos. Pecado, na Bíblia, nunca é só \"fazer coisa errada\": é viver desligado da Fonte da vida, e por isso produz morte, vergonha e injustiça em cadeia." },
+    { "id": "pesar", "subtitulo": "Pesar: diagnóstico honesto, nem otimismo ingênuo nem desespero", "texto": "A Bíblia não diz que o ser humano é um monstro irrecuperável, nem que é essencialmente bom e só precisa de educação. Ela diz as duas metades juntas: imagem de Deus permanece (Gn 9:6 protege a vida justamente por causa dela), mas a imagem está rachada — o coração humano é capaz de grande bondade e de grande mal, muitas vezes na mesma pessoa, às vezes no mesmo dia. É por isso que a resposta de Deus à queda não é um manual de consertos, mas uma promessa já em Gênesis 3:15 — a \"semente da mulher\" esmagará a serpente. O diagnóstico entra junto com o anúncio do remédio; a história inteira da Bíblia é Deus consertando, passo a passo, o que a desconfiança rompeu." }
+  ],
+  "notasOriginais": [
+    { "idioma": "hebraico", "termoOriginal": "חָטָא", "transliteracao": "chata'", "traducaoLiteral": "errar o alvo", "esclarecimento": "O verbo mais comum para pecar no AT evoca a flecha que erra o marcador (Juízes 20:16 fala de quem atirava pedras e \"não errava\"). Pecado é, primeiro, desviar-se do alvo para o qual a vida foi feita.", "fonteLexica": "STEPBible TBESH H2398" },
+    { "idioma": "hebraico", "termoOriginal": "פֶּשַׁע", "transliteracao": "pesha'", "traducaoLiteral": "rebelião, revolta", "esclarecimento": "Pesha' descreve revolta aberta contra um rei ou contra Deus (1Rs 12:19 usa para o cisma político de Israel). Nem todo pecado é rebelião consciente gritada — mas a palavra lembra que, no fundo, pecar é não reconhecer o governo de Deus.", "fonteLexica": "STEPBible TBESH H6588" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 2, "papel": "fundamento_at", "porQueLer": "Gênesis 3 inteiro: a serpente entorta a palavra, o casal desconfia, e a promessa da semente nasce junto da queda." },
+    { "ordem": 2207, "papel": "cumprimento_nt", "porQueLer": "Romanos 3:9-20: Paulo costura o AT inteiro e conclui — todos pecaram; toda boca se cala diante de Deus." }
+  ],
+  "vozesFieis": [
+    { "autor": "Agostinho de Hipona", "era": "séc. IV–V", "obra": "Confissões", "excerto": "Fizeste-nos para ti, e o nosso coração está inquieto enquanto não repousar em ti.", "ressalva": "A frase de abertura das Confissões (1.1.1), dirigida a Deus: o desvio humano é, no fundo, uma inquietação por estar longe do seu destino." }
+  ],
+  "perguntaReflexaoOpcional": "Qual definição de pecado você carregava até aqui — \"coisa errada\", \"errar o alvo\" ou \"rebelião\"? Qual delas explica melhor os seus próprios desvios repetidos?",
+  "proximoNoSlug": "abraao-e-a-promessa"
+}

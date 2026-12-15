@@ -1,0 +1,28 @@
+{
+  "slug": "abraao-e-a-promessa",
+  "trilhaSlug": "fundamentos",
+  "estagio": 1,
+  "perguntaGuia": "Por que Deus escolheu uma única família lá atrás se Ele ama todas as nações?",
+  "tituloMapa": "Abraão e a Promessa às Nações",
+  "eixo": "diacronico",
+  "triageTier": "essencial",
+  "eraIds": ["era-02-patriarcas"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: uma chamada sem currículo", "texto": "Abrão está em Harã, sem idade de começar uma grande nação e com a esposa estéril, sarai. Deus não pede um exame nem aponta uma virtude especial: apenas chama — \"Sai da tua terra, da tua parentela e da casa de teu pai, para a terra que eu te mostrarei\". E promete três coisas que reaparecerão por toda a Bíblia: uma descendência numerosa, uma terra, e uma bênção que transborda para além da família: \"em ti serão benditas todas as famílias da terra\" (Gn 12:3). A escolha de um só homem nunca foi o destino final; era o canal." },
+    { "id": "ler", "subtitulo": "Ler: fé que crê antes de ver o mapa completo", "texto": "Gênesis 15 é uma das cenas mais comoventes da Bíblia: perdido, Abraão reclama — \"o herdeiro da minha casa é um servo... que me darás?\" — e Deus o leva para fora para olhar as estrelas: \"Assim será a tua posteridade\". O texto diz que Abraão \"creu no Senhor, e isso lhe foi imputado como justiça\". Fé inicial não é otimismo: é confiar numa promessa que parece impossível usando os critérios humanos. Paulo, milênios depois, lê exatamente essa cena em Romanos 4 e Gálatas 3 para dizer que quem crê assim é filho de Abraão, de qualquer nação que seja. A promessa foi feita a uma família para alcançar todas." },
+    { "id": "pesar", "subtitulo": "Pesar: particularidade com propósito universal", "texto": "Por que não começar direto com todas as nações? A Bíblia não dá uma explicação abstrata, mas mostra o padrão: Deus distribui a bênção por meio de pessoas concretas, em história concreta, para que ela não seja uma ideia vaga. Israel recebe a promessa como mordomo, não como dono final; quando o Novo Testamento diz que em Cristo \"nem judeu nem grego\" — todos revestidos de Cristo são descendência de Abraão (Gl 3:28-29) — não é a promessa anulada, é a promessa cumprida no alcance que sempre esteve nela: todas as famílias da terra." }
+  ],
+  "notasOriginais": [
+    { "idioma": "hebraico", "termoOriginal": "בָּרַךְ", "transliteracao": "barak", "traducaoLiteral": "abençoar, falar bem de / presentear", "esclarecimento": "O verbo da promessa de Gn 12:3. Em hebraico, abençoar é mais que desejar bem: é o ato de Deus que entrega vida, favor e fecundidade. A promessa não é \"farei uma família simpática\": é o próprio Deus derramando vida por meio dela a todas as nações.", "fonteLexica": "STEPBible TBESH H1288" },
+    { "idioma": "grego", "termoOriginal": "σπέρμα", "transliteracao": "sperma", "traducaoLiteral": "semente, descendência", "esclarecimento": "Paulo usa sperma em Gálatas 3 com precisão: a promessa de Gn 12:7 fala de um único termo no singular — e aponta, em última instância, para Cristo e para todos os que são dele. A leitura não cancela Israel; mostra para onde a promessa sempre apontava.", "fonteLexica": "STEPBible TBESG G4690" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 12, "papel": "fundamento_at", "porQueLer": "Gênesis 12: a chamada de Abrão e a promessa que alcança \"todas as famílias da terra\" apenas três versículos depois." },
+    { "ordem": 17, "papel": "fundamento_at", "porQueLer": "Gênesis 15: sob as estrelas, Abrão crê — e a fé lhe é imputada como justiça, cena que Paulo lerá séculos depois." },
+    { "ordem": 2326, "papel": "cumprimento_nt", "porQueLer": "Gálatas 3:6-9: \"os que são da fé são filhos de Abraão\" — a promessa às nações releitura no Novo Testamento." }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "Onde você já tratou a fé como currículo — como se Deus chamasse só pessoas prontas? O que a chamada de Abrão diz sobre quem pode ser chamado?",
+  "proximoNoSlug": "alianca-e-fidelidade"
+}

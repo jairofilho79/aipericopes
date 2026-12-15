@@ -15,6 +15,8 @@ import IaExplicacoes from './pages/IaExplicacoes'
 import IaConversas from './pages/IaConversas'
 import IaChat from './pages/IaChat'
 import IntroducaoLivro from './pages/IntroducaoLivro'
+import Roadmap from './pages/Roadmap'
+import RoadmapNo from './pages/RoadmapNo'
 import { applyReadingPrefs, getReadingPrefs } from './lib/reading-prefs'
 import { getStoredTheme, resolveTheme } from './lib/theme'
 import { initSyncTriggers } from './lib/sync'
@@ -75,6 +77,9 @@ function Shell() {
           <Route path="/" element={<Home />} />
           <Route path="/leitura/:ordem" element={<Leitura />} />
           <Route path="/introducao/:slug" element={<IntroducaoLivro />} />
+          <Route path="/roadmap" element={<Navigate to="/roadmap/fundamentos" replace />} />
+          <Route path="/roadmap/:trilhaSlug" element={<Roadmap />} />
+          <Route path="/roadmap/:trilhaSlug/:noSlug" element={<RoadmapNo />} />
           <Route path="/jornada/nova" element={<NovaJornada />} />
           <Route path="/jornada" element={<Jornada />} />
           <Route path="/explorar" element={<Explorar />} />

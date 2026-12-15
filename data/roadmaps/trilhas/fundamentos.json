@@ -1,0 +1,107 @@
+{
+  "slug": "fundamentos",
+  "titulo": "Roadmap Bíblico de Fundamentos",
+  "subtitulo": "Para quem quer construir uma base sólida na Bíblia, pergunta por pergunta",
+  "versao": "1.0.0-piloto-e1",
+  "estagios": [
+    {
+      "ordem": 0,
+      "titulo": "Antes de Abrir: Como Ler Sem Se Perder",
+      "descricao": "Cinco perguntas de método: o que a Bíblia é, por que o tamanho certo de leitura é a perícope, como cada gênero se lê, como um texto antigo conversa com hoje e como ele chegou até nós.",
+      "nos": [
+        { "slug": "biblioteca-e-unidade", "perguntaGuia": "A Bíblia é um livro único ou uma biblioteca de dezenas de livros escritos em séculos diferentes?", "tituloMapa": "Uma Biblioteca, Uma História", "triageTier": "habilidade", "eixo": "metodo", "eraIds": [], "pericopesOrdem": [1999, 2429, 2446], "coluna": 0, "linha": 0 },
+        { "slug": "pericopes-nao-versiculos", "perguntaGuia": "Por que ler um versículo solto engana tanto — e o que muda quando lemos a cena inteira?", "tituloMapa": "Ler Cenas Inteiras (Perícopes)", "triageTier": "habilidade", "eixo": "metodo", "eraIds": [], "pericopesOrdem": [1847, 2161, 2368], "coluna": 0, "linha": 1 },
+        { "slug": "generos-literarios", "perguntaGuia": "Um salmo, um provérbio e uma carta se leem do mesmo jeito?", "tituloMapa": "Gêneros Literários da Bíblia", "triageTier": "habilidade", "eixo": "metodo", "eraIds": [], "pericopesOrdem": [3047, 1105, 1748], "coluna": 0, "linha": 2 },
+        { "slug": "ponte-entre-mundos", "perguntaGuia": "O que um texto escrito há milhares de anos para outro povo tem a ver com a minha vida hoje?", "tituloMapa": "A Ponte Entre Mundos", "triageTier": "habilidade", "eixo": "metodo", "eraIds": [], "pericopesOrdem": [118, 2428, 2346], "coluna": 0, "linha": 3 },
+        { "slug": "manuscritos-traducoes-originais", "perguntaGuia": "Como a Bíblia chegou até nós — e por que traduções diferentes às vezes mudam uma palavra?", "tituloMapa": "Manuscritos, Traduções e Originais", "triageTier": "habilidade", "eixo": "metodo", "eraIds": [], "pericopesOrdem": [1847, 2161, 2429], "coluna": 0, "linha": 4 }
+      ]
+    },
+    {
+      "ordem": 1,
+      "titulo": "O Começo, a Ruptura e a Promessa",
+      "descricao": "A grande história começa: criação boa, ruptura do pecado, e Deus escolhendo uma família para abençoar o mundo — libertando-a e ensinando-a a viver.",
+      "nos": [
+        { "slug": "criacao-e-imagem-de-deus", "perguntaGuia": "Se Deus criou tudo bom e nos fez à Sua imagem, o que isso diz sobre o valor e o propósito da vida?", "tituloMapa": "Criação e Imagem de Deus", "triageTier": "essencial", "eixo": "diacronico", "eraIds": ["era-01-criacao-queda"], "pericopesOrdem": [0, 3054, 2002], "coluna": 0, "linha": 0 },
+        { "slug": "queda-e-pecado", "perguntaGuia": "De onde vem o mal no mundo — e o que a Bíblia realmente quer dizer com \"pecado\"?", "tituloMapa": "A Ruptura e o Pecado", "triageTier": "essencial", "eixo": "diacronico", "eraIds": ["era-01-criacao-queda"], "pericopesOrdem": [2, 2207], "coluna": 0, "linha": 1 },
+        { "slug": "abraao-e-a-promessa", "perguntaGuia": "Por que Deus escolheu uma única família lá atrás se Ele ama todas as nações?", "tituloMapa": "Abraão e a Promessa às Nações", "triageTier": "essencial", "eixo": "diacronico", "eraIds": ["era-02-patriarcas"], "pericopesOrdem": [12, 17, 2326], "coluna": 0, "linha": 2 },
+        { "slug": "alianca-e-fidelidade", "perguntaGuia": "O que é uma \"aliança\" na Bíblia — e por que ela é diferente de um contrato comercial?", "tituloMapa": "Aliança e Amor Fiel (Chesed)", "triageTier": "essencial", "eixo": "diacronico", "eraIds": ["era-02-patriarcas", "era-03-exodo-deserto"], "pericopesOrdem": [17, 118, 1285], "coluna": 0, "linha": 3 },
+        { "slug": "exodo-e-sentido-da-lei", "perguntaGuia": "Deus libertou primeiro ou deu a Lei primeiro? Para que servem os Dez Mandamentos?", "tituloMapa": "Êxodo, Libertação e Lei", "triageTier": "essencial", "eixo": "diacronico", "eraIds": ["era-03-exodo-deserto"], "pericopesOrdem": [102, 119, 2333], "coluna": 0, "linha": 4 }
+      ]
+    },
+    {
+      "ordem": 2,
+      "titulo": "Presença, Sacrifício, Reino e Exílio",
+      "descricao": "Deus habita no meio do povo, o pecado é tratado por sacrifícios, a promessa ganha um rei — e quando tudo desmorona no exílio, Deus promete um coração novo.",
+      "nos": [
+        { "slug": "sacrificio-e-expiacao", "perguntaGuia": "Por que o Antigo Testamento tem tantos sacrifícios de sangue — e como isso ilumina a cruz?", "tituloMapa": "Sacrifício, Expiação e Perdão", "triageTier": "essencial", "eixo": "diacronico", "eraIds": ["era-03-exodo-deserto"], "pericopesOrdem": [197, 198, 2462], "coluna": 0, "linha": 0 },
+        { "slug": "tabernaculo-e-templo", "perguntaGuia": "Por que um Deus infinito mandou construir uma tenda e depois um templo para morar com gente falha?", "tituloMapa": "Presença de Deus e Templo", "triageTier": "essencial", "eixo": "diacronico", "eraIds": ["era-03-exodo-deserto", "era-05-reino-unido"], "pericopesOrdem": [131, 2004, 2643], "coluna": 0, "linha": 1 },
+        { "slug": "reino-de-davi-e-messias", "perguntaGuia": "Por que os reis de Israel decepcionaram tanto — e de onde veio a esperança de um Rei perfeito?", "tituloMapa": "A Promessa a Davi e o Messias", "triageTier": "essencial", "eixo": "diacronico", "eraIds": ["era-05-reino-unido", "era-06-reino-dividido"], "pericopesOrdem": [582, 583, 1849], "coluna": 0, "linha": 2 },
+        { "slug": "salmos-e-sabedoria", "perguntaGuia": "Pode reclamar com Deus em oração? O que os Salmos e a Sabedoria ensinam para a vida real?", "tituloMapa": "Oração Honesta e Sabedoria", "triageTier": "habilidade", "eixo": "diacronico", "eraIds": ["era-05-reino-unido", "era-06-reino-dividido"], "pericopesOrdem": [3047, 3068, 1105], "coluna": -1, "linha": 3 },
+        { "slug": "profetas-alem-do-futuro", "perguntaGuia": "Os profetas serviam apenas para prever o fim do mundo — ou eram cobradores da aliança no seu tempo?", "tituloMapa": "Como Ler os Profetas", "triageTier": "habilidade", "eixo": "diacronico", "eraIds": ["era-06-reino-dividido", "era-07-exilio", "era-08-retorno"], "pericopesOrdem": [1240, 1505, 1865], "coluna": 1, "linha": 3 },
+        { "slug": "exilio-e-novo-coracao", "perguntaGuia": "Quando tudo desmorona e o povo vai para o exílio, o plano de Deus fracassou?", "tituloMapa": "Exílio e Nova Aliança", "triageTier": "essencial", "eixo": "diacronico", "eraIds": ["era-07-exilio", "era-08-retorno", "era-09-silencio-intertestamentario"], "pericopesOrdem": [1285, 1395, 2297], "coluna": 0, "linha": 4 }
+      ]
+    },
+    {
+      "ordem": 3,
+      "titulo": "Jesus: O Centro de Toda a Escritura",
+      "descricao": "Quatro retratos de um mesmo Jesus: o Reino que ele anuncia, a cruz que ele morre, a ressurreição que ele vence, o Espírito que ele envia e as cartas que explicam tudo isso.",
+      "nos": [
+        { "slug": "quatro-evangelhos-um-jesus", "perguntaGuia": "Por que existem quatro Evangelhos em vez de uma única biografia oficial de Jesus?", "tituloMapa": "Os Quatro Evangelhos e Jesus", "triageTier": "essencial", "eixo": "diacronico", "eraIds": ["era-10-jesus"], "pericopesOrdem": [1847, 2002, 2361], "coluna": 0, "linha": 0 },
+        { "slug": "reino-de-deus-em-jesus", "perguntaGuia": "O que Jesus queria dizer ao anunciar que \"o Reino de Deus está próximo\"?", "tituloMapa": "O Reino de Deus Já e Ainda Não", "triageTier": "essencial", "eixo": "diacronico", "eraIds": ["era-10-jesus"], "pericopesOrdem": [1748, 1865, 1610], "coluna": 0, "linha": 1 },
+        { "slug": "cruz-e-justificacao", "perguntaGuia": "Por que Jesus precisou morrer na cruz? O que significam redenção, propiciação e justificação?", "tituloMapa": "A Cruz e a Justificação", "triageTier": "essencial", "eixo": "sincronico", "eraIds": ["era-10-jesus"], "pericopesOrdem": [1240, 2208, 2340], "coluna": 0, "linha": 2 },
+        { "slug": "ressurreicao-e-esperanca", "perguntaGuia": "A ressurreição é só uma metáfora bonita ou a peça sem a qual a fé cristã inteira desaba?", "tituloMapa": "A Ressurreição Física de Jesus", "triageTier": "essencial", "eixo": "sincronico", "eraIds": ["era-10-jesus"], "pericopesOrdem": [2282, 2283, 2217], "coluna": 0, "linha": 3 },
+        { "slug": "espirito-santo-e-pentecostes", "perguntaGuia": "Quem é o Espírito Santo — uma força impessoal ou Deus habitando no seu povo?", "tituloMapa": "Espírito Santo e Pentecostes", "triageTier": "essencial", "eixo": "sincronico", "eraIds": ["era-11-igreja-primitiva"], "pericopesOrdem": [1395, 2090, 2218], "coluna": 0, "linha": 4 },
+        { "slug": "como-ler-as-cartas", "perguntaGuia": "Por que as cartas do Novo Testamento começam com quem Deus é antes de dizer o que fazer?", "tituloMapa": "Como Ler as Cartas Apostólicas", "triageTier": "habilidade", "eixo": "metodo", "eraIds": ["era-11-igreja-primitiva"], "pericopesOrdem": [2341, 2360, 2429], "coluna": 0, "linha": 5 }
+      ]
+    },
+    {
+      "ordem": 4,
+      "titulo": "Viver o Evangelho e Discernir com Maturidade",
+      "descricao": "O piso vira vida: graça que produz obras, igreja que não se vive sozinho, ética do Reino, oração no sofrimento, esperança final e discernimento contra distorções.",
+      "nos": [
+        { "slug": "graca-fe-e-obras", "perguntaGuia": "Se somos salvos pela graça e não por mérito, então fazer o bem não importa?", "tituloMapa": "Graça, Fé e Boas Obras", "triageTier": "essencial", "eixo": "sincronico", "eraIds": ["era-11-igreja-primitiva"], "pericopesOrdem": [2340, 2334, 2484], "coluna": 0, "linha": 0 },
+        { "slug": "o-que-e-a-igreja", "perguntaGuia": "A igreja é um prédio, um evento de domingo ou um povo — e por que caminhar sozinho não funciona?", "tituloMapa": "O Povo da Nova Aliança (Igreja)", "triageTier": "secundario", "eixo": "sincronico", "eraIds": ["era-11-igreja-primitiva"], "pericopesOrdem": [2091, 2341, 2345], "coluna": 0, "linha": 1 },
+        { "slug": "etica-do-reino-e-fruto", "perguntaGuia": "Como vive no dia a dia quem segue Jesus — entre a culpa legalista e o \"vale tudo\"?", "tituloMapa": "Sermão do Monte e Fruto do Espírito", "triageTier": "essencial", "eixo": "sincronico", "eraIds": ["era-10-jesus", "era-11-igreja-primitiva"], "pericopesOrdem": [1610, 1611, 2334], "coluna": 0, "linha": 2 },
+        { "slug": "sofrimento-justica-oracao", "perguntaGuia": "Se Deus é bom e poderoso, por que cristãos sofrem e a Bíblia tem tantos lamentos?", "tituloMapa": "Sofrimento, Justiça e Oração", "triageTier": "essencial", "eixo": "sincronico", "eraIds": ["era-01-criacao-queda", "era-11-igreja-primitiva"], "pericopesOrdem": [3068, 2218, 1619], "coluna": 0, "linha": 3 },
+        { "slug": "esperanca-e-nova-criacao", "perguntaGuia": "O destino final do cristão é flutuar nas nuvens ou Deus vai renovar céus e terra?", "tituloMapa": "Volta de Cristo e Nova Criação", "triageTier": "aberto", "eixo": "sincronico", "eraIds": ["era-12-nova-criacao"], "pericopesOrdem": [2283, 2642, 2643], "coluna": 0, "linha": 4 },
+        { "slug": "discernimento-contra-distorcoes", "perguntaGuia": "Como reconhecer quando alguém usa a Bíblia para prometer riqueza fácil, poder ou agenda partidária?", "tituloMapa": "Discernimento Hermenêutico", "triageTier": "habilidade", "eixo": "pratico", "eraIds": ["era-03-exodo-deserto", "era-11-igreja-primitiva"], "pericopesOrdem": [103, 2161, 2428], "coluna": 0, "linha": 5 }
+      ]
+    }
+  ],
+  "arestas": [
+    { "origemSlug": "biblioteca-e-unidade", "destinoSlug": "pericopes-nao-versiculos", "tipo": "pre_requisito" },
+    { "origemSlug": "pericopes-nao-versiculos", "destinoSlug": "generos-literarios", "tipo": "pre_requisito" },
+    { "origemSlug": "generos-literarios", "destinoSlug": "ponte-entre-mundos", "tipo": "pre_requisito" },
+    { "origemSlug": "ponte-entre-mundos", "destinoSlug": "manuscritos-traducoes-originais", "tipo": "pre_requisito" },
+    { "origemSlug": "manuscritos-traducoes-originais", "destinoSlug": "criacao-e-imagem-de-deus", "tipo": "pre_requisito" },
+    { "origemSlug": "criacao-e-imagem-de-deus", "destinoSlug": "queda-e-pecado", "tipo": "pre_requisito" },
+    { "origemSlug": "queda-e-pecado", "destinoSlug": "abraao-e-a-promessa", "tipo": "pre_requisito" },
+    { "origemSlug": "abraao-e-a-promessa", "destinoSlug": "alianca-e-fidelidade", "tipo": "pre_requisito" },
+    { "origemSlug": "alianca-e-fidelidade", "destinoSlug": "exodo-e-sentido-da-lei", "tipo": "pre_requisito" },
+    { "origemSlug": "exodo-e-sentido-da-lei", "destinoSlug": "sacrificio-e-expiacao", "tipo": "pre_requisito" },
+    { "origemSlug": "sacrificio-e-expiacao", "destinoSlug": "tabernaculo-e-templo", "tipo": "pre_requisito" },
+    { "origemSlug": "tabernaculo-e-templo", "destinoSlug": "reino-de-davi-e-messias", "tipo": "pre_requisito" },
+    { "origemSlug": "reino-de-davi-e-messias", "destinoSlug": "salmos-e-sabedoria", "tipo": "leitura_paralela" },
+    { "origemSlug": "reino-de-davi-e-messias", "destinoSlug": "profetas-alem-do-futuro", "tipo": "leitura_paralela" },
+    { "origemSlug": "profetas-alem-do-futuro", "destinoSlug": "exilio-e-novo-coracao", "tipo": "pre_requisito" },
+    { "origemSlug": "exilio-e-novo-coracao", "destinoSlug": "quatro-evangelhos-um-jesus", "tipo": "pre_requisito" },
+    { "origemSlug": "quatro-evangelhos-um-jesus", "destinoSlug": "reino-de-deus-em-jesus", "tipo": "pre_requisito" },
+    { "origemSlug": "reino-de-deus-em-jesus", "destinoSlug": "cruz-e-justificacao", "tipo": "pre_requisito" },
+    { "origemSlug": "cruz-e-justificacao", "destinoSlug": "ressurreicao-e-esperanca", "tipo": "pre_requisito" },
+    { "origemSlug": "ressurreicao-e-esperanca", "destinoSlug": "espirito-santo-e-pentecostes", "tipo": "pre_requisito" },
+    { "origemSlug": "espirito-santo-e-pentecostes", "destinoSlug": "como-ler-as-cartas", "tipo": "pre_requisito" },
+    { "origemSlug": "como-ler-as-cartas", "destinoSlug": "graca-fe-e-obras", "tipo": "pre_requisito" },
+    { "origemSlug": "graca-fe-e-obras", "destinoSlug": "o-que-e-a-igreja", "tipo": "pre_requisito" },
+    { "origemSlug": "o-que-e-a-igreja", "destinoSlug": "etica-do-reino-e-fruto", "tipo": "pre_requisito" },
+    { "origemSlug": "etica-do-reino-e-fruto", "destinoSlug": "sofrimento-justica-oracao", "tipo": "pre_requisito" },
+    { "origemSlug": "sofrimento-justica-oracao", "destinoSlug": "esperanca-e-nova-criacao", "tipo": "pre_requisito" },
+    { "origemSlug": "esperanca-e-nova-criacao", "destinoSlug": "discernimento-contra-distorcoes", "tipo": "pre_requisito" },
+    { "origemSlug": "sacrificio-e-expiacao", "destinoSlug": "cruz-e-justificacao", "tipo": "cumprimento_at_nt" },
+    { "origemSlug": "reino-de-davi-e-messias", "destinoSlug": "reino-de-deus-em-jesus", "tipo": "cumprimento_at_nt" },
+    { "origemSlug": "exilio-e-novo-coracao", "destinoSlug": "espirito-santo-e-pentecostes", "tipo": "cumprimento_at_nt" },
+    { "origemSlug": "criacao-e-imagem-de-deus", "destinoSlug": "esperanca-e-nova-criacao", "tipo": "cumprimento_at_nt" },
+    { "origemSlug": "tabernaculo-e-templo", "destinoSlug": "esperanca-e-nova-criacao", "tipo": "cumprimento_at_nt" },
+    { "origemSlug": "salmos-e-sabedoria", "destinoSlug": "profetas-alem-do-futuro", "tipo": "leitura_paralela" },
+    { "origemSlug": "graca-fe-e-obras", "destinoSlug": "etica-do-reino-e-fruto", "tipo": "leitura_paralela" }
+  ]
+}

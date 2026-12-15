@@ -12,9 +12,10 @@ import type {
   Progresso,
   ProgressoStatus,
 } from './types'
+import type { RoadmapNoStatus, RoadmapProgresso } from './roadmap-types'
 
 const DB_NAME = 'biblia-pericopes'
-const DB_VERSION = 6
+const DB_VERSION = 7
 
 export type OutboxItem =
   | {
@@ -56,6 +57,11 @@ type Schema = {
     key: string
     value: Jornada
   }
+  roadmap_progresso: {
+    key: string
+    value: RoadmapProgresso
+    indexes: { 'by-trilha': string }
+  }
   outbox: {
     key: number
     value: OutboxItem
@@ -90,6 +96,10 @@ function db() {
         }
         if (oldVersion < 5) {
           database.createObjectStore('jornadas', { keyPath: 'id' })
+        }
+        if (oldVersion < 7) {
+          const roadmap = database.createObjectStore('roadmap_progresso', { keyPath: 'noSlug' })
+          roadmap.createIndex('by-trilha', 'trilhaSlug')
         }
         // Backfill OBRIGATÓRIO, não otimização: `remoteWinsLocal` é `>` estrito, então
         // o pull nunca reescreve uma linha local cujo atualizadoEm empata com o do
@@ -570,7 +580,7 @@ export async function deleteMeta(key: string): Promise<void> {
 export async function clearAllUserData(): Promise<void> {
   const d = await db()
   const tx = d.transaction(
-    ['progresso', 'anotacoes', 'destaques', 'posicoes', 'jornadas', 'outbox'],
+    ['progresso', 'anotacoes', 'destaques', 'posicoes', 'jornadas', 'roadmap_progresso', 'outbox'],
     'readwrite',
   )
   await Promise.all([
@@ -579,6 +589,7 @@ export async function clearAllUserData(): Promise<void> {
     tx.objectStore('destaques').clear(),
     tx.objectStore('posicoes').clear(),
     tx.objectStore('jornadas').clear(),
+    tx.objectStore('roadmap_progresso').clear(),
     tx.objectStore('outbox').clear(),
     tx.done,
   ])
@@ -852,4 +863,54 @@ export async function applyRemoteJornadas(
     }
   }
   return aplicadas
+}
+
+// ---------------------------------------------------------------------------
+// Roadmap (v7): progresso LOCAL dos nós, sem login na V1 (PRD §5.3).
+//
+// Só o estado leve do nó vive aqui (status + reflexão). A contagem de
+// perícopes-âncora lidas é DERIVADA da store `progresso` (ver roadmap.ts) —
+// nunca salva duas vezes. Nenhum item entra no outbox na V1: o sync em nuvem
+// é a Fase 2 (migration 0013 + outbox), e cada registro já carrega
+// `atualizadoEm` em ISO canônico pronto para o LWW de lá.
+// ---------------------------------------------------------------------------
+
+export async function getRoadmapProgresso(noSlug: string): Promise<RoadmapProgresso | undefined> {
+  return (await db()).get('roadmap_progresso', noSlug)
+}
+
+export async function listRoadmapProgressoPorTrilha(trilhaSlug: string): Promise<RoadmapProgresso[]> {
+  return (await db()).getAllFromIndex('roadmap_progresso', 'by-trilha', trilhaSlug)
+}
+
+/**
+ * Grava o estado de um nó preservando o que o gesto não menciona: mudar o
+ * status nunca apaga a reflexão, e salvar a reflexão nunca muda o status.
+ * `concluidoEm` é carimbado só na transição para `concluido` (e limpo ao
+ * sair dele) — é a única data de conclusão que existe por nó.
+ */
+export async function upsertRoadmapProgresso(
+  noSlug: string,
+  trilhaSlug: string,
+  patch: { status?: RoadmapNoStatus; reflexaoNota?: string },
+): Promise<RoadmapProgresso> {
+  const d = await db()
+  const anterior = await d.get('roadmap_progresso', noSlug)
+  const agora = new Date().toISOString()
+  const status = patch.status ?? anterior?.status ?? 'nao_iniciado'
+  const linha: RoadmapProgresso = {
+    noSlug,
+    trilhaSlug,
+    status,
+    reflexaoNota: patch.reflexaoNota ?? anterior?.reflexaoNota ?? '',
+    concluidoEm:
+      status === 'concluido'
+        ? anterior?.status === 'concluido' && anterior.concluidoEm
+          ? anterior.concluidoEm
+          : agora
+        : null,
+    atualizadoEm: agora,
+  }
+  await d.put('roadmap_progresso', linha)
+  return linha
 }

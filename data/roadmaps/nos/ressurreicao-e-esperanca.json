@@ -1,0 +1,30 @@
+{
+  "slug": "ressurreicao-e-esperanca",
+  "trilhaSlug": "fundamentos",
+  "estagio": 3,
+  "perguntaGuia": "A ressurreição é só uma metáfora bonita ou a peça sem a qual a fé cristã inteira desaba?",
+  "tituloMapa": "A Ressurreição Física de Jesus",
+  "eixo": "sincronico",
+  "triageTier": "essencial",
+  "eraIds": ["era-10-jesus"],
+  "minutosEstimados": 5,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: Paulo aposta tudo numa única afirmação", "texto": "Primeira Coríntios 15 é a carta de quem não brinca de metáfora: \"se Cristo não ressuscitou, é vã a nossa pregação, e vã a vossa fé\" (1Co 15:14). Paulo lista testemunhas nomeadas, várias ainda vivas quando ele escrevia — Cefas, os doze, mais de quinhentos irmãos de uma só vez, Tiago, os apóstolos todos, e por último \"como a um nascido fora de tempo\", ele mesmo. É o estilo de quem entrega nomes para serem conferidos. A ressurreição que ele anuncia não é uma ideia inspiradora sobre Jesus continuar vivo nos corações; é um corpo que foi morto, sepultado e visto de novo — comido peixe assado diante dos céticos, marcas de ferida tocáveis (Lc 24)." },
+    { "id": "ler", "subtitulo": "Ler: não foi revivificação de cadáver, foi corpo novo", "texto": "Os discípulos não confundiram um ressuscitado com um zumbi reabilitado. O corpo de Jesus ressurreto come, é reconhecido e tocado — mas entra em sala com portas fechadas e não é mais reconhecido a olho nu. Paulo usa uma imagem agrícola: o grão de trigo morre e nasce uma planta parecida e diferente — \"semeia-se corpo natural, ressuscita corpo espiritual\" (1Co 15:44). Ressurreição, na Bíblia, é o ser humano inteiro refeito por Deus para a vida sem morte, não a alma escapando do corpo. Por isso a fé cristã não promete uma espiritualidade desencarnada no fim: promete céus novos e terra nova, corpos glorificados, a criação inteira redimida." },
+    { "id": "pesar", "subtitulo": "Pesar: se ele não ressuscitou, nada disto faz sentido", "texto": "Paulo continua sem piedade consigo mesmo: se os mortos não ressuscitam, \"somos os mais miseráveis de todos os homens\" (1Co 15:19). A lógica é dura e honesta: sem ressurreição, a cruz vira martírio admirável e nada mais; a pregação, teatro; a fé, engano piedoso. Com ela, o resto se encaixa: a morte foi vencida por dentro, a nova criação já começou no primeiro ressurreto, e a esperança cristã tem endereço — corpos e mundo refeitos. Romanos 8 resume o presente: \"nenhuma condenação há para os que estão em Cristo Jesus\" — a mesma salvação que a cruz pagou, a ressurreição garante." }
+  ],
+  "notasOriginais": [
+    { "idioma": "grego", "termoOriginal": "ἀνάστασις", "transliteracao": "anastasis", "traducaoLiteral": "ressurreição, levantar-se", "esclarecimento": "Anastasis é o levantar-se de novo — de pé, com corpo. Não é a imortalidade da alma saindo do corpo (ideia grega) nem reviver um cadáver por alguns anos. É Deus levantando a pessoa inteira para a vida nova sem morte, inaugurada em Jesus e prometida aos que são dele.", "fonteLexica": "STEPBible TBESG G386" },
+    { "idioma": "grego", "termoOriginal": "πνεῦμα / σῶμα", "transliteracao": "pneuma / sōma", "traducaoLiteral": "espírito / corpo", "esclarecimento": "\"Corpo espiritual\" (1Co 15:44) não significa corpo feito de espírito, como uma fantasia etérea: significa corpo animado e governado pelo Espírito — real, reconhecível, mas transformado. A metáfora da semente de Paulo (15:37-38) é a chave: continuidade com descontinuidade gloriosa.", "fonteLexica": "STEPBible TBESG G4151; G4983" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 2282, "papel": "ancora", "porQueLer": "1 Coríntios 15:1-11: o evangelho recebido e entregue — ressurreição com testemunhas nomeadas e conferíveis." },
+    { "ordem": 2283, "papel": "ancora", "porQueLer": "1 Coríntios 15:12-19: Paulo aposta tudo — sem ressurreição, fé vã; com ela, o fundamento fica de pé." },
+    { "ordem": 2217, "papel": "aplicacao", "porQueLer": "Romanos 8:1-11: nenhuma condenação para os que estão em Cristo — a vida nova presente do ressurreto." }
+  ],
+  "vozesFieis": [
+    { "autor": "Atanásio de Alexandria", "era": "séc. IV", "obra": "Sobre a Encarnação", "excerto": "Ele se fez homem para que nós nos tornássemos deuses pela graça — não por natureza, mas participando da sua vida.", "ressalva": "A frase célebre de Atanásio (De Incarnatione 54), em tradução corrente: a deificação aqui é participação na vida divina pela graça, não fusão ontológica." }
+  ],
+  "perguntaReflexaoOpcional": "O que muda na sua esperança se a ressurreição é corpo refeito, e não alma escapando? O que você espera — nuvens ou mundo renovado?",
+  "proximoNoSlug": "espirito-santo-e-pentecostes"
+}

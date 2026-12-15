@@ -1,0 +1,30 @@
+{
+  "slug": "cruz-e-justificacao",
+  "trilhaSlug": "fundamentos",
+  "estagio": 3,
+  "perguntaGuia": "Por que Jesus precisou morrer na cruz? O que significam redenção, propiciação e justificação?",
+  "tituloMapa": "A Cruz e a Justificação",
+  "eixo": "sincronico",
+  "triageTier": "essencial",
+  "eraIds": ["era-10-jesus"],
+  "minutosEstimados": 6,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: o Servo ferido sete séculos antes", "texto": "Isaías 53 descreve um servo desprezado, \"homem de dores\", ferido \"por nossas transgressões\" e moído \"por nossas iniquidades\" — o castigo que nos traz a paz estava sobre ele. Para o leitor do AT, o texto já levantava a pergunta proibida: como Deus pode perdoar e, ao mesmo tempo, não fingir que o mal não aconteceu? A resposta da nova aliança é um nome que fica em pé no centro da cruz: Deus não ignora a culpa, ele a assume. A cruz não é improviso de emergência; é onde a justiça e o amor que pareciam rivais se encontram sem nenhum dos dois sair ferido." },
+    { "id": "ler", "subtitulo": "Ler: três palavras gregas, um só acontecimento", "texto": "Redenção (apolutrōsis) é preço de resgate pago para libertar um escravo: em Cristo, Deus paga o que nos prendia. Propiciação (hilastērion) traz o sacrifício do Dia da Expiação para a cruz: Jesus é o meio de reconciliação que expia o pecado e apaga a hostilidade entre Deus santo e pecadores (Rm 3:25). Justificação (dikaiosynē, ser declarado justo) é a sentença do tribunal: quem crê é declarado justo, não por ter acumulado mérito, mas pela justiça de Cristo imputada. Romanos 3:21-26 junta tudo: Deus é justo e justificador ao mesmo tempo — porque na cruz a justiça não foi relaxada; foi satisfeita." },
+    { "id": "pesar", "subtitulo": "Pesar: não foi Deus calmo pagando um Deus irado", "texto": "Um mal-entendido comum imagina a cruz como briga interna: um Deus irado exigindo sangue e um Jesus bonzinho interpondo-se. A Bíblia conta outra história: \"Deus prova o seu amor para conosco em que Cristo morreu por nós, sendo nós ainda pecadores\" (Rm 5:8). O Pai não é apaziguado por um terceiro; o próprio Deus, em Cristo, carrega a culpa. Por isso Efésios pode dizer na mesma respiração: estávamos mortos em ofensas — e Deus, sendo rico em misericórdia, nos deu vida juntamente com Cristo. Pela graça sois salvos. A cruz é a maior notícia do mundo, não um detalhe técnico: o Deus que julga é o Deus que resgata." }
+  ],
+  "notasOriginais": [
+    { "idioma": "grego", "termoOriginal": "δικαιοσύνη", "transliteracao": "dikaiosynē", "traducaoLiteral": "justiça, retidão", "esclarecimento": "A palavra por trás de \"justificação\" e \"justiça\" no NT. No hebraico, sua irmã tsedaqah é a retidão que põe as coisas no lugar certo — restaura relações. Justificar não é fazer de conta que o errado era certo: é Deus declarar justo quem está em Cristo, com o pecado tratado na cruz.", "mitoComum": "Que justificação é um carimbo que ignora a realidade. No tribunal de Deus, a declaração se apoia na obra de Cristo — a justiça, não o faz-de-conta, sustenta o veredito.", "fonteLexica": "STEPBible TBESG G1343; TBESH H6666 (tsedaqah)" },
+    { "idioma": "grego", "termoOriginal": "ἱλαστήριον", "transliteracao": "hilastērion", "traducaoLiteral": "lugar/meio de expiação", "esclarecimento": "Usado em Rm 3:25 para Cristo como propiciação. Hilastērion era, na Septuaginta, a tampa do propiciatório da arca — onde o sangue era aspergido no Dia da Expiação. Paulo está dizendo: na cruz, Deus pôspublicamente o lugar de expiação — o encontro do pecado com a misericórdia legal, sem teatro.", "fonteLexica": "STEPBible TBESG G2435" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 1240, "papel": "fundamento_at", "porQueLer": "Isaías 53 inteiro: o Servo ferido no lugar de muitos — a pergunta que a cruz responde sete séculos depois." },
+    { "ordem": 2208, "papel": "cumprimento_nt", "porQueLer": "Romanos 3:21-31: justificados gratuitamente — Deus justo e justificador ao mesmo tempo, centro da carta." },
+    { "ordem": 2340, "papel": "aplicacao", "porQueLer": "Efésios 2:1-10: mortos em ofensas, vivos pela graça — o veredito aplicado à vida, não por obras, para as obras." }
+  ],
+  "vozesFieis": [
+    { "autor": "Anselmo de Cantuária", "era": "séc. XI", "obra": "Por que Deus se fez homem", "excerto": "Deus não podia deixar a desordem do pecado sem reparo, nem repará-la sem satisfação: por isso o reparador é homem e Deus ao mesmo tempo.", "ressalva": "Paráfrase do argumento central de Anselmo (Cur Deus Homo, I): honra de Deus e necessidade humana só se encontram numa pessoa que é Deus e homem." }
+  ],
+  "perguntaReflexaoOpcional": "Qual dessas três palavras — redenção, propiciação, justificação — você entendia pior até aqui? O que cada uma assegura sobre o que Deus fez na cruz?",
+  "proximoNoSlug": "ressurreicao-e-esperanca"
+}

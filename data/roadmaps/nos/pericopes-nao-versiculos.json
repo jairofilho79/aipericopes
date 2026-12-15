@@ -1,0 +1,28 @@
+{
+  "slug": "pericopes-nao-versiculos",
+  "trilhaSlug": "fundamentos",
+  "estagio": 0,
+  "perguntaGuia": "Por que ler um versículo solto engana tanto — e o que muda quando lemos a cena inteira?",
+  "tituloMapa": "Ler Cenas Inteiras (Perícopes)",
+  "eixo": "metodo",
+  "triageTier": "habilidade",
+  "eraIds": [],
+  "minutosEstimados": 4,
+  "secoes": [
+    { "id": "observar", "subtitulo": "Observar: o versículo mais famoso fora da sua casa", "texto": "\"Tudo posso naquele que me fortalece\" (Filipenses 4:13) é talvez o versículo mais citado fora de contexto da Bíblia. Lido sozinho, parece uma promessa de que Deus garantirá qualquer desejo meu. Mas repare no endereço: a frase está no fim de uma carta inteira, num capítulo em que Paulo agradece a oferta dos filipenses e confessa que aprendeu a viver contente tanto na necessidade quanto na abundância. \"Tudo posso\" fala de suportar a escassez sem perder a fé — não de exigir milagres sob encomenda. O versículo não mentiu; quem o recortou é que fez a cena desaparecer." },
+    { "id": "ler", "subtitulo": "Ler: Lucas declara o seu método logo no prefácio", "texto": "Lucas abre o Evangelho dizendo que investigou tudo \"desde o principio com acurácia\" e que escreve \"por ordem\" para Teófilo ter certeza dos fatos. Ou seja: o sentido mora na ordem, na sequência, no conjunto — não em frases arrancadas. Em Atos, os bereanos são elogiados porque examinavam as Escrituras todos os dias para conferir se o ensino de Paulo era assim mesmo. Conferir exige ler o trecho inteiro e o que vem antes e depois. Perícope é o nome técnico para esse pedaço com sentido completo: uma cena, um discurso, uma seção de carta. É a menor unidade que ainda diz, com justiça, o que o autor quis dizer." },
+    { "id": "pesar", "subtitulo": "Pesar: três perguntas antes de citar qualquer versículo", "texto": "Antes de usar um versículo para decidir, consolar ou argumentar, pergunte: quem fala, aqui? Para quem ele fala, nessa cena? E o que o parágrafo inteiro está dizendo antes e depois dele? Se as respostas mudarem o sentido da frase isolada, a cena inteira manda. Isso não impede de memorizar versículos — impede de fazer o texto dizer o contrário do que o autor escreveu. Neste aplicativo, cada leitura é uma perícope completa justamente por isso: você nunca recebe um versículo órfão, mas a cena, o contexto e a resenha que o cercam." }
+  ],
+  "notasOriginais": [
+    { "idioma": "grego", "termoOriginal": "περίκοπη", "transliteracao": "perikopé", "traducaoLiteral": "trecho cortado ao redor", "esclarecimento": "\"Perícope\" vem do grego perikopē, \"corte ao redor\": o trecho delimitado que forma um todo de sentido. Não é uma invenção do aplicativo — é como lecionários e edições da Bíblia há séculos recortam a leitura corrida em unidades com começo e fim.", "fonteLexica": "STEPBible TBESG G4048" },
+    { "idioma": "grego", "termoOriginal": "ἐξάγω / ἀνακρίνω", "transliteracao": "anakrinō", "traducaoLiteral": "examinar com cuidado, conferir", "esclarecimento": "Atos 17:11 usa anakrinō para o exame diário dos bereanos: a mesma palavra usada para um juiz que interroga provas. A fé que os bereanos exercitam não é cega — é conferida no texto inteiro.", "fonteLexica": "STEPBible TBESG G350" }
+  ],
+  "pericopesAncora": [
+    { "ordem": 1847, "papel": "ancora", "porQueLer": "O prefácio de Lucas (1:1-4): o evangelista declara que investigou e ordenou os fatos — o sentido está no conjunto ordenado." },
+    { "ordem": 2161, "papel": "ancora", "porQueLer": "Os bereanos examinam as Escrituras todos os dias: conferir no texto completo é o padrão elogiado, não a exceção." },
+    { "ordem": 2368, "papel": "aplicacao", "porQueLer": "Filipenses 4 inteiro, onde mora o verso 13: ler o capítulo muda o que a frase mais citada da carta realmente promete." }
+  ],
+  "vozesFieis": [],
+  "perguntaReflexaoOpcional": "Qual versículo você já ouviu (ou repetiu) fora do contexto dele? Releia agora a perícope inteira e anote o que muda.",
+  "proximoNoSlug": "generos-literarios"
+}
