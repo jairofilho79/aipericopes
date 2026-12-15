@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>aiPericopes — Orientações e Evangelismo (Identidade Visual Fiel)</title>
+  
+  <!-- Fontes Oficiais: Cormorant Garamond (títulos) + EB Garamond (corpo e interface) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  
+  <!-- CSS Oficial da Aplicação -->
+  <link rel="stylesheet" href="../src/styles/app.css">
+
+  <style>
+    /* Ajustes pontuais para o arquivo estático isolado (mockup) */
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: var(--page-bg);
+      background-attachment: fixed;
+      color: var(--ink);
+      font-family: var(--font-body);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Barra de Navegação Superior (idêntica ao App.tsx) */
+    .top-mock {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.65rem 1.25rem;
+      background: color-mix(in srgb, var(--paper) 92%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand-mock {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .brand-mark-mock {
+      width: 24px;
+      height: 24px;
+      background: var(--cta-bg);
+      mask: var(--chama-svg) no-repeat center / contain;
+      -webkit-mask: var(--chama-svg) no-repeat center / contain;
+    }
+
+    .brand-wordmark-mock {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-ai-mock {
+      color: var(--flame);
+      font-style: italic;
+    }
+
+    /* Controles do Mockup (troca de modo e simulação de áudio) */
+    .mock-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .btn-mock-acao {
+      font-family: var(--font-ui);
+      font-size: 0.82rem;
+      padding: 0.35rem 0.75rem;
+      background: none;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      color: var(--muted);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: all 0.15s ease;
+    }
+    .btn-mock-acao:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+    .btn-mock-acao.ativo {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* Container de Leitura Fiel à Coluna de Papel */
+    .container-leitura {
+      width: 100%;
+      max-width: var(--measure);
+      margin: 1.5rem auto 5rem;
+      padding: 0 1rem;
+    }
+
+    /* Barra Superior da Leitura (LeituraTopo.tsx) */
+    .leitura-topo-mock {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid color-mix(in srgb, var(--line) 60%, transparent);
+      font-family: var(--font-ui);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .btn-voltar-mock {
+      background: none;
+      border: none;
+      color: var(--accent);
+      font-family: inherit;
+      font-size: inherit;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0;
+    }
+
+    /* Linha de Referência e Metadados */
+    .ref-row-mock {
+      margin: 0.35rem 0 1.5rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    /* Player em Linha (Doc/Card discreto do aiPericopes) */
+    .player-pericope-mock {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 0.65rem 0.95rem;
+      background: color-mix(in srgb, var(--bg-deep) 35%, transparent);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      margin-bottom: 1.75rem;
+    }
+
+    .btn-play-circulo {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--cta-bg);
+      color: var(--cta-ink);
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      font-size: 0.9rem;
+    }
+
+    .player-texto-mock {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      font-family: var(--font-ui);
+      font-size: 0.85rem;
+    }
+
+    .player-titulo-audio {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .player-duracao {
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+
+    /* Subtítulos de Mini-Perícopes no Ritmo da Leitura */
+    .mini-pericope-bloco {
+      margin: 2.25rem 0 1rem;
+    }
+
+    .mini-pericope-cabecalho {
+      margin-bottom: 0.65rem;
+    }
+
+    .mini-pericope-ref {
+      font-family: var(--font-ui);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.15rem;
+    }
+
+    .mini-pericope-titulo {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      font-weight: 400;
+      line-height: 1.15;
+      color: var(--ink);
+      margin: 0 0 0.5rem;
+    }
+
+    .subtitulo-secao {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-style: italic;
+      color: var(--muted);
+      margin: 0.85rem 0 0.35rem;
+    }
+
+    /* Lista do Catálogo do Explorar (quando visualizando a lista das 23) */
+    .explorar-secao-mock {
+      max-width: 44rem;
+      margin: 1.5rem auto 4rem;
+      padding: 0 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Topo do App -->
+  <header class="top-mock">
+    <div class="brand-mock">
+      <span class="brand-mark-mock" aria-hidden="true"></span>
+      <span class="brand-wordmark-mock"><span class="brand-ai-mock">ai</span>Pericopes</span>
+    </div>
+    
+    <div class="mock-actions">
+      <!-- Botão para Testar o Realce de Narração (Karaokê) -->
+      <button class="btn-mock-acao" id="btnSimularRealce" type="button" title="Testa o realce palavra por palavra da voz Algenib">
+        <span>✨</span> <span id="labelSimular">Simular Narração</span>
+      </button>
+
+      <!-- Alternador de Tema -->
+      <button class="btn-mock-acao" id="btnTema" type="button">
+        <span id="iconeTema">🌙</span> <span id="labelTema">Noite</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- VISTA 1: EXPLORAR COM AS 4 ABAS (EIXO-TABS) -->
+  <div id="vista-explorar" class="explorar-secao-mock" style="display: none;">
+    <h1 style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 300; margin-bottom: 0.25rem;">
+      Explorar
+    </h1>
+    <p style="color: var(--muted); font-size: 1rem; margin-bottom: 1.5rem;">
+      Navegue pelos livros bíblicos, registros temáticos e guias de orientação.
+    </p>
+
+    <!-- O Seletor Oficial do App: .eixo-tabs -->
+    <div class="eixo-tabs" role="tablist" aria-label="Eixos do Explorar">
+      <button type="button" class="eixo-tab" onclick="mudarEixoExplorar('livros')">Livros (66)</button>
+      <button type="button" class="eixo-tab" onclick="mudarEixoExplorar('registros')">Registros (17)</button>
+      <button type="button" class="eixo-tab active" id="eixo-orientacoes-btn" onclick="mudarEixoExplorar('orientacoes')">Orientações (23)</button>
+      <button type="button" class="eixo-tab" id="eixo-evangelismo-btn" onclick="mudarEixoExplorar('evangelismo')">Evangelismo (5)</button>
+    </div>
+
+    <!-- Lista das 23 Orientações no Estilo Canônico do App (.livro-row) -->
+    <div id="lista-orientacoes">
+      <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 0.75rem;">
+        Toque para abrir a perícope especial completa:
+      </p>
+
+      <ul class="livro-list">
+        <li>
+          <button type="button" class="livro-row" onclick="abrirPericopeEspecial()">
+            <div style="flex: 1;">
+              <div style="font-size: 1.15rem; color: var(--ink);">01. Quando você está ansioso e impaciente</div>
+              <div style="font-size: 0.85rem; color: var(--muted);">Aflições e emoções · 7 passagens (Sl 13; Mt 6; Fp 4; 1Pe 5...) · ~7 min</div>
+            </div>
+            <span style="color: var(--accent); font-size: 0.85rem;">Ler ›</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="livro-row" onclick="abrirPericopeEspecial()">
+            <div style="flex: 1;">
+              <div style="font-size: 1.15rem; color: var(--ink);">02. Quando você está preocupado com dinheiro</div>
+              <div style="font-size: 0.85rem; color: var(--muted);">Aflições e emoções · 4 passagens (Ec 5; Mt 6; 1Tm 6; Hb 13) · ~5 min</div>
+            </div>
+            <span style="color: var(--accent); font-size: 0.85rem;">Ler ›</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="livro-row" onclick="abrirPericopeEspecial()">
+            <div style="flex: 1;">
+              <div style="font-size: 1.15rem; color: var(--ink);">03. Quando você está com medo</div>
+              <div style="font-size: 0.85rem; color: var(--muted);">Aflições e emoções · 6 passagens (Sl 4; Is 41; Lc 8; Jo 14; Rm 8) · ~6 min</div>
+            </div>
+            <span style="color: var(--accent); font-size: 0.85rem;">Ler ›</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="livro-row" onclick="abrirPericopeEspecial()">
+            <div style="flex: 1;">
+              <div style="font-size: 1.15rem; color: var(--ink);">04. Quando você está doente</div>
+              <div style="font-size: 0.85rem; color: var(--muted);">Crises e momentos difíceis · 8 passagens (Sl 41, 103; Is 54; Tg 5) · ~8 min</div>
+            </div>
+            <span style="color: var(--accent); font-size: 0.85rem;">Ler ›</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="livro-row" onclick="abrirPericopeEspecial()">
+            <div style="flex: 1;">
+              <div style="font-size: 1.15rem; color: var(--ink);">05. Sofrendo por causa da morte de alguém querido</div>
+              <div style="font-size: 0.85rem; color: var(--muted);">Crises e momentos difíceis · 5 passagens (Sl 23; Jo 11; 1Ts 4; Ap 21) · ~6 min</div>
+            </div>
+            <span style="color: var(--accent); font-size: 0.85rem;">Ler ›</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- VISTA 2: A PERÍCOPE ESPECIAL NO PLANO DE PAPEL (.leitura) -->
+  <main class="container-leitura" id="vista-leitura">
+
+    <!-- Topo da Leitura com botão voltar -->
+    <div class="leitura-topo-mock">
+      <button type="button" class="btn-voltar-mock" onclick="voltarParaExplorar()">
+        ‹ Explorar
+      </button>
+      <span>Orientações · 01 de 23</span>
+      <span style="color: var(--accent);">Palavras de Consolo</span>
+    </div>
+
+    <!-- O ARTIGO DA PERÍCOPE (Classe .leitura exata do app, sem caixas nem cards) -->
+    <article class="leitura">
+      
+      <!-- Título Canônico da Perícope Especial -->
+      <h1 id="fala-titulo" data-fala-id="titulo">
+        Quando você está ansioso e impaciente
+      </h1>
+
+      <!-- Metadados no Padrão do App (.ref-row) -->
+      <div class="ref-row-mock" id="fala-ref" data-fala-id="referencia">
+        <span>Palavras de Orientação e Consolo</span>
+        <span aria-hidden="true">·</span>
+        <span>7 passagens bíblicas</span>
+        <span aria-hidden="true">·</span>
+        <span>⏱️ 7 min de leitura</span>
+      </div>
+
+      <!-- Player de Narração Fiel ao NarracaoPlayer.tsx -->
+      <div class="player-pericope-mock">
+        <button class="btn-play-circulo" type="button" id="btnPlayPlayer" onclick="alternarSimulacaoAudio()" aria-label="Ouvir">
+          <span id="iconePlay">▶</span>
+        </button>
+        <div class="player-texto-mock">
+          <span class="player-titulo-audio">Ouvir esta orientação completa</span>
+          <span class="player-duracao">Narração humana/Algenib · 6 min 45 s · Acompanhamento de leitura</span>
+        </div>
+      </div>
+
+      <!-- SEÇÃO 1: VISÃO GERAL (Usa .block e .block-plain nativos) -->
+      <section class="block block-plain" id="secao-visao-geral">
+        <h2 id="fala-h2-geral" data-fala-id="cabecalho-visao-geral">
+          Visão Geral
+        </h2>
+        
+        <p class="prose" id="fala-p1" data-verse-id="visao-geral-0">
+          A ansiedade e a impaciência são duas formas de tentar antecipar o amanhã sem as forças que Deus só concede amanhã. Enquanto a impaciência exige que Deus execute seus desígnios no compasso do relógio humano, a ansiedade consome o presente tentando se precaver contra males que muitas vezes nunca chegam a acontecer.
+        </p>
+
+        <p class="prose" id="fala-p2" data-verse-id="visao-geral-1">
+          Nas Escrituras, Deus nunca trata a alma inquieta com frieza ou fórmulas vazias de autoajuda. Ele convida o crente à honestidade do desabafo — como vemos na tradição dos Salmos de lamento —, e ao mesmo tempo reposiciona o olhar para o cuidado soberano do Pai. Vencer a ansiedade não é anular as emoções, mas aprender a lançar ativamente o peso sobre quem sustenta o universo.
+        </p>
+      </section>
+
+      <!-- SEÇÃO 2: AS PASSAGENS BÍBLICAS (MINI-PERÍCOPES NO FORMATO EDITORIAL) -->
+      <section class="block block-plain" id="secao-passagens">
+        <h2 id="fala-h2-passagens" data-fala-id="cabecalho-passagens">
+          Passagens Bíblicas
+        </h2>
+
+        <!-- MINI-PERÍCOPE 1: SALMO 13 -->
+        <div class="mini-pericope-bloco">
+          <div class="mini-pericope-cabecalho">
+            <div class="mini-pericope-ref">Salmo 13.1–6</div>
+            <h3 class="mini-pericope-titulo" id="fala-mini1-titulo" data-fala-id="mini1-titulo">
+              Até quando, SENHOR? A oração do limite
+            </h3>
+          </div>
+
+          <!-- Contexto -->
+          <div class="subtitulo-secao">Contexto</div>
+          <p class="prose" id="fala-mini1-ctx" data-verse-id="mini1-contexto">
+            Davi escreve acuado pelo desgaste contínuo. A dor prolongada tem o poder de distorcer a percepção do tempo: quatro vezes ele repete a pergunta <em>"Até quando?"</em>. Ele não tenta parecer forte diante do Criador; leva sua queixa sem filtros para a presença divina.
+          </p>
+
+          <!-- Texto Bíblico com versículos (.texto-biblico e .corrido oficiais) -->
+          <div class="subtitulo-secao">Texto Bíblico (ARC)</div>
+          <div class="texto-biblico">
+            <p class="corrido">
+              <span class="verse-inline" id="fala-v1" data-verse-id="sl13-1">
+                <sup class="verse-num">1</sup><span class="verse-text">Até quando, SENHOR? Te esquecerás de mim para sempre? Até quando esconderás de mim o teu rosto?</span>
+              </span>{' '}
+              <span class="verse-inline" id="fala-v2" data-verse-id="sl13-2">
+                <sup class="verse-num">2</sup><span class="verse-text">Até quando consultarei com a minha alma, tendo tristeza no meu coração cada dia? Até quando se exaltará sobre mim o meu inimigo?</span>
+              </span>{' '}
+              <span class="verse-inline" id="fala-v5" data-verse-id="sl13-5">
+                <sup class="verse-num">5</sup><span class="verse-text">Mas eu confio na tua benignidade; na tua salvação meu coração se alegrará.</span>
+              </span>{' '}
+              <span class="verse-inline" id="fala-v6" data-verse-id="sl13-6">
+                <sup class="verse-num">6</sup><span class="verse-text">Cantarei ao SENHOR, porquanto me tem feito muito bem.</span>
+              </span>
+            </p>
+          </div>
+
+          <!-- Resenha -->
+          <div class="subtitulo-secao">Resenha & Aplicação</div>
+          <p class="prose" id="fala-mini1-res" data-verse-id="mini1-resenha">
+            O salmo faz uma curva notável entre o versículo 2 e o 5: as circunstâncias exteriores de Davi permanecem as mesmas, mas a sua âncora é reposicionada. A oração sincera esvazia a mente da ruminação obsessiva e recorda a fidelidade passada de Deus.
+          </p>
+
+          <!-- Reflexão (ol.perguntas canônica) -->
+          <div class="subtitulo-secao">Reflexão</div>
+          <ol class="perguntas">
+            <li id="fala-mini1-ref" data-verse-id="mini1-reflexao">
+              Em que área da sua vida você tem ruminado preocupações sozinho em vez de abrir com franqueza diante de Deus o seu "até quando"?
+            </li>
+          </ol>
+        </div>
+
+        <!-- MINI-PERÍCOPE 2: MATEUS 6.25-34 -->
+        <div class="mini-pericope-bloco" style="margin-top: 3rem; padding-top: 1.5rem; border-top: 1px dashed color-mix(in srgb, var(--line) 75%, transparent);">
+          <div class="mini-pericope-cabecalho">
+            <div class="mini-pericope-ref">Mateus 6.25–34</div>
+            <h3 class="mini-pericope-titulo" id="fala-mini2-titulo" data-fala-id="mini2-titulo">
+              Não andeis ansiosos: A lição das aves e dos lírios
+            </h3>
+          </div>
+
+          <!-- Contexto -->
+          <div class="subtitulo-secao">Contexto</div>
+          <p class="prose" id="fala-mini2-ctx" data-verse-id="mini2-contexto">
+            No Sermão do Monte, Jesus fala a trabalhadores e camponeses da Galileia, cuja aflição não era com acúmulo de patrimônio, mas com a subsistência do dia a dia. Ele valida a necessidade real de comer e vestir, mas desarma o pavor paralisante.
+          </p>
+
+          <!-- Texto Bíblico -->
+          <div class="subtitulo-secao">Texto Bíblico (ARC)</div>
+          <div class="texto-biblico">
+            <p class="corrido">
+              <span class="verse-inline" id="fala-mt25" data-verse-id="mt6-25">
+                <sup class="verse-num">25</sup><span class="verse-text">Por isso vos digo: não andeis ansiosos por vossa vida, sobre o que haveis de comer, ou o que haveis de beber; nem pelo vosso corpo, sobre o que haveis de vestir. Não é a vida mais que o alimento, e o corpo mais que a roupa?</span>
+              </span>{' '}
+              <span class="verse-inline" id="fala-mt26" data-verse-id="mt6-26">
+                <sup class="verse-num">26</sup><span class="verse-text">Olhai para as aves do céu, que não semeiam, nem ceifam, nem ajuntam em celeiros; e vosso Pai celestial as alimenta. Não tendes vós muito mais valor do que elas?</span>
+              </span>{' '}
+              <span class="verse-inline" id="fala-mt34" data-verse-id="mt6-34">
+                <sup class="verse-num">34</sup><span class="verse-text">Não vos inquieteis, pois, pelo dia de amanhã, porque o dia de amanhã cuidará de si mesmo. Basta a cada dia o seu próprio mal.</span>
+              </span>
+            </p>
+          </div>
+
+          <!-- Resenha -->
+          <div class="subtitulo-secao">Resenha & Aplicação</div>
+          <p class="prose" id="fala-mini2-res" data-verse-id="mini2-resenha">
+            Jesus ensina o princípio do <em>espaço diário da graça</em>. Deus concede sustento para a jornada de hoje, e não antecipação para as provações da próxima semana. Tentar viver o mês inteiro em um único dia esgota a alma.
+          </p>
+
+          <!-- Reflexão -->
+          <div class="subtitulo-secao">Reflexão</div>
+          <ol class="perguntas">
+            <li id="fala-mini2-ref" data-verse-id="mini2-reflexao">
+              Qual fardo você está tentando carregar hoje que na verdade pertence apenas ao dia de amanhã?
+            </li>
+          </ol>
+        </div>
+
+        <!-- MINI-PERÍCOPE 3: 1 PEDRO 5.6-7 -->
+        <div class="mini-pericope-bloco" style="margin-top: 3rem; padding-top: 1.5rem; border-top: 1px dashed color-mix(in srgb, var(--line) 75%, transparent);">
+          <div class="mini-pericope-cabecalho">
+            <div class="mini-pericope-ref">1 Pedro 5.6–7</div>
+            <h3 class="mini-pericope-titulo">
+              Lançando o peso sob a poderosa mão de Deus
+            </h3>
+          </div>
+
+          <!-- Contexto -->
+          <div class="subtitulo-secao">Contexto</div>
+          <p class="prose">
+            Pedro escreve a forasteiros dispersos pela Ásia Menor, pressionados pela hostilidade civil e pela incerteza social. A carta não promete fuga mágica das aflições, mas ensina a descansar na soberania divina.
+          </p>
+
+          <!-- Texto Bíblico -->
+          <div class="subtitulo-secao">Texto Bíblico (ARC)</div>
+          <div class="texto-biblico">
+            <p class="corrido">
+              <span class="verse-inline">
+                <sup class="verse-num">6</sup><span class="verse-text">Humilhai-vos, pois, debaixo da potente mão de Deus, para que a seu tempo vos exalte;</span>
+              </span>{' '}
+              <span class="verse-inline">
+                <sup class="verse-num">7</sup><span class="verse-text">lançando sobre ele toda a vossa ansiedade, porque ele tem cuidado de vós.</span>
+              </span>
+            </p>
+          </div>
+
+          <!-- Resenha -->
+          <div class="subtitulo-secao">Resenha & Aplicação</div>
+          <p class="prose">
+            A gramática grega une o versículo 6 e o 7 em um só fôlego: nós nos humilhamos <em>ao lançar</em> a ansiedade. Teimar em segurar o fardo sozinho é crer secretamente que nós podemos gerir melhor a vida do que o Criador.
+          </p>
+
+          <!-- Reflexão -->
+          <div class="subtitulo-secao">Reflexão</div>
+          <ol class="perguntas">
+            <li>
+              O que você ainda reluta em soltar de suas mãos por receio de não estar no controle?
+            </li>
+          </ol>
+        </div>
+
+      </section>
+
+      <!-- Rodapé de Ações da Leitura -->
+      <div style="margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center;">
+        <button type="button" class="btn-voltar-mock" onclick="voltarParaExplorar()">
+          ‹ Voltar para lista de Orientações
+        </button>
+        <span style="font-size: 0.85rem; color: var(--muted); font-family: var(--font-ui);">
+          Próxima: 02. Preocupado com dinheiro ›
+        </span>
+      </div>
+
+    </article>
+  </main>
+
+  <script>
+    // ── 1. Alternador de Tema Claro / Escuro ───────────────────────────────────
+    const btnTema = document.getElementById('btnTema');
+    const iconeTema = document.getElementById('iconeTema');
+    const labelTema = document.getElementById('labelTema');
+
+    btnTema.addEventListener('click', () => {
+      const atual = document.documentElement.dataset.theme;
+      const novo = atual === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = novo;
+      iconeTema.textContent = novo === 'dark' ? '☀️' : '🌙';
+      labelTema.textContent = novo === 'dark' ? 'Dia' : 'Noite';
+    });
+
+    // ── 2. Alternador de Telas: Explorar (Lista) vs Leitura (Perícope) ────────
+    function voltarParaExplorar() {
+      document.getElementById('vista-leitura').style.display = 'none';
+      document.getElementById('vista-explorar').style.display = 'block';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function abrirPericopeEspecial() {
+      document.getElementById('vista-explorar').style.display = 'none';
+      document.getElementById('vista-leitura').style.display = 'block';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function mudarEixoExplorar(eixo) {
+      document.querySelectorAll('.eixo-tab').forEach(b => b.classList.remove('active'));
+      if (eixo === 'orientacoes') {
+        document.getElementById('eixo-orientacoes-btn').classList.add('active');
+        document.getElementById('lista-orientacoes').style.display = 'block';
+      } else {
+        alert('Este protótipo foca na navegação e leitura das Orientações. Toque na aba "Orientações" para explorar a lista!');
+        document.getElementById('eixo-orientacoes-btn').classList.add('active');
+      }
+    }
+
+    // ── 3. Simulação Interativa de Narração com o Realce Oficial do App ──────
+    // Utiliza as classes oficiais do app.css:
+    // .heading-speaking (título na cor --candle / chama)
+    // .prose-speaking (parágrafo com o véu lateral em --candle-fundo)
+    // .verse-speaking (versículo aceso na borda e fundo)
+    
+    let timerSimulacao = null;
+    let passoSimulacao = 0;
+    const btnSimular = document.getElementById('btnSimularRealce');
+    const labelSimular = document.getElementById('labelSimular');
+    const iconePlay = document.getElementById('iconePlay');
+
+    const sequenciaFalada = [
+      { id: 'fala-titulo', tipo: 'heading' },
+      { id: 'fala-ref', tipo: 'heading' },
+      { id: 'fala-h2-geral', tipo: 'heading' },
+      { id: 'fala-p1', tipo: 'prose' },
+      { id: 'fala-p2', tipo: 'prose' },
+      { id: 'fala-h2-passagens', tipo: 'heading' },
+      { id: 'fala-mini1-titulo', tipo: 'heading' },
+      { id: 'fala-mini1-ctx', tipo: 'prose' },
+      { id: 'fala-v1', tipo: 'verse' },
+      { id: 'fala-v2', tipo: 'verse' },
+      { id: 'fala-v5', tipo: 'verse' },
+      { id: 'fala-v6', tipo: 'verse' },
+      { id: 'fala-mini1-res', tipo: 'prose' },
+      { id: 'fala-mini1-ref', tipo: 'prose' }
+    ];
+
+    function limparRealces() {
+      sequenciaFalada.forEach(item => {
+        const el = document.getElementById(item.id);
+        if (el) {
+          el.classList.remove('heading-speaking', 'prose-speaking', 'verse-speaking');
+        }
+      });
+    }
+
+    function avancarPassoRealce() {
+      limparRealces();
+      if (passoSimulacao >= sequenciaFalada.length) {
+        passoSimulacao = 0; // reinicia
+      }
+
+      const item = sequenciaFalada[passoSimulacao];
+      const el = document.getElementById(item.id);
+      if (el) {
+        if (item.tipo === 'heading') el.classList.add('heading-speaking');
+        if (item.tipo === 'prose') el.classList.add('prose-speaking');
+        if (item.tipo === 'verse') el.classList.add('verse-speaking');
+        
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+
+      passoSimulacao++;
+    }
+
+    function alternarSimulacaoAudio() {
+      if (timerSimulacao) {
+        clearInterval(timerSimulacao);
+        timerSimulacao = null;
+        limparRealces();
+        btnSimular.classList.remove('ativo');
+        labelSimular.textContent = 'Simular Narração';
+        iconePlay.textContent = '▶';
+      } else {
+        btnSimular.classList.add('ativo');
+        labelSimular.textContent = 'Parar Narração';
+        iconePlay.textContent = '⏸';
+        avancarPassoRealce();
+        timerSimulacao = setInterval(avancarPassoRealce, 2200);
+      }
+    }
+
+    btnSimular.addEventListener('click', alternarSimulacaoAudio);
+  </script>
+</body>
+</html>
